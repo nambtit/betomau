@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Paper Boat" data-vi="Thuyền giấy" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="265,450 535,450 400,150"/>
+    <polygon points="95,430 265,450 235,620"/>
+    <polygon points="705,430 535,450 565,620"/>
+    <polygon points="265,450 535,450 565,620 235,620"/>
+    <path d="M70 680 Q120 650 170 680 Q220 710 270 680 Q320 650 370 680 Q420 710 470 680 Q520 650 570 680 Q620 710 670 680 Q700 662 730 670" fill="none" stroke-width="10"/>
+    <path d="M140 740 Q190 710 240 740 Q290 770 340 740 M460 740 Q510 710 560 740 Q610 770 660 740" fill="none" stroke-width="10"/>
+  </g>
+</svg>

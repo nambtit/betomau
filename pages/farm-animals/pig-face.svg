@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pig" data-vi="Con lợn" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M190 300 C150 230 150 150 180 100 C250 120 310 160 330 210 Z"/>
+    <path d="M610 300 C650 230 650 150 620 100 C550 120 490 160 470 210 Z"/>
+    <path d="M200 250 C188 215 186 180 196 150 C236 166 262 188 276 214 Z" stroke-width="9"/>
+    <path d="M600 250 C612 215 614 180 604 150 C564 166 538 188 524 214 Z" stroke-width="9"/>
+    <circle cx="400" cy="440" r="262"/>
+    <circle cx="232" cy="530" r="42"/>
+    <circle cx="568" cy="530" r="42"/>
+    <ellipse cx="400" cy="508" rx="122" ry="86"/>
+    <ellipse cx="358" cy="508" rx="18" ry="30" fill="#222"/>
+    <ellipse cx="442" cy="508" rx="18" ry="30" fill="#222"/>
+    <circle cx="300" cy="380" r="33" fill="#222"/>
+    <circle cx="500" cy="380" r="33" fill="#222"/>
+    <circle cx="311" cy="368" r="11" stroke="none"/>
+    <circle cx="511" cy="368" r="11" stroke="none"/>
+    <path d="M345 630 Q400 662 455 630" fill="none" stroke-width="10"/>
+  </g>
+</svg>

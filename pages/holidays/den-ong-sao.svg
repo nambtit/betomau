@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Star Lantern" data-vi="Đèn ông sao" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M558.7 548.4 C530.7 588.4 524.7 653.4 530.7 678.4 L586.7 678.4 C592.7 653.4 586.7 588.4 558.7 548.4 Z"/>
+    <path d="M546.7 628.4 L544.7 670.4 M570.7 628.4 L572.7 670.4" fill="none" stroke-width="8"/>
+    <path d="M241.3 548.4 C213.3 588.4 207.3 653.4 213.3 678.4 L269.3 678.4 C275.3 653.4 269.3 588.4 241.3 548.4 Z"/>
+    <path d="M229.3 628.4 L227.3 670.4 M253.3 628.4 L255.3 670.4" fill="none" stroke-width="8"/>
+    <rect x="390" y="430" width="20" height="230"/>
+    <rect x="376" y="640" width="48" height="100" rx="16"/>
+    <path d="M400.0 60.0 L469.4 234.5 L400 330 Z"/>
+    <path d="M400.0 60.0 L330.6 234.5 L400 330 Z"/>
+    <path d="M656.8 246.6 L512.2 366.5 L400 330 Z"/>
+    <path d="M656.8 246.6 L469.4 234.5 L400 330 Z"/>
+    <path d="M558.7 548.4 L400.0 448.0 L400 330 Z"/>
+    <path d="M558.7 548.4 L512.2 366.5 L400 330 Z"/>
+    <path d="M241.3 548.4 L287.8 366.5 L400 330 Z"/>
+    <path d="M241.3 548.4 L400.0 448.0 L400 330 Z"/>
+    <path d="M143.2 246.6 L330.6 234.5 L400 330 Z"/>
+    <path d="M143.2 246.6 L287.8 366.5 L400 330 Z"/>
+  </g>
+</svg>

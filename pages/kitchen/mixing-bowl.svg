@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mixing Bowl" data-vi="Tô trộn bột" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="390" rx="290" ry="85"/>
+    <ellipse cx="400" cy="398" rx="258" ry="64"/>
+    <path d="M502 262 C400 300 385 395 438 402 C482 406 492 330 502 262 Z M502 262 C470 320 468 402 505 404 C542 402 532 320 502 262 Z M502 262 C604 300 614 392 568 400 C526 406 512 330 502 262 Z" fill="none" stroke-width="9"/>
+    <path d="M485.1 250.6 L565.1 80.6 L604.9 99.4 L524.9 269.4 Z"/>
+    <path d="M110 390 A290 85 0 0 0 690 390 C680 580 560 690 400 690 C240 690 120 580 110 390 Z"/>
+    <path d="M400 620 C330 575 318 525 352 512 C374 505 394 518 400 535 C406 518 426 505 448 512 C482 525 470 575 400 620 Z"/>
+  </g>
+</svg>

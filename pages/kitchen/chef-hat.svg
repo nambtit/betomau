@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Chef Hat" data-vi="Mũ đầu bếp" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0 -20)">
+      <path d="M250 545 C165 525 155 385 250 370 C232 255 355 215 405 285 C450 205 600 238 568 352 C655 372 648 525 550 545 Z"/>
+      <path d="M325 525 C312 475 312 435 325 405 M400 525 L400 405 M475 525 C488 475 488 435 475 405" fill="none" stroke-width="9"/>
+      <rect x="240" y="520" width="320" height="160" rx="22"/>
+    </g>
+  </g>
+</svg>

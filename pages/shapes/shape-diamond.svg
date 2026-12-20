@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Diamond" data-vi="Hình thoi" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="400,50 700,400 400,750 100,400" stroke-width="14"/>
+    <circle cx="313.2" cy="370" r="36.4" fill="#222"/>
+    <circle cx="486.8" cy="370" r="36.4" fill="#222"/>
+    <circle cx="325.8" cy="357.4" r="12.6" stroke="none"/>
+    <circle cx="499.4" cy="357.4" r="12.6" stroke="none"/>
+    <path d="M332.8 451.2 Q400 524 467.2 451.2" fill="none" stroke-width="10"/>
+  </g>
+</svg>

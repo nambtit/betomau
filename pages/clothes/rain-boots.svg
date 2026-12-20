@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Rain Boots" data-vi="Ủng đi mưa" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="440" cy="680" rx="320" ry="52"/>
+    <path d="M200 665 Q230 650 260 665 M560 690 Q600 675 640 690" fill="none" stroke-width="9"/>
+    <g transform="translate(390 160)">
+      <path d="M0 0 L170 0 L170 300 Q175 330 210 340 L300 360 Q350 372 350 420 L350 440 L0 440 Z"/>
+      <rect x="-12" y="-12" width="194" height="56" rx="16"/>
+      <circle cx="85" cy="170" r="40"/>
+      <rect x="-10" y="430" width="370" height="42" rx="18"/>
+    </g>
+    <g transform="translate(170 210)">
+      <path d="M0 0 L170 0 L170 300 Q175 330 210 340 L300 360 Q350 372 350 420 L350 440 L0 440 Z"/>
+      <rect x="-12" y="-12" width="194" height="56" rx="16"/>
+      <circle cx="85" cy="170" r="40"/>
+      <rect x="-10" y="430" width="370" height="42" rx="18"/>
+    </g>
+    <path transform="translate(110 200)" d="M0 -32 C10 -15 22 0 22 12 C22 26 12 34 0 34 C-12 34 -22 26 -22 12 C-22 0 -10 -15 0 -32 Z" stroke-width="9"/>
+    <path transform="translate(280 110)" d="M0 -32 C10 -15 22 0 22 12 C22 26 12 34 0 34 C-12 34 -22 26 -22 12 C-22 0 -10 -15 0 -32 Z" stroke-width="9"/>
+    <path transform="translate(100 380)" d="M0 -32 C10 -15 22 0 22 12 C22 26 12 34 0 34 C-12 34 -22 26 -22 12 C-22 0 -10 -15 0 -32 Z" stroke-width="9"/>
+    <path transform="translate(680 220)" d="M0 -32 C10 -15 22 0 22 12 C22 26 12 34 0 34 C-12 34 -22 26 -22 12 C-22 0 -10 -15 0 -32 Z" stroke-width="9"/>
+  </g>
+</svg>

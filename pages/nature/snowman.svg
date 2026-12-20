@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Snowman" data-vi="Người tuyết" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M250 520 L135 430 M175 462 L150 405 M175 462 L118 470" fill="none" stroke-width="12"/>
+    <path d="M550 520 L665 430 M625 462 L650 405 M625 462 L682 470" fill="none" stroke-width="12"/>
+    <circle cx="400" cy="575" r="175"/>
+    <circle cx="400" cy="305" r="125"/>
+    <path d="M445 430 L520 430 L525 555 L465 545 Z"/>
+    <path d="M285 425 C340 455 460 455 515 425 L520 470 C460 500 340 500 280 470 Z"/>
+    <rect x="325" y="70" width="150" height="120" rx="10"/>
+    <rect x="285" y="170" width="230" height="38" rx="19"/>
+    <circle cx="355" cy="285" r="20" fill="#222"/>
+    <circle cx="445" cy="285" r="20" fill="#222"/>
+    <circle cx="362" cy="278" r="7" stroke="none"/>
+    <circle cx="452" cy="278" r="7" stroke="none"/>
+    <path d="M398 312 L490 336 L398 352 Z"/>
+    <path d="M355 370 Q400 400 445 370" fill="none" stroke-width="10"/>
+    <circle cx="400" cy="560" r="16" fill="#222"/>
+    <circle cx="400" cy="630" r="16" fill="#222"/>
+  </g>
+</svg>

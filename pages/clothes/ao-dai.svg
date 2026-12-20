@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Ao Dai" data-vi="Áo dài" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 150 L400 112 Q400 72 436 72 Q470 72 470 106" fill="none" stroke-width="12"/>
+    <path d="M305 430 Q265 580 232 725 L568 725 Q535 580 495 430 Z"/>
+    <path d="M255 212 L185 240 Q160 252 156 290 L120 612 L188 622 L240 330 Z"/>
+    <path d="M545 212 L615 240 Q640 252 644 290 L680 612 L612 622 L560 330 Z"/>
+    <path d="M120 612 L188 622 L183 660 L115 650 Z"/>
+    <path d="M680 612 L612 622 L617 660 L685 650 Z"/>
+    <path d="M345 178 L255 212 Q238 300 268 380 Q285 420 305 440 Q295 590 287 740 L513 740 Q505 590 495 440 Q515 420 532 380 Q562 300 545 212 L455 178 Q400 200 345 178 Z"/>
+    <path d="M343 140 Q400 128 457 140 L460 185 Q400 200 340 185 Z"/>
+    <path d="M425 196 Q470 215 500 250 Q530 285 540 300" fill="none" stroke-width="9"/>
+    <path d="M305 440 Q400 455 495 440" fill="none" stroke-width="8"/>
+    <path d="M330 720 Q360 640 400 600 Q430 570 440 520" fill="none" stroke-width="8"/>
+    <g transform="translate(440 520)">
+      <circle cx="0" cy="-32" r="24"/>
+      <circle cx="30" cy="-10" r="24"/>
+      <circle cx="19" cy="26" r="24"/>
+      <circle cx="-19" cy="26" r="24"/>
+      <circle cx="-30" cy="-10" r="24"/>
+      <circle cx="0" cy="0" r="18"/>
+    </g>
+    <g transform="translate(350 650)">
+      <circle cx="0" cy="-32" r="24"/>
+      <circle cx="30" cy="-10" r="24"/>
+      <circle cx="19" cy="26" r="24"/>
+      <circle cx="-19" cy="26" r="24"/>
+      <circle cx="-30" cy="-10" r="24"/>
+      <circle cx="0" cy="0" r="18"/>
+    </g>
+    <path d="M395 600 Q360 580 345 600 Q365 625 395 600 Z" stroke-width="8"/>
+    <path d="M410 595 Q445 600 455 625 Q425 630 410 595 Z" stroke-width="8"/>
+  </g>
+</svg>

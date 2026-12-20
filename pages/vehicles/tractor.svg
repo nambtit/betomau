@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Tractor" data-vi="Máy cày" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0,-35)">
+      <rect x="565" y="320" width="28" height="90" rx="8"/>
+      <path d="M215 440 L235 240 L420 240 L435 440 Z"/>
+      <rect x="185" y="210" width="270" height="34" rx="12"/>
+      <path d="M262 272 L395 272 L405 410 L250 410 Z"/>
+      <rect x="380" y="400" width="300" height="135" rx="22"/>
+      <circle cx="250" cy="520" r="140"/>
+      <circle cx="250" cy="520" r="55"/>
+      <circle cx="605" cy="580" r="80"/>
+      <circle cx="605" cy="580" r="30"/>
+    </g>
+  </g>
+</svg>

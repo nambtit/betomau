@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Toaster" data-vi="Máy nướng bánh mì" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M90 700 L710 700" fill="none" stroke-width="10"/>
+    <path d="M225 420 L225 262 C182 252 188 172 262 172 L358 172 C432 172 438 252 395 262 L395 420 Z"/>
+    <path d="M255 420 L255 285 C222 275 225 205 268 205 L352 205 C395 205 398 275 365 285 L365 420" fill="none" stroke-width="9"/>
+    <path d="M405 420 L405 302 C362 292 368 212 442 212 L538 212 C612 212 618 292 575 302 L575 420 Z"/>
+    <path d="M435 420 L435 325 C402 315 405 245 448 245 L532 245 C575 245 578 315 545 325 L545 420" fill="none" stroke-width="9"/>
+    <circle cx="285" cy="300" r="10" fill="#222"/>
+    <circle cx="335" cy="300" r="10" fill="#222"/>
+    <path d="M296 330 C304 342 316 342 324 330" fill="none" stroke-width="8"/>
+    <circle cx="465" cy="340" r="10" fill="#222"/>
+    <circle cx="515" cy="340" r="10" fill="#222"/>
+    <path d="M476 370 C484 382 496 382 504 370" fill="none" stroke-width="8"/>
+    <rect x="630" y="470" width="62" height="34" rx="12"/>
+    <rect x="200" y="660" width="70" height="40" rx="10"/>
+    <rect x="530" y="660" width="70" height="40" rx="10"/>
+    <path d="M150 668 L150 480 C150 420 200 390 262 390 L538 390 C600 390 650 420 650 480 L650 668 Z"/>
+    <rect x="190" y="440" width="420" height="40" rx="20"/>
+    <circle cx="400" cy="570" r="46"/>
+    <path d="M400 570 L400 538" fill="none" stroke-width="9"/>
+    <path d="M150 620 L650 620" fill="none" stroke-width="9"/>
+    <path d="M140 230 L150 200 L160 230 L190 240 L160 250 L150 280 L140 250 L110 240 Z"/>
+    <path d="M650 150 L660 120 L670 150 L700 160 L670 170 L660 200 L650 170 L620 160 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mail Truck" data-vi="Xe bưu điện" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0,-30)">
+      <rect x="80" y="230" width="440" height="330" rx="26"/>
+      <path d="M80 490 L520 490 L520 534 C520 548 508 560 494 560 L106 560 C92 560 80 548 80 534 Z"/>
+      <rect x="170" y="290" width="240" height="150" rx="10"/>
+      <path d="M170 296 L290 380 L410 296" fill="none" stroke-width="10"/>
+      <path d="M505 300 L605 300 C635 300 652 318 668 350 L705 420 C716 432 722 448 722 470 L722 530 C722 550 708 560 690 560 L505 560 Z"/>
+      <path d="M535 328 L598 328 C615 328 627 340 638 360 L668 420 L535 420 Z"/>
+      <path d="M545 455 L585 455" fill="none" stroke-width="10"/>
+      <path d="M722 450 L702 450 C692 450 688 457 688 465 L688 478 C688 488 694 492 704 492 L722 492 Z" stroke-width="10"/>
+      <circle cx="215" cy="560" r="72"/>
+      <circle cx="215" cy="560" r="28"/>
+      <circle cx="605" cy="560" r="72"/>
+      <circle cx="605" cy="560" r="28"/>
+    </g>
+  </g>
+</svg>

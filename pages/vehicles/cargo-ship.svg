@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cargo Ship" data-vi="Tàu chở hàng" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0,-30)">
+      <rect x="130" y="230" width="52" height="80" rx="6"/>
+      <path d="M130 255 L182 255" fill="none" stroke-width="9"/>
+      <rect x="95" y="300" width="130" height="175" rx="10"/>
+      <rect x="112" y="322" width="96" height="44" rx="8"/>
+      <rect x="240" y="410" width="90" height="62"/>
+      <rect x="330" y="410" width="90" height="62"/>
+      <rect x="420" y="410" width="90" height="62"/>
+      <rect x="510" y="410" width="90" height="62"/>
+      <rect x="600" y="410" width="90" height="62"/>
+      <rect x="285" y="348" width="90" height="62"/>
+      <rect x="375" y="348" width="90" height="62"/>
+      <rect x="465" y="348" width="90" height="62"/>
+      <rect x="555" y="348" width="90" height="62"/>
+      <path d="M60 470 L745 470 L700 605 L112 605 Z"/>
+      <path d="M86 552 L718 552 L700 605 L112 605 Z"/>
+      <path d="M45 660 C85 635 125 635 165 660 C205 685 245 685 285 660 C325 635 365 635 405 660 C445 685 485 685 525 660 C565 635 605 635 645 660 C685 685 725 685 755 665" fill="none" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

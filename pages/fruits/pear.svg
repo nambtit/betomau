@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pear" data-vi="Quả lê" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M398 190 C396 150 404 115 424 84" fill="none" stroke-width="16"/>
+    <path d="M412 136 C450 76 540 66 590 96 C550 156 470 170 412 136 Z"/>
+    <path d="M432 132 C480 112 530 102 570 98" fill="none" stroke-width="8"/>
+    <path d="M400 180 C462 180 486 236 496 296 C508 366 630 420 630 548 C630 666 530 724 400 724 C270 724 170 666 170 548 C170 420 292 366 304 296 C314 236 338 180 400 180 Z"/>
+    <path d="M232 520 C236 470 256 436 286 412" fill="none" stroke-width="10"/>
+    <circle cx="335" cy="540" r="30" fill="#222"/>
+    <circle cx="465" cy="540" r="30" fill="#222"/>
+    <circle cx="345" cy="529" r="10" stroke="none"/>
+    <circle cx="475" cy="529" r="10" stroke="none"/>
+    <path d="M370 604 C390 628 410 628 430 604" fill="none" stroke-width="10"/>
+  </g>
+</svg>

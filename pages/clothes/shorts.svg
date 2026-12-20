@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Shorts" data-vi="Quần đùi" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M195 260 L605 260 L660 570 L440 610 L400 420 L360 610 L140 570 Z"/>
+    <path d="M140 570 L360 610 L371 558 L149 518 Z"/>
+    <path d="M660 570 L440 610 L429 558 L651 518 Z"/>
+    <path d="M205 262 Q250 370 320 262 Z"/>
+    <path d="M595 262 Q550 370 480 262 Z"/>
+    <path transform="translate(530 440) scale(1.2)" d="M0 -36 L8.8 -12.1 L34.2 -11.1 L14.3 4.6 L21.2 29.1 L0 15 L-21.2 29.1 L-14.3 4.6 L-34.2 -11.1 L-8.8 -12.1 Z" stroke-width="8"/>
+    <rect x="185" y="190" width="430" height="76" rx="14"/>
+    <path d="M385 230 Q380 290 360 330 M415 230 Q420 290 440 330" fill="none" stroke-width="9"/>
+    <circle cx="385" cy="228" r="10" fill="#222"/>
+    <circle cx="415" cy="228" r="10" fill="#222"/>
+  </g>
+</svg>

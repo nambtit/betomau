@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Baby Onesie" data-vi="Áo liền quần em bé" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M310 130 Q400 200 490 130 L600 170 Q640 185 660 230 L695 320 L600 360 L585 300 L585 520 Q585 620 470 660 L445 710 L355 710 L330 660 Q215 620 215 520 L215 300 L200 360 L105 320 L140 230 Q160 185 200 170 Z"/>
+    <path d="M105 320 L200 360 L210 318 L120 280 Z"/>
+    <path d="M695 320 L600 360 L590 318 L680 280 Z"/>
+    <path d="M310 130 Q400 240 490 130" fill="none" stroke-width="10"/>
+    <path d="M355 680 L445 680" fill="none" stroke-width="9"/>
+    <circle cx="375" cy="695" r="7" fill="#222"/>
+    <circle cx="425" cy="695" r="7" fill="#222"/>
+    <path d="M330 470 Q300 400 340 370 Q370 350 400 380 L470 390 Q500 350 470 330 Q470 300 505 300 Q545 300 545 345 Q545 390 495 400 Q520 470 470 500 Q400 530 330 470 Z"/>
+    <path d="M543 340 L585 352 L543 365 Z" stroke-width="9"/>
+    <circle cx="510" cy="332" r="9" fill="#222"/>
+    <path d="M390 430 Q430 460 470 430" fill="none" stroke-width="9"/>
+  </g>
+</svg>

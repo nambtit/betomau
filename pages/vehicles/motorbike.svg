@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Motorbike" data-vi="Xe máy" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0,-15)">
+      <circle cx="200" cy="570" r="88"/>
+      <circle cx="610" cy="570" r="88"/>
+      <rect x="295" y="468" width="150" height="92" rx="34"/>
+      <path d="M110 500 C105 440 150 405 215 402 L400 402 C418 402 425 416 418 434 L400 500 Z"/>
+      <path d="M165 402 C163 372 183 360 215 360 L372 360 C398 360 408 376 402 402 Z"/>
+      <path d="M96 442 L120 442 L118 478 L100 478 C93 470 92 452 96 442 Z" stroke-width="10"/>
+      <path d="M420 505 C470 488 505 450 518 390 L535 305 L585 305 L572 390 C560 455 530 500 480 520 Z"/>
+      <path d="M548 505 C562 476 586 462 615 462 C650 462 675 478 688 505 L666 516 C654 498 637 489 615 489 C593 489 576 498 566 516 Z"/>
+      <polygon points="554,300 580,296 622,568 596,572"/>
+      <circle cx="200" cy="570" r="32"/>
+      <circle cx="610" cy="570" r="32"/>
+      <rect x="235" y="526" width="150" height="34" rx="17"/>
+      <path d="M538 278 L486 262" fill="none" stroke-width="16"/>
+      <path d="M562 258 L548 212" fill="none" stroke-width="9"/>
+      <ellipse cx="546" cy="200" rx="28" ry="17"/>
+      <path d="M530 290 C530 262 560 250 600 254 C630 258 646 275 641 296 C637 314 616 322 590 320 L548 316 C536 314 530 304 530 290 Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Towel" data-vi="Khăn tắm" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M100 170 L700 170" fill="none" stroke-width="24"/>
+    <circle cx="95" cy="170" r="32"/>
+    <circle cx="705" cy="170" r="32"/>
+    <path d="M270 700 L270 200 Q270 160 310 160 L590 160 Q630 160 630 200 L630 700 Z"/>
+    <path d="M270 640 L630 640 M300 700 L300 735 M345 700 L345 735 M390 700 L390 735 M435 700 L435 735 M480 700 L480 735 M525 700 L525 735 M570 700 L570 735 M610 700 L610 735" fill="none" stroke-width="9"/>
+    <path d="M170 580 L170 200 Q170 150 220 150 L480 150 Q530 150 530 200 L530 580 Z"/>
+    <rect x="170" y="440" width="360" height="70"/>
+    <path d="M200 580 L200 615 M245 580 L245 615 M290 580 L290 615 M335 580 L335 615 M380 580 L380 615 M425 580 L425 615 M470 580 L470 615 M505 580 L505 615" fill="none" stroke-width="9"/>
+  </g>
+</svg>

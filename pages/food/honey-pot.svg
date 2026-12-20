@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Honey Pot" data-vi="Hũ mật ong" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M458.4 332.1 L588.4 142.1 L611.6 157.9 L481.6 347.9 Z"/>
+    <circle cx="606" cy="142" r="26"/>
+    <path d="M230 380 C130 440 140 650 260 700 L540 700 C660 650 670 440 570 380 Z"/>
+    <rect x="215" y="320" width="370" height="70" rx="30"/>
+    <path d="M210 350 C210 325 230 312 255 312 L545 312 C570 312 590 325 590 350 Q588 368 572 368 Q565 420 545 420 Q525 420 522 368 L440 368 Q436 455 410 455 Q384 455 380 368 L300 368 Q296 415 276 415 Q256 415 252 368 L228 368 Q210 368 210 350 Z"/>
+    <ellipse cx="400" cy="570" rx="120" ry="78"/>
+    <path d="M400 615 C350 580 345 545 370 535 C385 530 397 540 400 550 C403 540 415 530 430 535 C455 545 450 580 400 615 Z" stroke-width="10"/>
+    <ellipse cx="170" cy="170" rx="34" ry="48" transform="rotate(-25 170 170)"/>
+    <ellipse cx="225" cy="168" rx="34" ry="48" transform="rotate(25 225 168)"/>
+    <path d="M128 232 L110 240 L128 250 Z" stroke-width="9"/>
+    <ellipse cx="200" cy="240" rx="72" ry="48"/>
+    <path d="M180 196 C172 220 172 260 180 284 M215 194 C207 220 207 260 215 286" fill="none" stroke-width="10"/>
+    <circle cx="248" cy="232" r="9" fill="#222"/>
+  </g>
+</svg>

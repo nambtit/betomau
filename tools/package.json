@@ -1,0 +1,17 @@
+{
+  "name": "baby-coloring-book-tools",
+  "private": true,
+  "type": "module",
+  "description": "Build and review tools for the coloring pages. The website itself is static and needs no build to run.",
+  "scripts": {
+    "build": "node generate-learning-pages.mjs && node build-site.mjs",
+    "validate": "node validate.mjs",
+    "sheet": "node sheet.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "^1.3.4"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.43.1"
+  }
+}

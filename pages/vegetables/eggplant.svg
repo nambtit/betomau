@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Eggplant" data-vi="Quả cà tím" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M548 214 C556 170 574 130 604 98 L630 118 C604 146 590 180 584 220 Z"/>
+    <path d="M480 250 C420 304 330 330 250 420 C166 512 170 646 270 704 C370 762 524 720 594 620 C654 532 646 420 626 340 C616 290 604 262 584 242 C562 222 504 228 480 250 Z"/>
+    <path d="M466 262 C480 204 552 184 610 212 C646 232 658 276 650 316 L612 302 L602 380 L562 318 L514 392 L506 320 L440 346 L466 292 Z"/>
+    <path d="M590 470 C596 520 586 566 560 604" fill="none" stroke-width="10"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Basketball" data-vi="Quả bóng rổ" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M230 190 Q285 295 285 400 L130 400 A270 270 0 0 1 230 190 Z"/>
+      <path d="M230 190 Q285 295 285 400 L400 400 L400 130 A270 270 0 0 0 230 190 Z"/>
+      <path d="M285 400 Q285 505 230 610 A270 270 0 0 1 130 400 Z"/>
+      <path d="M285 400 Q285 505 230 610 A270 270 0 0 0 400 670 L400 400 Z"/>
+    </g>
+    <g transform="matrix(-1 0 0 1 800 0)">
+      <path d="M230 190 Q285 295 285 400 L130 400 A270 270 0 0 1 230 190 Z"/>
+      <path d="M230 190 Q285 295 285 400 L400 400 L400 130 A270 270 0 0 0 230 190 Z"/>
+      <path d="M285 400 Q285 505 230 610 A270 270 0 0 1 130 400 Z"/>
+      <path d="M285 400 Q285 505 230 610 A270 270 0 0 0 400 670 L400 400 Z"/>
+    </g>
+    <circle cx="400" cy="400" r="270" fill="none" stroke-width="14"/>
+  </g>
+</svg>

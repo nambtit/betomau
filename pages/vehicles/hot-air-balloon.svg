@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Hot Air Balloon" data-vi="Khinh khí cầu" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M335 575 L348 642 M465 575 L452 642" fill="none" stroke-width="10"/>
+    <path d="M400 95 C565 95 655 210 655 335 C655 450 560 520 480 575 L320 575 C240 520 145 450 145 335 C145 210 235 95 400 95 Z"/>
+    <path d="M400 95 C330 140 300 245 305 340 C310 450 345 525 355 575 L445 575 C455 525 490 450 495 340 C500 245 470 140 400 95 Z"/>
+    <rect x="315" y="562" width="170" height="30" rx="12"/>
+    <path d="M335 650 L465 650 L452 728 C450 738 444 742 434 742 L366 742 C356 742 350 738 348 728 Z"/>
+    <rect x="322" y="636" width="156" height="28" rx="12"/>
+  </g>
+</svg>

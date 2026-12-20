@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bowl of Rice" data-vi="Bát cơm" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M545.8 475.1 L667.7 125.8 L692.3 134.2 L574.2 484.9 Z"/>
+    <path d="M586.1 474.2 L723 150.2 L747 159.8 L613.9 485.8 Z"/>
+    <path d="M142 430 A52 52 0 0 1 158 356 A52 52 0 0 1 202 292 A52 52 0 0 1 271 244 A52 52 0 0 1 355 218 A52 52 0 0 1 445 218 A52 52 0 0 1 529 244 A52 52 0 0 1 598 292 A52 52 0 0 1 642 356 A52 52 0 0 1 658 430 Z"/>
+    <path d="M300 655 L500 655 L512 700 Q514 708 504 708 L296 708 Q286 708 288 700 Z"/>
+    <path d="M140 440 C150 595 270 668 400 668 C530 668 650 595 660 440 Z"/>
+    <rect x="120" y="415" width="560" height="44" rx="22"/>
+    <circle cx="335" cy="545" r="24" fill="#222"/>
+    <circle cx="465" cy="545" r="24" fill="#222"/>
+    <circle cx="343" cy="536" r="8" stroke="none"/>
+    <circle cx="473" cy="536" r="8" stroke="none"/>
+    <path d="M370 590 C385 612 415 612 430 590" fill="none" stroke-width="9"/>
+  </g>
+</svg>

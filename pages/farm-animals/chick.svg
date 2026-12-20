@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Chick" data-vi="Gà con" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="335" cy="700" rx="55" ry="28"/>
+    <ellipse cx="465" cy="700" rx="55" ry="28"/>
+    <path d="M232 450 C160 428 118 478 138 530 C156 572 210 572 242 540 Z"/>
+    <path d="M568 450 C640 428 682 478 662 530 C644 572 590 572 558 540 Z"/>
+    <ellipse cx="400" cy="510" rx="210" ry="185"/>
+    <circle cx="400" cy="300" r="155"/>
+    <path d="M392 148 C380 112 396 92 420 98 C404 108 402 124 410 144 M410 148 C420 120 444 112 460 124" fill="none" stroke-width="10"/>
+    <circle cx="338" cy="282" r="28" fill="#222"/>
+    <circle cx="462" cy="282" r="28" fill="#222"/>
+    <circle cx="348" cy="271" r="10" stroke="none"/>
+    <circle cx="472" cy="271" r="10" stroke="none"/>
+    <path d="M362 330 Q400 312 438 330 L400 376 Z"/>
+    <path d="M330 560 Q365 590 400 560 Q435 590 470 560" fill="none" stroke-width="9"/>
+  </g>
+</svg>

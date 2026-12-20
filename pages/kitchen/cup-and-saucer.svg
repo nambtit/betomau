@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cup and Saucer" data-vi="Tách trà" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="620" rx="300" ry="70"/>
+    <ellipse cx="400" cy="612" rx="170" ry="36" fill="none" stroke-width="9"/>
+    <path d="M540 410 C650 385 690 460 650 520 C625 560 575 570 540 560 L548 525 C580 530 605 515 615 495 C632 460 610 435 545 450 Z"/>
+    <path d="M230 360 L570 360 C570 520 500 615 400 615 C300 615 230 520 230 360 Z"/>
+    <ellipse cx="400" cy="360" rx="170" ry="38"/>
+    <ellipse cx="400" cy="366" rx="145" ry="26"/>
+    <path d="M400 540 C340 500 330 455 360 445 C380 440 396 452 400 466 C404 452 420 440 440 445 C470 455 460 500 400 540 Z" stroke-width="10"/>
+    <path d="M340 290 C315 260 365 240 340 205 M400 280 C375 245 425 225 400 185 M460 290 C435 260 485 240 460 205" fill="none" stroke-width="9"/>
+  </g>
+</svg>

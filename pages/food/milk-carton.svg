@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Milk Carton" data-vi="Hộp sữa" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(-20 0)">
+    <path d="M290 214 L550 214 L550 165 L290 165 Z"/>
+    <path d="M490 330 L610 290 L610 660 L490 700 Z"/>
+    <path d="M490 330 L610 290 L550 210 Z"/>
+    <path d="M230 330 L490 330 L550 210 L290 210 Z"/>
+    <rect x="230" y="330" width="260" height="370" rx="6"/>
+    <path d="M230 430 Q275 405 320 430 Q365 455 410 430 Q450 408 490 430 L490 700 L230 700 Z"/>
+    <circle cx="315" cy="520" r="20" fill="#222"/>
+    <circle cx="405" cy="520" r="20" fill="#222"/>
+    <circle cx="321" cy="513" r="7" stroke="none"/>
+    <circle cx="411" cy="513" r="7" stroke="none"/>
+    <path d="M335 565 C350 585 370 585 385 565" fill="none" stroke-width="9"/>
+    </g>
+  </g>
+</svg>

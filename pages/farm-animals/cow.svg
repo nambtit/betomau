@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cow" data-vi="Con bò" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M650 380 C690 400 702 440 696 490" fill="none" stroke-width="10"/>
+    <path d="M696 476 C722 490 726 530 700 552 C676 532 672 495 696 476 Z"/>
+    <rect x="300" y="500" width="62" height="160" rx="18"/>
+    <rect x="378" y="500" width="62" height="160" rx="18"/>
+    <rect x="512" y="500" width="62" height="160" rx="18"/>
+    <rect x="590" y="500" width="62" height="160" rx="18"/>
+    <rect x="296" y="640" width="70" height="48" rx="14"/>
+    <rect x="374" y="640" width="70" height="48" rx="14"/>
+    <rect x="508" y="640" width="70" height="48" rx="14"/>
+    <rect x="586" y="640" width="70" height="48" rx="14"/>
+    <ellipse cx="476" cy="566" rx="44" ry="32"/>
+    <path d="M300 318 C420 296 560 298 625 318 C685 338 694 430 674 500 C662 548 624 572 562 572 L330 572 C272 572 252 532 252 462 C252 382 262 328 300 318 Z"/>
+    <path d="M532 368 C552 344 602 348 618 378 C632 408 612 440 576 440 C540 440 518 398 532 368 Z"/>
+    <path d="M396 432 C416 410 462 416 470 446 C478 480 448 500 418 494 C384 488 376 456 396 432 Z"/>
+    <path d="M186 206 C174 180 170 158 180 136 C202 152 218 174 218 196 Z"/>
+    <path d="M294 206 C306 180 310 158 300 136 C278 152 262 174 262 196 Z"/>
+    <ellipse cx="122" cy="262" rx="50" ry="24" transform="rotate(-18 122 262)"/>
+    <ellipse cx="358" cy="262" rx="50" ry="24" transform="rotate(18 358 262)"/>
+    <ellipse cx="240" cy="282" rx="105" ry="112"/>
+    <ellipse cx="240" cy="378" rx="96" ry="62"/>
+    <ellipse cx="206" cy="374" rx="13" ry="18" fill="#222"/>
+    <ellipse cx="274" cy="374" rx="13" ry="18" fill="#222"/>
+    <path d="M214 410 Q240 424 266 410" fill="none" stroke-width="9"/>
+    <circle cx="200" cy="262" r="24" fill="#222"/>
+    <circle cx="280" cy="262" r="24" fill="#222"/>
+    <circle cx="208" cy="253" r="8" stroke="none"/>
+    <circle cx="288" cy="253" r="8" stroke="none"/>
+    <path d="M90 720 Q110 690 120 720 M130 720 Q140 680 160 720 M640 720 Q660 690 670 720 M680 720 Q690 680 710 720" fill="none" stroke-width="8"/>
+  </g>
+</svg>

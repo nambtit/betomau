@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Ice Cream Cone" data-vi="Kem ốc quế" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M280 420 L520 420 L408 742 C405 750 395 750 392 742 Z"/>
+    <path d="M306 468 L450 596 M340 564 L417 692 M494 468 L350 596 M460 564 L383 692" fill="none" stroke-width="9"/>
+    <path d="M235 420 C195 300 260 160 400 160 C540 160 605 300 565 420 C555 455 520 455 512 425 C500 475 455 475 450 432 C440 458 405 462 397 434 C385 485 340 485 336 434 C325 460 290 460 283 430 C270 452 240 450 235 420 Z"/>
+    <path d="M400 118 C405 85 420 62 450 48" fill="none" stroke-width="10"/>
+    <circle cx="400" cy="150" r="40"/>
+    <path d="M388 130 C392 124 398 121 404 120" fill="none" stroke-width="8"/>
+    <circle cx="335" cy="300" r="24" fill="#222"/>
+    <circle cx="465" cy="300" r="24" fill="#222"/>
+    <circle cx="343" cy="291" r="8" stroke="none"/>
+    <circle cx="473" cy="291" r="8" stroke="none"/>
+    <path d="M365 345 C380 370 420 370 435 345" fill="none" stroke-width="9"/>
+  </g>
+</svg>

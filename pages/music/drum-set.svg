@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Drum Set" data-vi="Bộ trống" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 712 H740" fill="none" stroke-width="10"/>
+    <path d="M150 260 V600 M150 600 L100 710 M150 600 L200 710 M660 230 V470" fill="none" stroke-width="10"/>
+    <ellipse cx="150" cy="258" rx="105" ry="24" transform="rotate(-8 150 258)"/>
+    <circle cx="150" cy="243" r="12" fill="#222" stroke="none"/>
+    <ellipse cx="660" cy="228" rx="100" ry="24" transform="rotate(8 660 228)"/>
+    <circle cx="660" cy="213" r="12" fill="#222" stroke="none"/>
+    <path d="M290 640 L260 712 M510 640 L540 712" fill="none" stroke-width="12"/>
+    <rect x="380" y="300" width="40" height="60"/>
+    <path d="M250 290 V350 A70 26 0 0 0 390 350 V290 Z"/>
+    <ellipse cx="320" cy="290" rx="70" ry="26"/>
+    <path d="M410 290 V350 A70 26 0 0 0 550 350 V290 Z"/>
+    <ellipse cx="480" cy="290" rx="70" ry="26"/>
+    <circle cx="400" cy="525" r="178"/>
+    <circle cx="400" cy="525" r="140"/>
+    <polygon points="400,435 423,494 486,497 437,536 454,597 400,562 346,597 363,536 314,497 377,494"/>
+    <path d="M170 560 L120 710 M170 560 L220 710 M170 560 V710" fill="none" stroke-width="10"/>
+    <path d="M80 480 V535 A90 28 0 0 0 260 535 V480 Z"/>
+    <path d="M80 535 A90 28 0 0 0 260 535 V560 A90 28 0 0 1 80 560 Z" stroke-width="10"/>
+    <ellipse cx="170" cy="480" rx="90" ry="28"/>
+    <path d="M580 650 L570 712 M690 650 L700 712" fill="none" stroke-width="12"/>
+    <path d="M555 485 V640 A80 26 0 0 0 715 640 V485 Z"/>
+    <ellipse cx="635" cy="485" rx="80" ry="26"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Raccoon" data-vi="Gấu mèo" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M195 300 C180 230 190 160 225 130 C270 140 320 180 345 225 Z"/>
+    <path d="M605 300 C620 230 610 160 575 130 C530 140 480 180 455 225 Z"/>
+    <path d="M222 260 C215 220 220 185 238 168 C265 178 290 200 305 225 Z" stroke-width="9"/>
+    <path d="M578 260 C585 220 580 185 562 168 C535 178 510 200 495 225 Z" stroke-width="9"/>
+    <path d="M400 205 C540 205 620 275 630 375 L700 430 L632 462 C610 565 505 630 400 630 C295 630 190 565 168 462 L100 430 L170 375 C180 275 260 205 400 205 Z"/>
+    <path d="M178 400 C225 335 330 330 372 382 Q400 412 428 382 C470 330 575 335 622 400 C602 478 520 488 466 455 Q400 432 334 455 C280 488 198 478 178 400 Z"/>
+    <ellipse cx="400" cy="530" rx="86" ry="64"/>
+    <circle cx="295" cy="405" r="28" fill="#222"/>
+    <circle cx="505" cy="405" r="28" fill="#222"/>
+    <circle cx="305" cy="395" r="9" stroke="none"/>
+    <circle cx="515" cy="395" r="9" stroke="none"/>
+    <ellipse cx="400" cy="500" rx="32" ry="22" fill="#222" stroke-width="8"/>
+    <path d="M400 522 L400 548 M368 552 Q384 568 400 548 Q416 568 432 552" fill="none" stroke-width="9"/>
+  </g>
+</svg>

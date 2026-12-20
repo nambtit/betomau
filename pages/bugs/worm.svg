@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Worm" data-vi="Con giun" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 670 L740 670" fill="none"/>
+    <circle cx="150" cy="160" r="58"/>
+    <path d="M150 72 L150 52 M150 248 L150 268 M70 160 L52 160 M230 160 L248 160 M88 98 L74 84 M212 98 L226 84 M88 222 L74 236 M212 222 L226 236" fill="none" stroke-width="10"/>
+    <path d="M100 600 C100 550 150 540 200 540 C290 540 320 460 400 460 C480 460 500 540 545 530 C590 520 585 440 590 360 L700 360 C700 470 690 620 580 630 C510 636 480 570 400 570 C330 570 300 640 210 640 C150 640 100 640 100 600 Z"/>
+    <path d="M230 545 Q250 590 245 637 M330 505 Q350 550 345 600 M455 470 Q440 515 455 560 M590 450 Q640 465 697 455" fill="none" stroke-width="9"/>
+    <circle cx="645" cy="290" r="110"/>
+    <circle cx="605" cy="275" r="24" fill="#222"/>
+    <circle cx="685" cy="275" r="24" fill="#222"/>
+    <circle cx="612" cy="267" r="8" stroke="none"/>
+    <circle cx="692" cy="267" r="8" stroke="none"/>
+    <path d="M610 330 Q645 360 680 330" fill="none" stroke-width="9"/>
+  </g>
+</svg>

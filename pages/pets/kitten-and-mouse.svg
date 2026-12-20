@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Kitten And Mouse" data-vi="Mèo con và chuột nhắt" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M44 640 L756 640 M44 700 L756 700" fill="none" stroke-width="10"/>
+    <path d="M580 700 L580 560 C580 470 730 470 730 560 L730 700 Z"/>
+    <rect x="80" y="90" width="170" height="140" rx="8"/>
+    <rect x="104" y="114" width="122" height="92" rx="4"/>
+    <path d="M118 194 L150 150 L172 176 L188 160 L212 194 Z" fill="none" stroke-width="8"/>
+    <g transform="translate(-52 201) scale(0.68)" stroke-width="17.6">
+      <path d="M560 640 C700 640 720 520 660 470 C630 445 600 470 620 500 C650 540 620 590 560 590 Z"/>
+      <path d="M250 700 C230 560 280 470 400 470 C520 470 570 560 550 700 Z"/>
+      <ellipse cx="330" cy="700" rx="60" ry="34"/>
+      <ellipse cx="470" cy="700" rx="60" ry="34"/>
+      <path d="M215 250 L200 90 L330 170 Z"/>
+      <path d="M585 250 L600 90 L470 170 Z"/>
+      <path d="M232 220 L226 135 L292 178 Z" stroke-width="13"/>
+      <path d="M568 220 L574 135 L508 178 Z" stroke-width="13"/>
+      <ellipse cx="400" cy="320" rx="215" ry="180"/>
+      <circle cx="350" cy="300" r="38" fill="#222"/>
+      <circle cx="510" cy="300" r="38" fill="#222"/>
+      <circle cx="362" cy="286" r="13" stroke="none"/>
+      <circle cx="522" cy="286" r="13" stroke="none"/>
+      <path d="M378 352 L422 352 L400 378 Z" fill="#222" stroke-width="12"/>
+      <path d="M400 378 C395 410 360 415 350 395 M400 378 C405 410 440 415 450 395" fill="none" stroke-width="13"/>
+      <path d="M250 350 L150 330 M250 380 L150 395 M550 350 L650 330 M550 380 L650 395" fill="none" stroke-width="12"/>
+    </g>
+    <g transform="translate(436 449) scale(0.36)" stroke-width="33">
+      <path d="M500 640 C630 670 710 590 670 520 C648 482 600 500 618 536" fill="none"/>
+      <path d="M290 620 C270 520 320 420 400 420 C480 420 530 520 510 620 C500 680 300 680 290 620 Z"/>
+      <ellipse cx="340" cy="672" rx="48" ry="24"/>
+      <ellipse cx="460" cy="672" rx="48" ry="24"/>
+      <circle cx="236" cy="196" r="100"/>
+      <circle cx="564" cy="196" r="100"/>
+      <ellipse cx="400" cy="320" rx="172" ry="150"/>
+      <ellipse cx="400" cy="372" rx="36" ry="28" fill="#222"/>
+      <circle cx="320" cy="300" r="36" fill="#222"/>
+      <circle cx="480" cy="300" r="36" fill="#222"/>
+      <circle cx="333" cy="286" r="13" stroke="none"/>
+      <circle cx="493" cy="286" r="13" stroke="none"/>
+    </g>
+  </g>
+</svg>

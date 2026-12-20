@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Saxophone" data-vi="Kèn saxophone" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M318 184 C318 120 270 86 205 82 L200 114 C250 120 288 146 290 184 Z"/>
+    <path d="M210 82 C185 76 160 84 150 96 C160 110 185 118 206 114 Z"/>
+    <path d="M300 190 L290 590 C285 715 575 715 592 560 L655 290 L480 330 C498 410 500 480 478 545 C462 600 385 605 378 555 L370 190 Z"/>
+    <ellipse cx="567" cy="310" rx="92" ry="38" transform="rotate(-13 567 310)"/>
+    <ellipse cx="567" cy="310" rx="62" ry="20" transform="rotate(-13 567 310)" stroke-width="9"/>
+    <rect x="290" y="172" width="90" height="30" rx="10"/>
+    <circle cx="334" cy="270" r="24"/>
+    <circle cx="333" cy="340" r="24"/>
+    <circle cx="332" cy="410" r="24"/>
+    <circle cx="331" cy="480" r="24"/>
+    <circle cx="545" cy="440" r="28"/>
+    <circle cx="530" cy="520" r="28"/>
+    <path d="M330 640 C380 670 450 670 500 640" fill="none" stroke-width="9"/>
+  </g>
+</svg>

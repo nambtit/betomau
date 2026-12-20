@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Boot" data-vi="Giày bốt" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M190 645 L190 250 L440 250 L440 440 Q450 470 490 480 L600 500 Q680 515 685 580 L685 645 Z"/>
+    <path d="M575 497 Q680 515 685 580 L685 645 L595 645 Q605 560 575 497 Z"/>
+    <rect x="190" y="390" width="250" height="64"/>
+    <rect x="390" y="378" width="70" height="88" rx="12"/>
+    <rect x="170" y="632" width="535" height="56" rx="24"/>
+    <path d="M165 270 Q145 228 188 208 Q198 160 250 176 Q282 144 318 172 Q352 146 388 176 Q434 160 448 208 Q488 226 465 270 Q425 302 384 280 Q343 306 302 280 Q262 306 222 280 Q190 302 165 270 Z"/>
+  </g>
+</svg>

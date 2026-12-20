@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Light Bulb" data-vi="Bóng đèn" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M310 525 C310 455 230 410 230 295 C230 185 305 120 400 120 C495 120 570 185 570 295 C570 410 490 455 490 525 Z"/>
+    <path d="M360 520 L360 400 M440 520 L440 400 M360 400 Q370 350 385 390 Q400 430 415 390 Q430 350 440 400" fill="none" stroke-width="9"/>
+    <path d="M285 280 C285 230 315 195 355 182" fill="none" stroke-width="10"/>
+    <rect x="300" y="515" width="200" height="52" rx="16"/>
+    <rect x="310" y="567" width="180" height="48" rx="16"/>
+    <rect x="320" y="615" width="160" height="46" rx="16"/>
+    <path d="M350 661 L450 661 Q440 712 400 712 Q360 712 350 661 Z"/>
+    <path d="M400 60 L400 88 M190 130 L212 152 M610 130 L588 152 M120 300 L150 300 M680 300 L650 300 M175 470 L200 450 M625 470 L600 450" fill="none" stroke-width="10"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Magic Lamp" data-vi="Cây đèn thần" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="590" cy="190" r="52"/>
+    <circle cx="660" cy="262" r="40"/>
+    <circle cx="705" cy="325" r="28"/>
+    <path d="M470 150 Q475 185 510 190 Q475 195 470 230 Q465 195 430 190 Q465 185 470 150 Z"/>
+    <path d="M700 110 Q704 138 730 142 Q704 146 700 174 Q696 146 670 142 Q696 138 700 110 Z"/>
+    <ellipse cx="400" cy="655" rx="125" ry="28"/>
+    <rect x="335" y="590" width="130" height="58" rx="14"/>
+    <path d="M560 470 C620 470 660 430 700 385 C712 372 735 378 726 396 C695 460 650 520 590 545 Z"/>
+    <path d="M215 460 C120 440 100 578 205 572 L212 535 C150 542 155 492 215 497 Z"/>
+    <ellipse cx="400" cy="510" rx="200" ry="100"/>
+    <path d="M215 485 Q400 545 585 485" fill="none" stroke-width="9"/>
+    <path d="M400 525 L425 550 L400 575 L375 550 Z M300 515 L320 535 L300 555 L280 535 Z M500 515 L520 535 L500 555 L480 535 Z" stroke-width="9"/>
+    <ellipse cx="400" cy="418" rx="108" ry="24"/>
+    <circle cx="400" cy="340" r="24"/>
+    <path d="M318 418 C318 348 482 348 482 418 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cat" data-vi="Con mèo" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M182 340 L168 104 L350 214 Z"/>
+    <path d="M618 340 L632 104 L450 214 Z"/>
+    <path d="M206 290 L200 160 L300 222 Z" stroke-width="9"/>
+    <path d="M594 290 L600 160 L500 222 Z" stroke-width="9"/>
+    <path d="M148 430 C148 280 260 196 400 196 C540 196 652 280 652 430 C652 470 684 500 642 522 C664 562 626 594 592 592 C542 642 470 662 400 662 C330 662 258 642 208 592 C174 594 136 562 158 522 C116 500 148 470 148 430 Z"/>
+    <path d="M372 230 L378 282 M400 224 L400 288 M428 230 L422 282" fill="none" stroke-width="9"/>
+    <ellipse cx="300" cy="400" rx="42" ry="50" fill="#222"/>
+    <ellipse cx="500" cy="400" rx="42" ry="50" fill="#222"/>
+    <circle cx="314" cy="382" r="14" stroke="none"/>
+    <circle cx="514" cy="382" r="14" stroke="none"/>
+    <path d="M374 474 L426 474 L400 502 Z" fill="#222" stroke-width="8"/>
+    <path d="M400 502 C395 536 360 540 348 518 M400 502 C405 536 440 540 452 518" fill="none" stroke-width="10"/>
+    <path d="M270 490 L120 466 M270 520 L124 540 M530 490 L680 466 M530 520 L676 540" fill="none" stroke-width="8"/>
+  </g>
+</svg>

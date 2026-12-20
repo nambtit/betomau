@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Block Tower" data-vi="Tháp xếp khối" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M165 715 V555 H635 V715 H492 A92 92 0 0 0 308 715 Z"/>
+    <rect x="225" y="380" width="175" height="175"/>
+    <rect x="400" y="380" width="175" height="175"/>
+    <rect x="190" y="305" width="420" height="75"/>
+    <polygon points="235,305 565,305 400,100"/>
+  </g>
+</svg>

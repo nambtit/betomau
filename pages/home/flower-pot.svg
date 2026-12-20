@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Flower Pot" data-vi="Chậu hoa" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 490 L400 260" fill="none" stroke-width="16"/>
+    <path d="M400 440 Q320 360 255 395 Q315 465 400 440 Z"/>
+    <path d="M400 390 Q480 310 545 345 Q485 415 400 390 Z"/>
+    <g>
+      <ellipse cx="400" cy="125" rx="40" ry="60"/>
+      <ellipse cx="400" cy="125" rx="40" ry="60" transform="rotate(45 400 220)"/>
+      <ellipse cx="400" cy="125" rx="40" ry="60" transform="rotate(90 400 220)"/>
+      <ellipse cx="400" cy="125" rx="40" ry="60" transform="rotate(135 400 220)"/>
+      <ellipse cx="400" cy="125" rx="40" ry="60" transform="rotate(180 400 220)"/>
+      <ellipse cx="400" cy="125" rx="40" ry="60" transform="rotate(225 400 220)"/>
+      <ellipse cx="400" cy="125" rx="40" ry="60" transform="rotate(270 400 220)"/>
+      <ellipse cx="400" cy="125" rx="40" ry="60" transform="rotate(315 400 220)"/>
+    </g>
+    <circle cx="400" cy="220" r="58"/>
+    <path d="M245 535 L555 535 L515 715 L285 715 Z"/>
+    <rect x="215" y="480" width="370" height="70" rx="14"/>
+    <circle cx="350" cy="610" r="12" fill="#222"/>
+    <circle cx="450" cy="610" r="12" fill="#222"/>
+    <path d="M365 645 Q400 675 435 645" fill="none" stroke-width="10"/>
+  </g>
+</svg>

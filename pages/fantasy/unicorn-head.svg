@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Unicorn Head" data-vi="Đầu kỳ lân" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M440 210 C520 150 625 180 645 265 C605 255 575 265 562 292 Z"/>
+    <path d="M560 290 C625 290 665 352 655 425 C625 405 592 405 565 415 Z"/>
+    <path d="M565 412 C612 432 635 502 615 565 C595 535 565 525 542 525 Z"/>
+    <path d="M290 255 L250 125 L350 215 Z"/>
+    <path d="M510 255 L550 125 L450 215 Z"/>
+    <path d="M400 200 C500 200 560 270 560 370 C560 440 530 470 520 520 C510 600 460 645 400 645 C340 645 290 600 280 520 C270 470 240 440 240 370 C240 270 300 200 400 200 Z"/>
+    <path d="M290 245 L265 160 L330 220 Z M510 245 L535 160 L470 220 Z" stroke-width="9"/>
+    <ellipse cx="400" cy="565" rx="112" ry="78"/>
+    <ellipse cx="365" cy="560" rx="11" ry="15" fill="#222"/>
+    <ellipse cx="435" cy="560" rx="11" ry="15" fill="#222"/>
+    <path d="M370 605 Q400 625 430 605" fill="none" stroke-width="9"/>
+    <path d="M370 215 L400 45 L430 215 Z"/>
+    <path d="M378 170 L422 182 M386 128 L416 136 M393 88 L410 92" fill="none" stroke-width="8"/>
+    <path d="M405 212 C360 205 318 238 312 292 C345 285 372 262 392 235 C402 258 425 275 458 280 C452 245 435 220 405 212 Z"/>
+    <circle cx="330" cy="395" r="28" fill="#222"/>
+    <circle cx="470" cy="395" r="28" fill="#222"/>
+    <circle cx="339" cy="385" r="9" stroke="none"/>
+    <circle cx="479" cy="385" r="9" stroke="none"/>
+    <path d="M302 372 L288 358 M300 395 L282 393 M498 372 L512 358 M500 395 L518 393" fill="none" stroke-width="8"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Banana" data-vi="Quả chuối" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M540 232 C536 190 538 155 548 122 L600 124 C598 160 600 192 608 226 Z"/>
+    <rect x="540" y="102" width="68" height="36" rx="10"/>
+    <path d="M608 222 C700 420 590 670 330 690 C250 696 185 676 148 644 C134 632 130 616 140 604 C250 616 350 570 420 490 C490 410 525 330 538 232 C560 216 590 212 608 222 Z"/>
+    <path d="M148 644 C134 632 130 616 140 604 C152 606 166 608 180 608 C176 624 166 638 148 644 Z" fill="#222" stroke-width="8"/>
+    <path d="M582 260 C622 430 540 590 330 650" fill="none" stroke-width="9"/>
+  </g>
+</svg>

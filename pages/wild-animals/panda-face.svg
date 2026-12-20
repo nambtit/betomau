@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Panda" data-vi="Gấu trúc" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="232" cy="215" r="78"/>
+    <circle cx="568" cy="215" r="78"/>
+    <ellipse cx="400" cy="420" rx="250" ry="220"/>
+    <ellipse cx="300" cy="400" rx="62" ry="84" transform="rotate(35 300 400)"/>
+    <ellipse cx="500" cy="400" rx="62" ry="84" transform="rotate(-35 500 400)"/>
+    <circle cx="308" cy="385" r="27" fill="#222"/>
+    <circle cx="492" cy="385" r="27" fill="#222"/>
+    <circle cx="317" cy="375" r="9" stroke="none"/>
+    <circle cx="501" cy="375" r="9" stroke="none"/>
+    <path d="M362 478 Q400 466 438 478 Q436 506 400 518 Q364 506 362 478 Z" fill="#222" stroke-width="8"/>
+    <path d="M400 518 L400 545 M352 540 Q375 568 400 545 Q425 568 448 540" fill="none" stroke-width="9"/>
+  </g>
+</svg>

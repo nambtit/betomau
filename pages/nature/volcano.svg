@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Volcano" data-vi="Núi lửa" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 130 A40.8 40.8 0 0 1 480.3 144 A27.8 27.8 0 0 1 523.1 179.6 A21.5 21.5 0 0 1 508.3 220 A35.3 35.3 0 0 1 442.8 246.4 A42.8 42.8 0 0 1 357.2 246.4 A35.3 35.3 0 0 1 291.7 220 A21.5 21.5 0 0 1 276.9 179.6 A27.8 27.8 0 0 1 319.7 144 A40.8 40.8 0 0 1 400 130 Z"/>
+    <g transform="translate(235 265) rotate(135)"><path d="M0 -50 C22 -20 36 0 36 22 C36 44 20 56 0 56 C-20 56 -36 44 -36 22 C-36 0 -22 -20 0 -50 Z"/></g>
+    <g transform="translate(565 265) rotate(-135)"><path d="M0 -50 C22 -20 36 0 36 22 C36 44 20 56 0 56 C-20 56 -36 44 -36 22 C-36 0 -22 -20 0 -50 Z"/></g>
+    <path d="M120 690 L320 340 Q400 322 480 340 L680 690 Z"/>
+    <path d="M322 345 Q400 370 478 345 L505 395 Q492 435 472 408 Q455 470 430 415 Q410 455 392 412 Q368 468 348 410 Q330 440 298 388 Z"/>
+    <ellipse cx="400" cy="340" rx="80" ry="22"/>
+    <path d="M60 690 L740 690" fill="none"/>
+  </g>
+</svg>

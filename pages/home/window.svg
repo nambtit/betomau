@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Window" data-vi="Cửa sổ" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="210" y="180" width="380" height="430" rx="10"/>
+    <rect x="245" y="215" width="146" height="170" rx="6"/>
+    <rect x="409" y="215" width="146" height="170" rx="6"/>
+    <rect x="245" y="403" width="146" height="172" rx="6"/>
+    <rect x="409" y="403" width="146" height="172" rx="6"/>
+    <rect x="180" y="600" width="440" height="50" rx="12"/>
+    <path d="M90 150 L710 150" fill="none" stroke-width="20"/>
+    <g>
+      <path d="M115 150 L285 150 Q265 300 200 415 Q245 540 262 680 L115 680 Z"/>
+      <path d="M110 395 L212 401 L207 443 L110 437 Z"/>
+    </g>
+    <g transform="translate(800 0) scale(-1 1)">
+      <path d="M115 150 L285 150 Q265 300 200 415 Q245 540 262 680 L115 680 Z"/>
+      <path d="M110 395 L212 401 L207 443 L110 437 Z"/>
+    </g>
+    <circle cx="88" cy="150" r="26"/>
+    <circle cx="712" cy="150" r="26"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Puppy" data-vi="Chó con" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="420" rx="245" ry="228"/>
+    <path d="M169.8 342 A245 228 0 0 1 357.5 195.5 C392 262 392 340 352 392 C306 436 214 412 169.8 342 Z"/>
+    <path d="M196 238 C110 240 62 350 76 486 C86 566 152 586 188 534 C214 484 224 372 220 268 Z"/>
+    <path d="M604 238 C690 240 738 350 724 486 C714 566 648 586 612 534 C586 484 576 372 580 268 Z"/>
+    <ellipse cx="400" cy="488" rx="118" ry="86"/>
+    <path d="M372 520 C366 590 434 590 428 520 Z"/>
+    <path d="M400 474 L400 510 M346 512 Q374 540 400 510 Q426 540 454 512" fill="none" stroke-width="10"/>
+    <ellipse cx="400" cy="450" rx="44" ry="29" fill="#222"/>
+    <circle cx="320" cy="346" r="36" fill="#222"/>
+    <circle cx="480" cy="346" r="36" fill="#222"/>
+    <circle cx="332" cy="332" r="12" stroke="none"/>
+    <circle cx="492" cy="332" r="12" stroke="none"/>
+  </g>
+</svg>

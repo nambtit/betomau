@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Shark" data-vi="Cá mập" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M240 390 C190 330 130 260 95 205 C112 280 122 340 132 400 C122 450 112 500 100 545 C150 510 195 460 240 420 Z"/>
+    <path d="M380 275 C400 200 440 150 485 138 C472 190 482 240 502 265 Z"/>
+    <path d="M710 400 C700 330 640 280 560 270 C420 250 260 310 150 400 C190 430 230 450 270 465 C380 430 540 420 640 470 C690 440 710 420 710 400 Z"/>
+    <path d="M270 465 C380 510 560 520 640 470 C540 420 380 430 270 465 Z"/>
+    <path d="M445 470 C435 520 405 560 372 582 C445 585 495 545 515 482 Z"/>
+    <path d="M470 335 C455 360 455 385 470 405 M505 330 C490 355 490 380 505 400 M540 328 C525 352 525 377 540 396" fill="none" stroke-width="9"/>
+    <circle cx="612" cy="338" r="24" fill="#222"/>
+    <circle cx="620.4" cy="329.6" r="8.6" stroke="none"/>
+    <path d="M570 398 Q620 432 676 400" fill="none" stroke-width="10"/>
+  </g>
+</svg>

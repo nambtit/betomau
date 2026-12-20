@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Goldfish In A Bowl" data-vi="Cá vàng trong bể" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M301.2 178 A280 280 0 1 0 498.8 178 Z"/>
+    <path d="M163.6 290 Q222 270 281 290 Q340 310 400 290 Q460 270 518 290 Q577 310 636.4 290 A280 280 0 1 1 163.6 290 Z"/>
+    <path d="M212 652 C176 600 186 540 226 496 C240 540 252 600 246 652 Z"/>
+    <path d="M236 652 C236 590 256 545 298 524 C300 572 280 620 264 652 Z"/>
+    <path d="M214.8 650 A36 36 0 0 1 282 642 A40 40 0 0 1 352 646 A40 40 0 0 1 422 640 A40 40 0 0 1 492 646 A50 50 0 0 1 585.2 650 A280 280 0 0 1 214.8 650 Z"/>
+    <path d="M462 452 L560 392 C574 432 574 476 560 516 Z"/>
+    <path d="M318 394 C350 334 420 340 434 392 Z"/>
+    <ellipse cx="370" cy="452" rx="112" ry="76"/>
+    <path d="M374 474 C396 502 424 508 440 498 C430 476 404 466 374 474 Z"/>
+    <path d="M300 410 C318 430 318 474 300 494" fill="none" stroke-width="9"/>
+    <circle cx="300" cy="436" r="18" fill="#222"/>
+    <circle cx="306" cy="430" r="6" stroke="none"/>
+    <circle cx="240" cy="392" r="16" fill="none" stroke-width="8"/>
+    <circle cx="258" cy="336" r="13" fill="none" stroke-width="8"/>
+    <rect x="280" y="156" width="240" height="40" rx="20"/>
+  </g>
+</svg>

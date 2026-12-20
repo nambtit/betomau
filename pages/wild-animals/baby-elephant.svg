@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Baby Elephant" data-vi="Voi con" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(20 -30)">
+      <path d="M650 450 C690 470 700 510 685 545" fill="none" stroke-width="10"/>
+      <path d="M390 520 L390 680 Q390 695 405 695 L455 695 Q470 695 470 680 L470 520 Z"/>
+      <path d="M595 500 L595 680 Q595 695 610 695 L645 695 Q660 695 660 680 L660 500 Z"/>
+      <path d="M290 540 L290 700 Q290 715 305 715 L365 715 Q380 715 380 700 L380 540 Z"/>
+      <path d="M500 540 L500 700 Q500 715 515 715 L575 715 Q590 715 590 700 L590 540 Z"/>
+      <ellipse cx="450" cy="470" rx="210" ry="150"/>
+      <path d="M305 712 Q320 694 335 712 M335 712 Q350 694 365 712 M515 712 Q530 694 545 712 M545 712 Q560 694 575 712" fill="none" stroke-width="8"/>
+      <path d="M150 350 C90 380 55 440 60 510 C65 570 105 600 150 598 C190 596 212 560 200 525 A22 22 0 0 0 158 532 C162 548 155 556 145 555 C128 553 122 530 125 505 C128 460 150 430 180 418 Z"/>
+      <circle cx="240" cy="340" r="130"/>
+      <path d="M290 250 C380 215 425 300 412 380 C400 455 330 475 288 430 C265 380 268 300 290 250 Z"/>
+      <path d="M195 440 Q215 458 240 445" fill="none" stroke-width="9"/>
+      <circle cx="205" cy="318" r="23" fill="#222"/>
+      <circle cx="213" cy="310" r="8" stroke="none"/>
+    </g>
+  </g>
+</svg>

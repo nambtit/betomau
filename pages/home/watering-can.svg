@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Watering Can" data-vi="Bình tưới cây" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M175 345 Q290 130 405 345" fill="none" stroke-width="26"/>
+    <path d="M440 520 L585 318 L622 345 L455 595 Z"/>
+    <ellipse cx="615" cy="315" rx="42" ry="62" transform="rotate(36 615 315)"/>
+    <path d="M110 660 L135 370 Q140 340 170 340 L410 340 Q440 340 445 370 L470 660 Q470 690 440 690 L140 690 Q110 690 110 660 Z"/>
+    <path d="M131 410 L449 410" fill="none" stroke-width="10"/>
+    <g transform="translate(290 540)">
+      <circle cx="0" cy="-50" r="34"/>
+      <circle cx="48" cy="-15" r="34"/>
+      <circle cx="30" cy="42" r="34"/>
+      <circle cx="-30" cy="42" r="34"/>
+      <circle cx="-48" cy="-15" r="34"/>
+      <circle cx="0" cy="0" r="30"/>
+    </g>
+    <path transform="translate(665 420)" d="M0 -32 C10 -15 22 0 22 12 C22 26 12 34 0 34 C-12 34 -22 26 -22 12 C-22 0 -10 -15 0 -32 Z" stroke-width="9"/>
+    <path transform="translate(715 500)" d="M0 -32 C10 -15 22 0 22 12 C22 26 12 34 0 34 C-12 34 -22 26 -22 12 C-22 0 -10 -15 0 -32 Z" stroke-width="9"/>
+    <path transform="translate(650 560)" d="M0 -32 C10 -15 22 0 22 12 C22 26 12 34 0 34 C-12 34 -22 26 -22 12 C-22 0 -10 -15 0 -32 Z" stroke-width="9"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cap" data-vi="Mũ lưỡi trai" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M110 520 C95 320 220 200 400 200 C560 200 670 310 660 470 Z"/>
+    <path d="M410 205 Q320 330 320 505 L560 482 Q540 300 410 205 Z"/>
+    <path transform="translate(440 370) scale(1.5)" d="M0 -36 L8.8 -12.1 L34.2 -11.1 L14.3 4.6 L21.2 29.1 L0 15 L-21.2 29.1 L-14.3 4.6 L-34.2 -11.1 L-8.8 -12.1 Z" stroke-width="8"/>
+    <path d="M470 488 Q610 430 700 480 Q748 510 715 545 Q640 590 500 565 Z"/>
+    <ellipse cx="405" cy="200" rx="38" ry="18"/>
+  </g>
+</svg>

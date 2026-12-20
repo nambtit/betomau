@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Praying Mantis" data-vi="Con bọ ngựa" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M425 470 L375 548 L345 650 M445 480 L455 565 L430 650 M480 500 L565 560 L610 650 M500 505 L520 580 L520 650" fill="none" stroke-width="11"/>
+    <path d="M70 652 Q400 632 730 652 L730 680 Q400 660 70 680 Z"/>
+    <path d="M150 648 C105 600 98 540 128 494 C182 528 192 600 150 648 Z"/>
+    <path d="M148 640 C140 600 136 560 130 510" fill="none" stroke-width="8"/>
+    <ellipse cx="570" cy="505" rx="152" ry="56" transform="rotate(12 570 505)"/>
+    <path d="M520 548 Q530 528 524 508 M580 560 Q592 540 586 520 M636 570 Q648 552 642 534" fill="none" stroke-width="8"/>
+    <path d="M436 468 C520 432 640 458 714 524 C640 536 520 522 452 502 C430 494 424 476 436 468 Z"/>
+    <path d="M460 482 C540 482 620 500 690 522" fill="none" stroke-width="8"/>
+    <rect x="271.6" y="381" width="138.8" height="36" rx="18" transform="rotate(142.9 341 399)"/>
+    <rect x="241.2" y="363" width="135.6" height="34" rx="17" transform="rotate(-79.8 309 380)"/>
+    <path d="M316 296 L346 296 C372 360 412 420 458 470 C450 492 432 500 420 494 C380 440 342 370 316 296 Z"/>
+    <rect x="249.6" y="358" width="138.8" height="36" rx="18" transform="rotate(142.9 319 376)"/>
+    <rect x="219.2" y="340" width="135.6" height="34" rx="17" transform="rotate(-79.8 287 357)"/>
+    <path d="M320 196 C310 150 282 122 250 114 M344 196 C356 150 386 124 418 118" fill="none" stroke-width="9"/>
+    <path d="M262 210 Q332 186 402 210 Q372 282 332 306 Q292 282 262 210 Z"/>
+    <circle cx="264" cy="206" r="36"/>
+    <circle cx="400" cy="206" r="36"/>
+    <circle cx="270" cy="208" r="17" fill="#222"/>
+    <circle cx="394" cy="208" r="17" fill="#222"/>
+    <circle cx="276" cy="202" r="6" stroke="none"/>
+    <circle cx="400" cy="202" r="6" stroke="none"/>
+    <path d="M312 256 Q332 272 352 256" fill="none" stroke-width="8"/>
+  </g>
+</svg>

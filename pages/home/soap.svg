@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Soap" data-vi="Xà phòng" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="150" y="440" width="500" height="240" rx="90"/>
+    <ellipse cx="400" cy="560" rx="160" ry="65"/>
+    <circle cx="300" cy="300" r="95"/>
+    <path d="M245 285 Q250 240 290 228" fill="none" stroke-width="10"/>
+    <circle cx="490" cy="205" r="70"/>
+    <path d="M450 195 Q455 162 482 153" fill="none" stroke-width="10"/>
+    <circle cx="560" cy="355" r="55"/>
+    <path d="M530 350 Q533 325 553 317" fill="none" stroke-width="9"/>
+    <circle cx="165" cy="170" r="45"/>
+  </g>
+</svg>

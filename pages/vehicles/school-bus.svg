@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="School Bus" data-vi="Xe buýt trường học" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0,-25)">
+      <path d="M590 380 L695 380 C718 380 732 394 732 416 L732 520 C732 537 722 547 705 547 L590 547 Z"/>
+      <rect x="70" y="230" width="550" height="317" rx="36"/>
+      <rect x="105" y="270" width="85" height="100" rx="12"/>
+      <rect x="210" y="270" width="85" height="100" rx="12"/>
+      <rect x="315" y="270" width="85" height="100" rx="12"/>
+      <rect x="420" y="270" width="85" height="100" rx="12"/>
+      <rect x="525" y="270" width="72" height="250" rx="10"/>
+      <rect x="538" y="288" width="46" height="90" rx="6" stroke-width="9"/>
+      <path d="M70 410 L525 410 M70 450 L525 450" fill="none" stroke-width="9"/>
+      <path d="M732 455 L712 455 C702 455 698 462 698 470 L698 482 C698 492 704 496 714 496 L732 496 Z" stroke-width="10"/>
+      <path d="M665 412 L705 412" fill="none" stroke-width="9"/>
+      <circle cx="200" cy="547" r="72"/>
+      <circle cx="200" cy="547" r="28"/>
+      <circle cx="640" cy="547" r="72"/>
+      <circle cx="640" cy="547" r="28"/>
+    </g>
+  </g>
+</svg>

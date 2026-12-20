@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Robot" data-vi="Người máy" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 118 V78" fill="none" stroke-width="10"/>
+    <circle cx="400" cy="62" r="24"/>
+    <rect x="236" y="170" width="40" height="84" rx="12"/>
+    <rect x="524" y="170" width="40" height="84" rx="12"/>
+    <rect x="183" y="360" width="62" height="175" rx="28"/>
+    <rect x="555" y="360" width="62" height="175" rx="28"/>
+    <circle cx="214" cy="558" r="40"/>
+    <circle cx="586" cy="558" r="40"/>
+    <rect x="290" y="595" width="76" height="90"/>
+    <rect x="434" y="595" width="76" height="90"/>
+    <rect x="268" y="676" width="118" height="50" rx="22"/>
+    <rect x="414" y="676" width="118" height="50" rx="22"/>
+    <rect x="365" y="295" width="70" height="45"/>
+    <rect x="235" y="335" width="330" height="270" rx="30"/>
+    <rect x="295" y="375" width="210" height="135" rx="18"/>
+    <path d="M400 488 C346 452 335 418 362 405 C382 396 398 412 400 424 C402 412 418 396 438 405 C465 418 454 452 400 488 Z"/>
+    <circle cx="335" cy="556" r="25"/>
+    <circle cx="400" cy="556" r="25"/>
+    <circle cx="465" cy="556" r="25"/>
+    <rect x="265" y="115" width="270" height="190" rx="32"/>
+    <circle cx="340" cy="195" r="44"/>
+    <circle cx="460" cy="195" r="44"/>
+    <circle cx="340" cy="195" r="20" fill="#222"/>
+    <circle cx="460" cy="195" r="20" fill="#222"/>
+    <circle cx="347" cy="188" r="7" stroke="none"/>
+    <circle cx="467" cy="188" r="7" stroke="none"/>
+    <rect x="335" y="252" width="130" height="34" rx="10"/>
+    <path d="M368 252 V286 M400 252 V286 M432 252 V286" fill="none" stroke-width="8"/>
+  </g>
+</svg>

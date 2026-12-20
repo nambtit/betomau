@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Blimp" data-vi="Khí cầu" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M190 300 L110 195 C104 186 108 178 120 178 L170 178 C182 178 190 183 196 192 L270 280 Z"/>
+    <path d="M190 440 L110 545 C104 554 108 562 120 562 L170 562 C182 562 190 557 196 548 L270 460 Z"/>
+    <path d="M370 495 L470 495 L460 520 L380 520 Z"/>
+    <rect x="335" y="510" width="170" height="68" rx="28"/>
+    <ellipse cx="425" cy="370" rx="305" ry="145"/>
+    <path d="M150 345 L65 325 C55 323 50 330 50 340 L50 400 C50 410 55 417 65 415 L150 395 Z"/>
+  </g>
+</svg>

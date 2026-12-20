@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Building Blocks" data-vi="Khối xếp hình" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="155,490 365,490 435,430 225,430"/>
+    <polygon points="365,490 575,490 645,430 435,430"/>
+    <polygon points="575,490 645,430 645,640 575,700"/>
+    <rect x="155" y="490" width="210" height="210"/>
+    <rect x="365" y="490" width="210" height="210"/>
+    <polygon points="260,280 470,280 540,220 330,220"/>
+    <polygon points="470,280 540,220 540,430 470,490"/>
+    <rect x="260" y="280" width="210" height="210"/>
+    <polygon transform="translate(260 600)" points="0,-70 18,-24 67,-22 29,9 41,57 0,30 -41,57 -29,9 -67,-22 -18,-24" stroke-width="10"/>
+    <circle cx="470" cy="595" r="62" stroke-width="10"/>
+    <path transform="translate(365 390)" d="M0 50 C-62 8 -78 -34 -48 -52 C-26 -64 -5 -50 0 -32 C5 -50 26 -64 48 -52 C78 -34 62 8 0 50 Z" stroke-width="10"/>
+  </g>
+</svg>

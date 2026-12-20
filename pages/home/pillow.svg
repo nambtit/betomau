@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pillow" data-vi="Cái gối" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M130 210 Q400 170 670 210 Q720 400 670 590 Q400 630 130 590 Q80 400 130 210 Z"/>
+    <path d="M130 210 Q160 240 175 265 M670 210 Q640 240 625 265 M130 590 Q160 560 175 535 M670 590 Q640 560 625 535" fill="none" stroke-width="9"/>
+    <path d="M280 380 Q320 420 360 380 M440 380 Q480 420 520 380" fill="none" stroke-width="10"/>
+    <path d="M370 470 Q400 495 430 470" fill="none" stroke-width="10"/>
+    <ellipse cx="270" cy="460" rx="42" ry="28"/>
+    <ellipse cx="530" cy="460" rx="42" ry="28"/>
+  </g>
+</svg>

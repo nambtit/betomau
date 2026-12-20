@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bear Cub" data-vi="Gấu con" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="282" cy="165" r="50"/>
+    <circle cx="518" cy="165" r="50"/>
+    <circle cx="282" cy="165" r="24" stroke-width="9"/>
+    <circle cx="518" cy="165" r="24" stroke-width="9"/>
+    <path d="M240 690 C215 560 270 420 400 420 C530 420 585 560 560 690 Z"/>
+    <ellipse cx="400" cy="585" rx="95" ry="90"/>
+    <ellipse cx="272" cy="548" rx="44" ry="78" transform="rotate(14 272 548)"/>
+    <ellipse cx="528" cy="548" rx="44" ry="78" transform="rotate(-14 528 548)"/>
+    <ellipse cx="305" cy="695" rx="80" ry="52"/>
+    <ellipse cx="495" cy="695" rx="80" ry="52"/>
+    <ellipse cx="305" cy="702" rx="34" ry="26" stroke-width="9"/>
+    <ellipse cx="495" cy="702" rx="34" ry="26" stroke-width="9"/>
+    <circle cx="400" cy="290" r="152"/>
+    <ellipse cx="400" cy="345" rx="66" ry="50"/>
+    <ellipse cx="400" cy="322" rx="24" ry="17" fill="#222" stroke-width="8"/>
+    <path d="M400 340 L400 358 M376 362 Q388 376 400 358 Q412 376 424 362" fill="none" stroke-width="8"/>
+    <circle cx="342" cy="268" r="23" fill="#222"/>
+    <circle cx="458" cy="268" r="23" fill="#222"/>
+    <circle cx="350" cy="260" r="8" stroke="none"/>
+    <circle cx="466" cy="260" r="8" stroke="none"/>
+  </g>
+</svg>

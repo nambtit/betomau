@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Potato" data-vi="Củ khoai tây" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M200 300 C250 200 420 190 530 230 C650 270 700 380 670 490 C640 610 490 650 360 630 C220 610 120 530 130 430 C134 380 160 340 200 300 Z"/>
+    <path d="M250 300 C262 290 278 286 292 290 M520 280 C534 274 550 276 560 286 M600 470 C606 484 604 500 594 510 M330 540 C344 548 360 548 372 540 M470 420 C482 412 498 412 508 420" fill="none" stroke-width="9"/>
+    <circle cx="270" cy="320" r="7" fill="#222" stroke="none"/>
+    <circle cx="540" cy="304" r="7" fill="#222" stroke="none"/>
+    <circle cx="580" cy="492" r="7" fill="#222" stroke="none"/>
+    <circle cx="350" cy="522" r="7" fill="#222" stroke="none"/>
+    <circle cx="488" cy="440" r="7" fill="#222" stroke="none"/>
+    <circle cx="220" cy="460" r="7" fill="#222" stroke="none"/>
+    <circle cx="400" cy="320" r="7" fill="#222" stroke="none"/>
+    <path d="M190 400 C196 360 214 334 240 318" fill="none" stroke-width="10"/>
+  </g>
+</svg>

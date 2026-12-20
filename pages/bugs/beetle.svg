@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Beetle" data-vi="Con bọ cánh cứng" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M285 310 L230 280 L185 300 M240 450 L170 440 L130 470 M260 590 L200 630 L190 690 M515 310 L570 280 L615 300 M560 450 L630 440 L670 470 M540 590 L600 630 L610 690" fill="none" stroke-width="14"/>
+    <path d="M365 130 C350 90 320 70 280 70 M435 130 C450 90 480 70 520 70" fill="none" stroke-width="10"/>
+    <circle cx="275" cy="70" r="17" fill="#222"/>
+    <circle cx="525" cy="70" r="17" fill="#222"/>
+    <circle cx="400" cy="190" r="90"/>
+    <circle cx="368" cy="175" r="18" fill="#222"/>
+    <circle cx="432" cy="175" r="18" fill="#222"/>
+    <circle cx="374" cy="169" r="6" stroke="none"/>
+    <circle cx="438" cy="169" r="6" stroke="none"/>
+    <path d="M375 215 Q400 236 425 215" fill="none" stroke-width="9"/>
+    <path d="M400 350 C330 350 230 380 230 500 C230 640 320 720 400 720 Z"/>
+    <path d="M400 350 C470 350 570 380 570 500 C570 640 480 720 400 720 Z"/>
+    <ellipse cx="400" cy="315" rx="140" ry="62"/>
+    <path d="M300 440 C300 400 330 385 355 385 M500 440 C500 400 470 385 445 385" fill="none" stroke-width="9"/>
+  </g>
+</svg>

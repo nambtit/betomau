@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Monochord" data-vi="Đàn bầu" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M180 250 V160 C204 176 224 190 214 218" fill="none" stroke-width="10"/>
+    <ellipse cx="154" cy="258" rx="30" ry="22" transform="rotate(-20 154 258)"/>
+    <path d="M340 230 V150 M430 210 V130" fill="none" stroke-width="10"/>
+    <polygon points="334,142 436,122 436,148 334,168"/>
+    <ellipse cx="314" cy="238" rx="30" ry="22" transform="rotate(-20 314 238)"/>
+    <ellipse cx="404" cy="218" rx="30" ry="22" transform="rotate(-20 404 218)"/>
+    <rect x="125" y="575" width="50" height="45" rx="8"/>
+    <rect x="615" y="575" width="50" height="45" rx="8"/>
+    <polygon points="75,490 700,490 730,455 105,455"/>
+    <polygon points="700,490 730,455 730,545 700,585"/>
+    <rect x="75" y="490" width="625" height="95" rx="6"/>
+    <ellipse cx="390" cy="538" rx="80" ry="24"/>
+    <path d="M622 472 C626 360 618 220 572 90 L590 84 C640 220 648 360 646 470 Z"/>
+    <path d="M630 404 L130 466" fill="none" stroke-width="7"/>
+    <path d="M630 280 C610 280 608 312 614 328 C548 346 545 432 632 442 C716 432 712 346 646 328 C652 312 650 280 630 280 Z"/>
+    <path d="M592 360 C598 340 610 330 625 326" fill="none" stroke-width="8"/>
+    <ellipse cx="118" cy="468" rx="28" ry="14"/>
+  </g>
+</svg>

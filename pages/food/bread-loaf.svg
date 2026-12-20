@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bread" data-vi="Ổ bánh mì gối" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M230 250 L450 190 L610 190 C740 190 745 335 680 345 L680 570 C680 585 672 592 658 596 L440 655 L200 560 Z"/>
+    <path d="M453 230 C583 230 588 365 523 375 L523 615 M526 210 C656 210 661 345 596 355 L596 595" fill="none" stroke-width="9"/>
+    <path d="M160 630 L160 400 C90 390 90 250 220 250 L380 250 C510 250 510 390 440 400 L440 630 C440 646 430 654 414 654 L186 654 C170 654 160 646 160 630 Z"/>
+    <path d="M196 614 L196 370 C150 356 160 286 225 286 L375 286 C440 286 450 356 404 370 L404 614 Z" fill="none" stroke-width="9"/>
+  </g>
+</svg>

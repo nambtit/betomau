@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pumpkin" data-vi="Quả bí ngô" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0 -30)">
+    <path d="M60 700 L740 700" fill="none"/>
+    <g transform="translate(430 528) scale(0.94)">
+      <path d="M-16 -160 C-20 -200 -12 -236 12 -266 L44 -248 C26 -224 20 -194 22 -160 Z" stroke-width="13"/>
+      <ellipse cx="-165" cy="10" rx="165" ry="160" stroke-width="13"/>
+      <ellipse cx="165" cy="10" rx="165" ry="160" stroke-width="13"/>
+      <ellipse cx="-88" cy="5" rx="145" ry="174" stroke-width="13"/>
+      <ellipse cx="88" cy="5" rx="145" ry="174" stroke-width="13"/>
+      <ellipse cx="0" cy="0" rx="112" ry="182" stroke-width="13"/>
+    </g>
+    <path d="M440 372 C470 300 560 272 630 302 C660 316 670 342 660 366 C630 398 520 412 440 372 Z"/>
+    <path d="M458 368 C518 340 588 326 648 334" fill="none" stroke-width="8"/>
+    <path d="M424 372 C390 320 320 300 280 320 C250 336 256 370 280 370 C300 370 304 350 290 344" fill="none" stroke-width="10"/>
+    <g transform="translate(150 640) scale(0.32)">
+      <path d="M-16 -160 C-20 -200 -12 -236 12 -266 L44 -248 C26 -224 20 -194 22 -160 Z" stroke-width="34"/>
+      <ellipse cx="-165" cy="10" rx="165" ry="160" stroke-width="34"/>
+      <ellipse cx="165" cy="10" rx="165" ry="160" stroke-width="34"/>
+      <ellipse cx="-88" cy="5" rx="145" ry="174" stroke-width="34"/>
+      <ellipse cx="88" cy="5" rx="145" ry="174" stroke-width="34"/>
+      <ellipse cx="0" cy="0" rx="112" ry="182" stroke-width="34"/>
+    </g>
+    <path d="M300 700 L288 654 M300 700 L304 646 M300 700 L322 658 M720 700 L706 656 M720 700 L724 648" fill="none" stroke-width="9"/>
+    </g>
+    <circle cx="155" cy="160" r="54"/>
+    <path d="M231 160 L257 160 M209 214 L227 232 M155 236 L155 262 M101 214 L83 232 M79 160 L53 160 M101 106 L83 88 M155 84 L155 58 M209 106 L227 88" fill="none" stroke-width="10"/>
+    <path d="M540 190 C520 190 506 174 510 156 C514 136 536 128 552 134 C560 108 590 96 614 108 C630 92 664 96 674 120 C700 120 716 140 710 162 C706 180 690 190 674 190 Z"/>
+  </g>
+</svg>

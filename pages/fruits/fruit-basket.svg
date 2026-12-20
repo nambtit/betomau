@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Fruit Basket" data-vi="Giỏ trái cây" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M180 470 C180 70 620 70 620 470 L576 470 C576 120 224 120 224 470 Z"/>
+    <path d="M336 214 C334 194 340 178 352 166" fill="none" stroke-width="12"/>
+    <path d="M336 206 C368 206 380 238 386 268 C392 298 442 320 442 370 C442 420 396 442 336 442 C276 442 230 420 230 370 C230 320 280 298 286 268 C292 238 304 206 336 206 Z"/>
+    <path d="M574 290 C572 272 576 258 586 246" fill="none" stroke-width="12"/>
+    <path d="M582 262 C604 226 654 220 680 238 C656 274 614 282 582 262 Z"/>
+    <circle cx="545" cy="330" r="42"/>
+    <circle cx="623" cy="330" r="42"/>
+    <circle cx="508" cy="388" r="42"/>
+    <circle cx="586" cy="388" r="42"/>
+    <circle cx="660" cy="392" r="42"/>
+    <circle cx="545" cy="440" r="42"/>
+    <circle cx="623" cy="440" r="42"/>
+    <path d="M238 352 C236 330 242 312 254 300" fill="none" stroke-width="12"/>
+    <path d="M238 350 C204 320 130 326 126 400 C122 462 176 506 214 504 C226 503 232 498 238 498 C244 498 252 503 264 504 C302 506 356 462 350 400 C344 326 272 320 238 350 Z"/>
+    <path d="M160 400 C164 378 176 364 192 356" fill="none" stroke-width="9"/>
+    <circle cx="430" cy="420" r="84"/>
+    <path d="M384 390 C392 370 406 358 424 352" fill="none" stroke-width="9"/>
+    <path d="M178 488 L622 488 L584 694 C580 712 566 722 546 722 L254 722 C234 722 220 712 216 694 Z"/>
+    <rect x="120" y="446" width="560" height="60" rx="30"/>
+    <path d="M196 574 L604 574 M210 650 L590 650 M260 506 L260 574 M340 506 L340 574 M420 506 L420 574 M500 506 L500 574 M580 506 L580 574 M300 574 L300 650 M380 574 L380 650 M460 574 L460 650 M540 574 L540 650 M260 650 L260 722 M340 650 L340 722 M420 650 L420 722 M500 650 L500 722" fill="none" stroke-width="9"/>
+  </g>
+</svg>

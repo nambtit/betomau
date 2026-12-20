@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cactus" data-vi="Cây xương rồng" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M330 480 L245 480 C210 480 195 460 195 425 L195 320 C195 275 265 275 265 320 L265 410 L330 410 Z"/>
+    <path d="M470 410 L555 410 C590 410 605 390 605 355 L605 260 C605 215 535 215 535 260 L535 340 L470 340 Z"/>
+    <rect x="320" y="150" width="160" height="570" rx="80"/>
+    <g>
+      <circle cx="400" cy="104" r="32"/>
+      <circle cx="400" cy="104" r="32" transform="rotate(72 400 140)"/>
+      <circle cx="400" cy="104" r="32" transform="rotate(144 400 140)"/>
+      <circle cx="400" cy="104" r="32" transform="rotate(216 400 140)"/>
+      <circle cx="400" cy="104" r="32" transform="rotate(288 400 140)"/>
+      <circle cx="400" cy="140" r="22"/>
+    </g>
+    <circle cx="368" cy="330" r="18" fill="#222"/>
+    <circle cx="432" cy="330" r="18" fill="#222"/>
+    <circle cx="374" cy="324" r="6" stroke="none"/>
+    <circle cx="438" cy="324" r="6" stroke="none"/>
+    <path d="M375 370 Q400 392 425 370" fill="none" stroke-width="9"/>
+    <path d="M350 470 L362 482 M440 450 L452 462 M370 560 L382 572 M430 590 L442 602 M225 350 L237 362 M575 290 L587 302" fill="none" stroke-width="8"/>
+    <path d="M110 728 C180 650 620 650 690 728 Z"/>
+  </g>
+</svg>

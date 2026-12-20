@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Glass of Milk" data-vi="Ly sữa" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M250 140 L550 140 L515 692 C514 706 505 714 490 714 L310 714 C295 714 286 706 285 692 Z"/>
+    <path d="M256 245 L544 245 L515 692 C514 706 505 714 490 714 L310 714 C295 714 286 706 285 692 Z"/>
+    <ellipse cx="400" cy="245" rx="144" ry="28"/>
+    <ellipse cx="400" cy="140" rx="150" ry="30"/>
+    <circle cx="340" cy="430" r="26" fill="#222"/>
+    <circle cx="460" cy="430" r="26" fill="#222"/>
+    <circle cx="349" cy="420" r="9" stroke="none"/>
+    <circle cx="469" cy="420" r="9" stroke="none"/>
+    <path d="M365 485 C380 510 420 510 435 485" fill="none" stroke-width="9"/>
+    <path d="M292 300 L300 380" fill="none" stroke-width="10"/>
+  </g>
+</svg>

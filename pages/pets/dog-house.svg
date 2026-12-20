@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Dog House" data-vi="Nhà của cún" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M150 700 L150 390 L370 220 L590 390 L590 700 Z"/>
+    <path d="M100 420 L370 182 L640 420 L605 452 L370 250 L135 452 Z"/>
+    <rect x="320" y="300" width="100" height="56" rx="10"/>
+    <path d="M265 700 L265 545 C265 440 475 440 475 545 L475 700 Z"/>
+    <ellipse cx="370" cy="582" rx="96" ry="86"/>
+    <path d="M292 520 C246 526 226 592 236 642 C246 672 286 667 296 642 C302 612 302 562 302 532 Z"/>
+    <path d="M448 520 C494 526 514 592 504 642 C494 672 454 667 444 642 C438 612 438 562 438 532 Z"/>
+    <ellipse cx="370" cy="618" rx="56" ry="38"/>
+    <ellipse cx="370" cy="600" rx="21" ry="14" fill="#222"/>
+    <path d="M370 614 L370 628 M346 632 Q358 644 370 628 Q382 644 394 632" fill="none" stroke-width="8"/>
+    <circle cx="336" cy="562" r="19" fill="#222"/>
+    <circle cx="404" cy="562" r="19" fill="#222"/>
+    <circle cx="342" cy="555" r="6" stroke="none"/>
+    <circle cx="410" cy="555" r="6" stroke="none"/>
+    <ellipse cx="318" cy="690" rx="42" ry="22"/>
+    <ellipse cx="422" cy="690" rx="42" ry="22"/>
+    <path d="M600 700 L614 648 L726 648 L740 700 Z"/>
+    <path d="M60 704 L740 704 M90 704 Q100 674 110 704 Q120 668 132 704" fill="none" stroke-width="9"/>
+  </g>
+</svg>

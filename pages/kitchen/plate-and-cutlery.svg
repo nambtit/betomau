@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Plate, Fork and Spoon" data-vi="Đĩa, nĩa và thìa" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="92" y="350" width="36" height="340" rx="18"/>
+    <path d="M65 290 L65 150 Q80 126 95 150 Q110 126 125 150 Q140 126 155 150 L155 290 C155 335 130 360 110 372 C90 360 65 335 65 290 Z"/>
+    <path d="M95 152 L95 270 M125 152 L125 270" fill="none" stroke-width="10"/>
+    <rect x="672" y="300" width="36" height="390" rx="18"/>
+    <ellipse cx="690" cy="235" rx="54" ry="88"/>
+    <circle cx="400" cy="420" r="225"/>
+    <circle cx="400" cy="420" r="155"/>
+    <path d="M300 340 C320 310 350 292 385 288" fill="none" stroke-width="9"/>
+  </g>
+</svg>

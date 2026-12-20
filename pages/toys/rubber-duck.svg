@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Rubber Duck" data-vi="Vịt cao su" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M570 284 C645 254 722 268 736 306 C722 346 645 362 570 340 Z"/>
+    <circle cx="470" cy="305" r="145"/>
+    <path d="M140 370 C170 440 230 465 310 460 C390 455 500 435 590 440 C680 450 705 525 685 590 C655 675 560 705 420 705 C270 705 170 670 140 585 C120 525 125 440 140 370 Z"/>
+    <path d="M626 316 C665 318 700 314 728 307" fill="none" stroke-width="9"/>
+    <circle cx="515" cy="260" r="25" fill="#222"/>
+    <circle cx="523" cy="252" r="8" stroke="none"/>
+    <path d="M280 525 C345 485 470 485 515 535 C480 610 350 625 280 525 Z"/>
+    <path d="M330 545 C380 560 430 560 470 548" fill="none" stroke-width="9"/>
+  </g>
+</svg>

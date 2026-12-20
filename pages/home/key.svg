@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Key" data-vi="Chìa khóa" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M560 420 L560 510 L612 510 L612 470 L660 470 L660 525 L716 525 L716 420 Z"/>
+    <rect x="360" y="366" width="370" height="68" rx="14"/>
+    <circle cx="235" cy="400" r="155"/>
+    <path d="M235 480 C165 432 140 392 160 356 C180 322 220 326 235 360 C250 326 290 322 310 356 C330 392 305 432 235 480 Z"/>
+  </g>
+</svg>

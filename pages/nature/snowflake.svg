@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Snowflake" data-vi="Bông tuyết" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(45 400 235)"/>
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(-45 400 235)"/>
+      <rect x="372" y="100" width="56" height="260" rx="28"/>
+    </g>
+    <g transform="rotate(60 400 400)">
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(45 400 235)"/>
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(-45 400 235)"/>
+      <rect x="372" y="100" width="56" height="260" rx="28"/>
+    </g>
+    <g transform="rotate(120 400 400)">
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(45 400 235)"/>
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(-45 400 235)"/>
+      <rect x="372" y="100" width="56" height="260" rx="28"/>
+    </g>
+    <g transform="rotate(180 400 400)">
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(45 400 235)"/>
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(-45 400 235)"/>
+      <rect x="372" y="100" width="56" height="260" rx="28"/>
+    </g>
+    <g transform="rotate(240 400 400)">
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(45 400 235)"/>
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(-45 400 235)"/>
+      <rect x="372" y="100" width="56" height="260" rx="28"/>
+    </g>
+    <g transform="rotate(300 400 400)">
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(45 400 235)"/>
+      <rect x="377" y="130" width="46" height="115" rx="23" transform="rotate(-45 400 235)"/>
+      <rect x="372" y="100" width="56" height="260" rx="28"/>
+    </g>
+    <path d="M400 310 L478 355 L478 445 L400 490 L322 445 L322 355 Z"/>
+  </g>
+</svg>

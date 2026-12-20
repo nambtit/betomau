@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Doll" data-vi="Búp bê" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="238" cy="300" rx="50" ry="85" transform="rotate(18 238 300)"/>
+    <ellipse cx="562" cy="300" rx="50" ry="85" transform="rotate(-18 562 300)"/>
+    <rect x="345" y="630" width="42" height="72"/>
+    <rect x="413" y="630" width="42" height="72"/>
+    <ellipse cx="358" cy="710" rx="52" ry="30"/>
+    <ellipse cx="442" cy="710" rx="52" ry="30"/>
+    <ellipse cx="282" cy="470" rx="30" ry="82" transform="rotate(25 282 470)"/>
+    <ellipse cx="518" cy="470" rx="30" ry="82" transform="rotate(-25 518 470)"/>
+    <circle cx="246" cy="540" r="32"/>
+    <circle cx="554" cy="540" r="32"/>
+    <path d="M335 358 L465 358 L478 450 L585 625 Q400 668 215 625 L322 450 Z"/>
+    <polygon points="322,450 478,450 486,486 314,486"/>
+    <ellipse cx="318" cy="392" rx="44" ry="40"/>
+    <ellipse cx="482" cy="392" rx="44" ry="40"/>
+    <circle cx="400" cy="232" r="130"/>
+    <path d="M400 362 C385 400 342 404 332 362 Z" stroke-width="10"/>
+    <path d="M400 362 C415 400 458 404 468 362 Z" stroke-width="10"/>
+    <path d="M268 250 C258 150 325 96 400 96 C475 96 542 150 532 250 C505 205 460 180 412 192 C385 172 320 182 268 250 Z"/>
+    <g transform="translate(258 186) scale(1.3)"><path d="M0 0 L-46 -30 L-42 32 Z M0 0 L40 -38 L48 24 Z" stroke-width="9"/><circle r="15" stroke-width="9"/></g>
+    <g transform="translate(542 186) scale(-1.3 1.3)"><path d="M0 0 L-46 -30 L-42 32 Z M0 0 L40 -38 L48 24 Z" stroke-width="9"/><circle r="15" stroke-width="9"/></g>
+    <circle cx="352" cy="258" r="19" fill="#222"/>
+    <circle cx="448" cy="258" r="19" fill="#222"/>
+    <circle cx="358" cy="252" r="6" stroke="none"/>
+    <circle cx="454" cy="252" r="6" stroke="none"/>
+    <circle cx="320" cy="300" r="24" stroke-width="8"/>
+    <circle cx="480" cy="300" r="24" stroke-width="8"/>
+    <path d="M370 305 Q400 332 430 305" fill="none" stroke-width="9"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Jet Plane" data-vi="Máy bay phản lực" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M120 365 L82 205 C80 195 86 188 96 188 L130 188 C140 188 146 192 152 200 L250 360 Z"/>
+    <path d="M85 400 C85 370 110 350 150 350 L600 350 C680 350 730 375 742 410 C735 440 700 458 640 458 L150 458 C110 458 85 432 85 400 Z"/>
+    <path d="M85 410 L742 410" fill="none" stroke-width="8"/>
+    <path d="M655 368 L695 368 C712 372 722 382 728 398 L655 398 Z"/>
+    <circle cx="230" cy="385" r="20"/>
+    <circle cx="290" cy="385" r="20"/>
+    <circle cx="350" cy="385" r="20"/>
+    <circle cx="410" cy="385" r="20"/>
+    <circle cx="470" cy="385" r="20"/>
+    <circle cx="530" cy="385" r="20"/>
+    <circle cx="590" cy="385" r="20"/>
+    <path d="M110 430 L45 470 L60 482 L210 445 Z"/>
+    <path d="M350 430 L470 430 L345 590 L285 590 Z"/>
+    <rect x="390" y="488" width="130" height="58" rx="29"/>
+    <ellipse cx="516" cy="517" rx="14" ry="29"/>
+  </g>
+</svg>

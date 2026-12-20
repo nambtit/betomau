@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Caterpillar" data-vi="Con sâu" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+  <g transform="translate(0 50)">
+    <path d="M130 610 L125 650 M220 565 L215 610 M325 545 L322 595 M440 560 L440 610 M560 505 L565 550" fill="none" stroke-width="14"/>
+    <circle cx="140" cy="560" r="72"/>
+    <circle cx="230" cy="505" r="78"/>
+    <circle cx="335" cy="480" r="82"/>
+    <circle cx="445" cy="495" r="82"/>
+    <path d="M540 300 C520 240 490 200 455 185 M640 300 C665 240 700 205 735 195" fill="none" stroke-width="10"/>
+    <circle cx="450" cy="182" r="20" fill="#222"/>
+    <circle cx="740" cy="192" r="20" fill="#222"/>
+    <circle cx="590" cy="400" r="125"/>
+    <circle cx="545" cy="385" r="26" fill="#222"/>
+    <circle cx="635" cy="385" r="26" fill="#222"/>
+    <circle cx="553" cy="376" r="8.5" stroke="none"/>
+    <circle cx="643" cy="376" r="8.5" stroke="none"/>
+    <path d="M550 445 Q590 485 630 445" fill="none" stroke-width="10"/>
+  </g>
+  </g>
+</svg>

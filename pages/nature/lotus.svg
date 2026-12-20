@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Lotus" data-vi="Hoa sen" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 585 L297 645 A300 75 0 1 1 374 650 Z"/>
+    <path d="M400 530 C320 490 310 330 400 200 C490 330 480 490 400 530 Z" transform="rotate(-58 400 530)"/>
+    <path d="M400 530 C320 490 310 330 400 200 C490 330 480 490 400 530 Z" transform="rotate(58 400 530)"/>
+    <path d="M400 530 C320 490 310 320 400 175 C490 320 480 490 400 530 Z" transform="rotate(-29 400 530)"/>
+    <path d="M400 530 C320 490 310 320 400 175 C490 320 480 490 400 530 Z" transform="rotate(29 400 530)"/>
+    <path d="M400 530 C315 490 305 300 400 145 C495 300 485 490 400 530 Z"/>
+    <path d="M400 500 L400 250" fill="none" stroke-width="8"/>
+    <path d="M110 700 Q145 680 180 700 Q215 720 250 700 M550 700 Q585 680 620 700 Q655 720 690 700" fill="none" stroke-width="9"/>
+  </g>
+</svg>

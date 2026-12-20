@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Lamb" data-vi="Cừu con" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M210 540 A50 50 0 0 1 235.5 475 A50 50 0 0 1 305 427.4 A50 50 0 0 1 400 410 A50 50 0 0 1 495 427.4 A50 50 0 0 1 564.5 475 A50 50 0 0 1 590 540 A50 50 0 0 1 564.5 605 A50 50 0 0 1 495 652.6 A50 50 0 0 1 400 670 A50 50 0 0 1 305 652.6 A50 50 0 0 1 235.5 605 A50 50 0 0 1 210 540 Z"/>
+    <rect x="330" y="600" width="66" height="110" rx="28"/>
+    <rect x="404" y="600" width="66" height="110" rx="28"/>
+    <ellipse cx="232" cy="330" rx="76" ry="34" transform="rotate(-18 232 330)"/>
+    <ellipse cx="568" cy="330" rx="76" ry="34" transform="rotate(18 568 330)"/>
+    <ellipse cx="400" cy="320" rx="142" ry="132"/>
+    <path d="M306 232 A42 42 0 0 1 356 188 A42 42 0 0 1 444 188 A42 42 0 0 1 494 232 Q400 256 306 232 Z"/>
+    <circle cx="348" cy="320" r="28" fill="#222"/>
+    <circle cx="452" cy="320" r="28" fill="#222"/>
+    <circle cx="358" cy="309" r="10" stroke="none"/>
+    <circle cx="462" cy="309" r="10" stroke="none"/>
+    <path d="M382 372 L418 372 L400 390 Z" fill="#222" stroke-width="8"/>
+    <path d="M400 390 L400 404 M372 404 Q400 426 428 404" fill="none" stroke-width="9"/>
+  </g>
+</svg>

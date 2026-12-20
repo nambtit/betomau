@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Hippo" data-vi="Hà mã" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="262" cy="205" rx="42" ry="52" transform="rotate(-30 262 205)"/>
+    <ellipse cx="538" cy="205" rx="42" ry="52" transform="rotate(30 538 205)"/>
+    <ellipse cx="400" cy="320" rx="185" ry="145"/>
+    <circle cx="315" cy="235" r="58"/>
+    <circle cx="485" cy="235" r="58"/>
+    <circle cx="320" cy="242" r="26" fill="#222"/>
+    <circle cx="480" cy="242" r="26" fill="#222"/>
+    <circle cx="328" cy="234" r="9" stroke="none"/>
+    <circle cx="488" cy="234" r="9" stroke="none"/>
+    <ellipse cx="400" cy="510" rx="260" ry="175"/>
+    <ellipse cx="320" cy="445" rx="20" ry="30" fill="#222" stroke="none" transform="rotate(-15 320 445)"/>
+    <ellipse cx="480" cy="445" rx="20" ry="30" fill="#222" stroke="none" transform="rotate(15 480 445)"/>
+    <path d="M250 560 Q400 650 550 560" fill="none" stroke-width="10"/>
+  </g>
+</svg>

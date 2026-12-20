@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Stegosaurus" data-vi="Khủng long phiến sừng" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M90 470 L60 405 L125 455 Z"/>
+    <path d="M140 450 L135 380 L180 440 Z"/>
+    <g transform="translate(184 411) rotate(-35)"><path d="M-32 25 C-32 -25 -9 -62 0 -78 C9 -62 32 -25 32 25 Z"/></g>
+    <g transform="translate(262 365) rotate(-22)"><path d="M-40 25 C-40 -40 -11 -82 0 -102 C11 -82 40 -40 40 25 Z"/></g>
+    <g transform="translate(355 333) rotate(-6)"><path d="M-46 25 C-46 -45 -12 -95 0 -118 C12 -95 46 -45 46 25 Z"/></g>
+    <g transform="translate(446 333) rotate(10)"><path d="M-42 25 C-42 -42 -11 -88 0 -108 C11 -88 42 -42 42 25 Z"/></g>
+    <g transform="translate(522 360) rotate(28)"><path d="M-32 25 C-32 -25 -9 -62 0 -78 C9 -62 32 -25 32 25 Z"/></g>
+    <rect x="250" y="510" width="75" height="160" rx="32"/>
+    <rect x="470" y="510" width="70" height="150" rx="30"/>
+    <path d="M60 470 C150 470 200 360 360 330 C480 310 580 380 625 460 C610 545 530 575 420 575 L270 575 C190 575 150 520 60 470 Z"/>
+    <rect x="205" y="530" width="80" height="170" rx="34"/>
+    <rect x="420" y="530" width="75" height="160" rx="32"/>
+    <ellipse cx="670" cy="480" rx="88" ry="62"/>
+    <circle cx="680" cy="462" r="18" fill="#222"/>
+    <circle cx="686" cy="455" r="6" stroke="none"/>
+    <path d="M675 505 Q710 520 740 495" fill="none" stroke-width="9"/>
+  </g>
+</svg>

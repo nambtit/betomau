@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Ice Cream Sundae" data-vi="Ly kem" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="368" y="570" width="64" height="110" rx="10"/>
+    <path d="M250 722 C255 685 320 668 400 668 C480 668 545 685 550 722 Z"/>
+    <path d="M532 330 L642 190 L681 221 L571 361 Z"/>
+    <path d="M574 268 L613 299 M610 222 L649 253" fill="none" stroke-width="8"/>
+    <circle cx="295" cy="385" r="100"/>
+    <circle cx="505" cy="385" r="100"/>
+    <circle cx="400" cy="300" r="100"/>
+    <path d="M400 180 C404 140 420 115 450 100" fill="none" stroke-width="10"/>
+    <circle cx="400" cy="190" r="40"/>
+    <path d="M386 170 C391 163 398 159 406 158" fill="none" stroke-width="8"/>
+    <path d="M250 330 L262 312 M232 380 L254 378 M330 335 L322 312 M545 320 L560 336 M580 368 L594 352 M520 340 L540 330 M360 270 L372 252 M440 262 L452 280 M410 335 L420 352" fill="none" stroke-width="8"/>
+    <path d="M190 440 L610 440 C600 545 520 585 400 585 C280 585 200 545 190 440 Z"/>
+    <rect x="175" y="420" width="450" height="44" rx="22"/>
+    <path d="M250 500 C275 540 320 560 360 565" fill="none" stroke-width="9"/>
+  </g>
+</svg>

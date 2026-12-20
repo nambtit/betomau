@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pumpkin Lantern" data-vi="Đèn bí ngô" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M385 270 C385 230 380 195 365 170 L400 150 C418 180 425 225 425 270 Z"/>
+    <path d="M410 200 C450 150 530 140 570 170 C540 220 460 235 410 200 Z"/>
+    <path d="M420 195 Q490 175 555 172" fill="none" stroke-width="8"/>
+    <path d="M380 200 C340 170 300 190 310 225 C318 250 350 245 345 225" fill="none" stroke-width="9"/>
+    <ellipse cx="275" cy="470" rx="160" ry="200"/>
+    <ellipse cx="525" cy="470" rx="160" ry="200"/>
+    <ellipse cx="400" cy="470" rx="140" ry="215"/>
+    <path d="M275 440 Q300 370 335 380 Q375 395 365 440 Q330 460 275 440 Z"/>
+    <path d="M525 440 Q500 370 465 380 Q425 395 435 440 Q470 460 525 440 Z"/>
+    <path d="M385 480 L400 455 L415 480 Z" fill="#222" stroke-width="8"/>
+    <path d="M270 515 C310 610 490 610 530 515 C500 530 470 535 450 532 L440 558 L410 540 Q400 538 390 540 L360 558 L350 532 C330 535 300 530 270 515 Z"/>
+  </g>
+</svg>

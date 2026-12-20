@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Hamster" data-vi="Chuột hamster" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="262" cy="226" r="56"/>
+    <circle cx="538" cy="226" r="56"/>
+    <circle cx="262" cy="226" r="28" stroke-width="9"/>
+    <circle cx="538" cy="226" r="28" stroke-width="9"/>
+    <path d="M400 190 C568 190 666 304 666 452 C666 612 562 700 400 700 C238 700 134 612 134 452 C134 304 232 190 400 190 Z"/>
+    <path d="M400 464 C330 464 262 520 262 600 C262 660 320 694 400 694 C480 694 538 660 538 600 C538 520 470 464 400 464 Z"/>
+    <circle cx="272" cy="440" r="44"/>
+    <circle cx="528" cy="440" r="44"/>
+    <circle cx="332" cy="356" r="27" fill="#222"/>
+    <circle cx="468" cy="356" r="27" fill="#222"/>
+    <circle cx="342" cy="345" r="9" stroke="none"/>
+    <circle cx="478" cy="345" r="9" stroke="none"/>
+    <path d="M384 406 L416 406 L400 424 Z" fill="#222" stroke-width="8"/>
+    <path d="M400 424 C396 446 372 450 364 436 M400 424 C404 446 428 450 436 436" fill="none" stroke-width="9"/>
+    <ellipse cx="358" cy="516" rx="32" ry="24"/>
+    <ellipse cx="442" cy="516" rx="32" ry="24"/>
+    <ellipse cx="318" cy="700" rx="56" ry="26"/>
+    <ellipse cx="482" cy="700" rx="56" ry="26"/>
+  </g>
+</svg>

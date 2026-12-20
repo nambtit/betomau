@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Triangle" data-vi="Kẻng tam giác" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 135 V75" fill="none" stroke-width="10"/>
+    <path d="M370 75 C370 45 430 45 430 75 Z"/>
+    <path d="M192 487 L400 130 L650 560 L235 560 A20 20 0 0 1 241 520 L580 520 L400 210 L227 507 A20 20 0 0 1 192 487 Z"/>
+    <g transform="rotate(-35 560 560)">
+      <rect x="548" y="430" width="24" height="320" rx="12"/>
+      <circle cx="560" cy="430" r="26"/>
+    </g>
+    <path d="M110 330 Q85 380 105 430 M690 330 Q715 380 695 430" fill="none" stroke-width="10"/>
+  </g>
+</svg>

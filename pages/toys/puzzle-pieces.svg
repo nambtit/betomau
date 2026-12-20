@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Puzzle" data-vi="Ghép hình" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(-22 -22)">
+      <path d="M160 160 H400 V258 H418 A34 34 0 1 1 418 302 H400 V400 H302 V418 A34 34 0 1 1 258 418 V400 H160 Z"/>
+      <path d="M400 160 H640 V400 H542 V382 A34 34 0 1 0 498 382 V400 H400 V302 H418 A34 34 0 1 0 418 258 H400 Z"/>
+      <path d="M160 400 H258 V418 A34 34 0 1 0 302 418 V400 H400 V498 H382 A34 34 0 1 0 382 542 H400 V640 H160 Z"/>
+      <path transform="translate(48 48)" d="M400 400 H498 V382 A34 34 0 1 1 542 382 V400 H640 V640 H400 V542 H382 A34 34 0 1 1 382 498 H400 Z"/>
+    </g>
+  </g>
+</svg>

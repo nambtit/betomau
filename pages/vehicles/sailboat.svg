@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Sailboat" data-vi="Thuyền buồm" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 525 L400 130" fill="none" stroke-width="16"/>
+    <path d="M404 130 L470 152 L404 176 Z"/>
+    <path d="M420 165 C520 270 600 390 640 495 L420 495 Z"/>
+    <path d="M380 200 L380 495 L180 495 C240 385 310 285 380 200 Z"/>
+    <path d="M130 520 L670 520 C650 598 598 630 525 630 L275 630 C202 630 152 598 130 520 Z"/>
+    <path d="M70 680 C110 655 150 655 190 680 C230 705 270 705 310 680 C350 655 390 655 430 680 C470 705 510 705 550 680 C590 655 630 655 670 680 C700 698 720 702 730 700" fill="none" stroke-width="10"/>
+  </g>
+</svg>

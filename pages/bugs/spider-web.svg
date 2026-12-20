@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Spider Web" data-vi="Mạng nhện" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M740 400 Q651 504 640 640 Q504 651 400 740 Q296 651 160 640 Q149 504 60 400 Q149 296 160 160 Q296 149 400 60 Q504 149 640 160 Q651 296 740 400 Z" stroke-width="10"/>
+    <path d="M650 400 Q585 477 577 577 Q477 585 400 650 Q323 585 223 577 Q215 477 150 400 Q215 323 223 223 Q323 215 400 150 Q477 215 577 223 Q585 323 650 400 Z" stroke-width="9"/>
+    <path d="M565 400 Q522 451 517 517 Q451 522 400 565 Q349 522 283 517 Q278 451 235 400 Q278 349 283 283 Q349 278 400 235 Q451 278 517 283 Q522 349 565 400 Z" stroke-width="9"/>
+    <path d="M400 400 L740 400 M400 400 L640 640 M400 400 L400 740 M400 400 L160 640 M400 400 L60 400 M400 400 L160 160 M400 400 L400 60 M400 400 L640 160" fill="none" stroke-width="9"/>
+    <g fill="none" stroke-width="12">
+      <path d="M340 380 C300 330 260 330 240 360"/>
+      <path d="M335 420 C290 400 250 420 240 455"/>
+      <path d="M345 455 C310 470 290 500 295 530"/>
+      <path d="M460 380 C500 330 540 330 560 360"/>
+      <path d="M465 420 C510 400 550 420 560 455"/>
+      <path d="M455 455 C490 470 510 500 505 530"/>
+    </g>
+    <circle cx="400" cy="420" r="90"/>
+    <circle cx="368" cy="405" r="22" fill="#222"/>
+    <circle cx="432" cy="405" r="22" fill="#222"/>
+    <circle cx="375" cy="397" r="7" stroke="none"/>
+    <circle cx="439" cy="397" r="7" stroke="none"/>
+    <path d="M370 450 Q400 475 430 450" fill="none" stroke-width="9"/>
+  </g>
+</svg>

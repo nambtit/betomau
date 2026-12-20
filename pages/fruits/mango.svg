@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mango" data-vi="Quả xoài" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M500 200 C500 170 510 140 530 112" fill="none" stroke-width="16"/>
+    <path d="M512 160 C560 100 660 90 710 130 C660 190 570 200 512 160 Z"/>
+    <path d="M535 156 C590 135 640 128 685 130" fill="none" stroke-width="8"/>
+    <path d="M500 196 C630 200 700 320 682 460 C662 610 530 712 370 700 C240 690 140 610 132 500 C126 420 190 380 260 370 C380 350 410 230 500 196 Z"/>
+    <path d="M590 280 C620 310 640 350 645 400" fill="none" stroke-width="10"/>
+    <circle cx="340" cy="490" r="32" fill="#222"/>
+    <circle cx="500" cy="490" r="32" fill="#222"/>
+    <circle cx="351" cy="478" r="11" stroke="none"/>
+    <circle cx="511" cy="478" r="11" stroke="none"/>
+    <path d="M375 560 C400 590 440 590 465 560" fill="none" stroke-width="10"/>
+  </g>
+</svg>

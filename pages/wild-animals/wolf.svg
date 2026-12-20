@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Wolf" data-vi="Chó sói" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="138" cy="144" r="86"/>
+    <circle cx="110" cy="120" r="18" fill="none" stroke-width="8"/>
+    <circle cx="164" cy="182" r="13" fill="none" stroke-width="8"/>
+    <path d="M170 320 L161 338 L141 341 L156 355 L152 374 L170 365 L188 374 L184 355 L199 341 L179 338 Z" stroke-width="9"/>
+    <path d="M690 90 L681 108 L661 111 L676 125 L672 144 L690 135 L708 144 L704 125 L719 111 L699 108 Z" stroke-width="9"/>
+    <path d="M240 726 L744 726" fill="none" stroke-width="10"/>
+    <g transform="translate(0 16)">
+    <path d="M610 690 C690 716 752 676 756 604 C758 566 742 530 712 514 C712 566 684 612 616 630 Z"/>
+    <path d="M370 266 Q362 306.7 316 332 Q336 326 350 340 Q342 384.0 310 412 Q330 406 344 420 Q336 464.0 310 492 Q342 486 356 500 L356 686 C356 704 366 708 390 708 L630 708 C700 708 714 620 684 540 C656 466 606 360 530 280 Z"/>
+    <path d="M442 704 L446 530" fill="none" stroke-width="10"/>
+    <ellipse cx="596" cy="604" rx="88" ry="100"/>
+    <ellipse cx="506" cy="686" rx="56" ry="22"/>
+    <path d="M384 708 L384 690 M412 708 L412 690 M492 708 L492 694 M518 708 L518 694" fill="none" stroke-width="8"/>
+    <path d="M512 160 C536 122 562 96 590 80 C604 120 596 166 572 200 Z"/>
+    <path d="M438 150 C448 104 470 70 498 46 C526 82 536 128 530 164 Z"/>
+    <path d="M466 128 C472 100 484 82 498 70" fill="none" stroke-width="8"/>
+    <path d="M266 130 L392 276 L316 246 Z" fill="#222" stroke-width="8"/>
+    <path d="M404 314 C370 294 338 272 316 256 C300 244 310 226 328 234 C356 248 386 258 416 264 Z"/>
+    <path d="M452 116 C514 114 554 162 550 222 Q548 252 528 268 Q560 282 572 304 Q536 302 512 294 Q500 318 478 330 Q470 316 446 316 C420 315 398 300 384 282 C340 228 290 166 258 122 C242 98 266 72 296 84 C340 102 382 118 412 124 C424 120 438 116 452 116 Z"/>
+    <ellipse cx="268" cy="106" rx="22" ry="16" transform="rotate(35 268 106)" fill="#222"/>
+    <path d="M420 186 Q440 168 462 182" fill="none" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

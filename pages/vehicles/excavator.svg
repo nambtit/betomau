@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Excavator" data-vi="Máy xúc" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="130" cy="140" r="42"/>
+    <path d="M130 76 L130 62 M130 204 L130 218 M66 140 L52 140 M194 140 L208 140 M85 95 L75 85 M175 95 L185 85 M85 185 L75 195 M175 185 L185 195" fill="none" stroke-width="9"/>
+    <path d="M330 160 C298 160 296 122 328 118 C334 88 378 82 390 108 C406 88 446 98 440 128 C466 132 464 160 438 160 Z"/>
+    <path d="M40 640 L760 640" fill="none" stroke-width="10"/>
+    <path d="M590 640 C606 596 650 574 698 578 C736 582 754 610 758 640 Z"/>
+    <path d="M640 612 L660 612 M700 600 L720 600" fill="none" stroke-width="8"/>
+    <rect x="80" y="530" width="440" height="110" rx="55"/>
+    <circle cx="140" cy="585" r="34"/>
+    <circle cx="240" cy="585" r="34"/>
+    <circle cx="350" cy="585" r="34"/>
+    <circle cx="460" cy="585" r="34"/>
+    <rect x="100" y="425" width="390" height="105" rx="16"/>
+    <path d="M290 425 L290 275 C290 258 302 248 318 248 L415 248 C440 248 454 260 460 282 L485 425 Z"/>
+    <path d="M318 278 L410 278 C424 278 430 285 433 298 L452 395 L318 395 Z"/>
+    <rect x="140" y="380" width="28" height="48" rx="6"/>
+    <g transform="rotate(-57 470 450)"><rect x="445" y="423" width="300" height="54" rx="27"/></g>
+    <g transform="rotate(72 632 205)"><rect x="610" y="181" width="235" height="48" rx="24"/></g>
+    <path d="M640 400 C690 392 742 414 742 465 C742 505 712 532 672 532 L632 532 C650 505 652 470 640 400 Z"/>
+    <path d="M632 532 L624 556 L652 532 M662 532 L656 556 L684 532" fill="none" stroke-width="9"/>
+    <circle cx="632" cy="205" r="22"/>
+    <circle cx="470" cy="450" r="22"/>
+    <circle cx="700" cy="425" r="18"/>
+  </g>
+</svg>

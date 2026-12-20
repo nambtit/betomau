@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Rainbow" data-vi="Cầu vồng" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M100 560 L100 510 A300 300 0 0 1 700 510 L700 560 Z"/>
+    <path d="M142 560 L142 510 A258 258 0 0 1 658 510 L658 560 Z"/>
+    <path d="M184 560 L184 510 A216 216 0 0 1 616 510 L616 560 Z"/>
+    <path d="M226 560 L226 510 A174 174 0 0 1 574 510 L574 560 Z"/>
+    <path d="M268 560 L268 510 A132 132 0 0 1 532 510 L532 560 Z"/>
+    <path d="M310 560 L310 510 A90 90 0 0 1 490 510 L490 560 Z"/>
+    <path d="M110 615 C50 615 45 540 100 535 C85 470 165 445 210 480 C240 420 340 430 335 500 C395 500 405 615 330 615 Z"/>
+    <path d="M690 615 C750 615 755 540 700 535 C715 470 635 445 590 480 C560 420 460 430 465 500 C405 500 395 615 470 615 Z"/>
+    <circle cx="185" cy="545" r="13" fill="#222" stroke="none"/>
+    <circle cx="265" cy="545" r="13" fill="#222" stroke="none"/>
+    <path d="M205 575 Q225 592 245 575" fill="none" stroke-width="8"/>
+    <circle cx="535" cy="545" r="13" fill="#222" stroke="none"/>
+    <circle cx="615" cy="545" r="13" fill="#222" stroke="none"/>
+    <path d="M555 575 Q575 592 595 575" fill="none" stroke-width="8"/>
+  </g>
+</svg>

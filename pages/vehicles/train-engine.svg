@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Train" data-vi="Tàu hỏa" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(-10,-40)">
+      <path d="M450 365 L440 268 L520 268 L510 365 Z"/>
+      <rect x="425" y="240" width="110" height="36" rx="14"/>
+      <rect x="110" y="250" width="210" height="300" rx="16"/>
+      <rect x="90" y="220" width="250" height="40" rx="16"/>
+      <rect x="150" y="292" width="130" height="110" rx="14"/>
+      <path d="M310 360 L620 360 C662 360 692 402 692 455 C692 508 662 550 620 550 L310 550 Z"/>
+      <path d="M560 360 L560 550" fill="none" stroke-width="9"/>
+      <path d="M640 540 L700 540 L742 625 L640 625 Z"/>
+      <rect x="100" y="535" width="560" height="42" rx="12"/>
+      <circle cx="215" cy="600" r="75"/>
+      <circle cx="400" cy="600" r="75"/>
+      <circle cx="565" cy="612" r="62"/>
+      <circle cx="565" cy="612" r="24"/>
+      <rect x="200" y="586" width="215" height="28" rx="14"/>
+      <circle cx="215" cy="600" r="28"/>
+      <circle cx="400" cy="600" r="28"/>
+    </g>
+  </g>
+</svg>

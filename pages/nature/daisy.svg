@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Daisy" data-vi="Hoa cúc" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M388 400 C382 530 394 640 388 740 L412 740 C418 640 406 530 412 400 Z"/>
+    <path d="M392 640 C340 590 275 585 230 610 C270 670 345 680 392 640 Z"/>
+    <path d="M408 580 C460 530 525 525 570 550 C530 610 455 620 408 580 Z"/>
+    <g>
+      <ellipse cx="400" cy="155" rx="52" ry="90"/>
+      <ellipse cx="400" cy="155" rx="52" ry="90" transform="rotate(45 400 295)"/>
+      <ellipse cx="400" cy="155" rx="52" ry="90" transform="rotate(90 400 295)"/>
+      <ellipse cx="400" cy="155" rx="52" ry="90" transform="rotate(135 400 295)"/>
+      <ellipse cx="400" cy="155" rx="52" ry="90" transform="rotate(180 400 295)"/>
+      <ellipse cx="400" cy="155" rx="52" ry="90" transform="rotate(225 400 295)"/>
+      <ellipse cx="400" cy="155" rx="52" ry="90" transform="rotate(270 400 295)"/>
+      <ellipse cx="400" cy="155" rx="52" ry="90" transform="rotate(315 400 295)"/>
+    </g>
+    <circle cx="400" cy="295" r="82"/>
+    <circle cx="370" cy="285" r="14" fill="#222"/>
+    <circle cx="430" cy="285" r="14" fill="#222"/>
+    <circle cx="375" cy="280" r="5" stroke="none"/>
+    <circle cx="435" cy="280" r="5" stroke="none"/>
+    <path d="M375 318 Q400 340 425 318" fill="none" stroke-width="9"/>
+  </g>
+</svg>

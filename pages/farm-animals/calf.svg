@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Calf" data-vi="Bê con" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M650 420 C684 440 694 480 686 530" fill="none" stroke-width="10"/>
+    <path d="M686 516 C710 530 712 566 688 584 C666 566 664 532 686 516 Z"/>
+    <rect x="320" y="500" width="70" height="190" rx="26"/>
+    <rect x="410" y="500" width="70" height="190" rx="26"/>
+    <rect x="520" y="500" width="70" height="190" rx="26"/>
+    <rect x="600" y="490" width="60" height="180" rx="24"/>
+    <path d="M340 380 C440 356 580 356 636 378 C684 398 686 520 636 548 C560 570 420 570 340 548 C290 530 290 400 340 380 Z"/>
+    <path d="M520 400 C548 380 602 390 606 428 C610 466 568 484 536 470 C506 456 496 420 520 400 Z"/>
+    <ellipse cx="120" cy="296" rx="62" ry="30" transform="rotate(-15 120 296)"/>
+    <ellipse cx="420" cy="296" rx="62" ry="30" transform="rotate(15 420 296)"/>
+    <ellipse cx="270" cy="320" rx="135" ry="140"/>
+    <path d="M250 186 C240 160 256 140 276 146 C266 160 270 174 282 186" fill="none" stroke-width="10"/>
+    <ellipse cx="270" cy="410" rx="110" ry="68"/>
+    <ellipse cx="232" cy="404" rx="14" ry="20" fill="#222"/>
+    <ellipse cx="308" cy="404" rx="14" ry="20" fill="#222"/>
+    <path d="M244 444 Q270 460 296 444" fill="none" stroke-width="9"/>
+    <circle cx="222" cy="296" r="28" fill="#222"/>
+    <circle cx="318" cy="296" r="28" fill="#222"/>
+    <circle cx="231" cy="285" r="10" stroke="none"/>
+    <circle cx="327" cy="285" r="10" stroke="none"/>
+  </g>
+</svg>

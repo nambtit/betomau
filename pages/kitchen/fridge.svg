@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Fridge" data-vi="Tủ lạnh" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="255" y="690" width="60" height="44" rx="10"/>
+    <rect x="485" y="690" width="60" height="44" rx="10"/>
+    <path d="M220 270 L220 104 C220 82 236 66 258 66 L542 66 C564 66 580 82 580 104 L580 270 Z"/>
+    <path d="M220 270 L580 270 L580 666 C580 686 564 702 542 702 L258 702 C236 702 220 686 220 666 Z"/>
+    <rect x="248" y="150" width="32" height="96" rx="16"/>
+    <rect x="248" y="296" width="32" height="170" rx="16"/>
+    <path d="M460 120 L476 158 L516 160 L485 186 L496 226 L460 204 L424 226 L435 186 L404 160 L444 158 Z"/>
+    <path d="M470 400 C410 360 405 320 432 310 C450 304 466 316 470 330 C474 316 490 304 508 310 C535 320 530 360 470 400 Z"/>
+    <path d="M318 480 L472 462 L490 648 L336 666 Z"/>
+    <circle cx="400" cy="548" r="34"/>
+    <path d="M400 498 L400 486 M400 598 L400 610 M350 548 L338 548 M450 548 L462 548 M366 514 L357 505 M434 582 L443 591 M434 514 L443 505 M366 582 L357 591" fill="none" stroke-width="8"/>
+    <circle cx="394" cy="472" r="22"/>
+  </g>
+</svg>

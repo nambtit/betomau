@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="T-Shirt" data-vi="Áo phông" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M300 130 Q400 200 500 130 L650 195 Q690 270 720 370 L600 410 L585 330 Q580 520 590 690 L210 690 Q220 520 215 330 L200 410 L80 370 Q110 270 150 195 Z"/>
+    <path d="M80 370 L200 410 L207 365 L96 328 Z"/>
+    <path d="M720 370 L600 410 L593 365 L704 328 Z"/>
+    <path d="M300 130 Q400 250 500 130" fill="none" stroke-width="10"/>
+    <path d="M400 560 C315 505 290 465 312 428 C334 393 382 398 400 436 C418 398 466 393 488 428 C510 465 485 505 400 560 Z"/>
+  </g>
+</svg>

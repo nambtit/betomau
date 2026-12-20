@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Ferry" data-vi="Phà" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0,-25)">
+      <rect x="290" y="215" width="60" height="90" rx="8"/>
+      <path d="M290 245 L350 245" fill="none" stroke-width="9"/>
+      <rect x="470" y="240" width="130" height="65" rx="10"/>
+      <rect x="490" y="256" width="90" height="34" rx="6" stroke-width="9"/>
+      <rect x="200" y="300" width="420" height="82" rx="10"/>
+      <rect x="225" y="318" width="70" height="46" rx="10"/>
+      <rect x="315" y="318" width="70" height="46" rx="10"/>
+      <rect x="405" y="318" width="70" height="46" rx="10"/>
+      <rect x="495" y="318" width="70" height="46" rx="10"/>
+      <rect x="120" y="378" width="560" height="94" rx="10"/>
+      <rect x="148" y="400" width="72" height="50" rx="10"/>
+      <rect x="240" y="400" width="72" height="50" rx="10"/>
+      <rect x="332" y="400" width="72" height="50" rx="10"/>
+      <rect x="424" y="400" width="72" height="50" rx="10"/>
+      <rect x="516" y="400" width="72" height="50" rx="10"/>
+      <rect x="608" y="400" width="50" height="50" rx="10"/>
+      <path d="M60 470 L742 470 C734 545 702 605 640 605 L150 605 C100 605 70 545 60 470 Z"/>
+      <path d="M80 530 L726 530" fill="none" stroke-width="9"/>
+      <path d="M45 665 C85 640 125 640 165 665 C205 690 245 690 285 665 C325 640 365 640 405 665 C445 690 485 690 525 665 C565 640 605 640 645 665 C685 690 725 690 755 670" fill="none" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Duck" data-vi="Con vịt" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M380 610 L380 668 M480 610 L480 668" fill="none"/>
+    <path d="M320 710 Q350 684 380 664 Q400 688 414 710 Q366 722 320 710 Z"/>
+    <path d="M420 710 Q450 684 480 664 Q500 688 514 710 Q466 722 420 710 Z"/>
+    <path d="M330 380 C340 420 380 430 450 425 C540 420 610 370 680 330 C695 410 680 480 640 535 C600 590 520 622 420 622 C300 622 220 575 220 500 C220 450 240 420 250 380 Z"/>
+    <circle cx="300" cy="290" r="115"/>
+    <path d="M195 272 C150 262 108 276 104 298 C110 322 160 328 200 316 Z"/>
+    <path d="M118 298 C140 296 165 296 188 294" fill="none" stroke-width="8"/>
+    <circle cx="268" cy="262" r="24" fill="#222"/>
+    <circle cx="276" cy="254" r="8" stroke="none"/>
+    <path d="M380 470 C440 440 540 440 590 470 C570 540 480 570 420 550 C390 540 375 505 380 470 Z"/>
+    <path d="M430 500 C470 490 510 490 550 486" fill="none" stroke-width="8"/>
+  </g>
+</svg>

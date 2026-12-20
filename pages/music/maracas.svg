@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Maracas" data-vi="Lục lạc maracas" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(290 430) rotate(-15)">
+      <rect x="-24" y="10" width="48" height="215" rx="20"/>
+      <ellipse cx="0" cy="232" rx="38" ry="22"/>
+      <ellipse cx="0" cy="-110" rx="118" ry="142"/>
+      <path d="M-115 -140 Q0 -168 115 -140 A118 142 0 0 1 115 -80 Q0 -108 -115 -80 A118 142 0 0 1 -115 -140 Z"/>
+    </g>
+    <g transform="translate(510 430) rotate(15)">
+      <rect x="-24" y="10" width="48" height="215" rx="20"/>
+      <ellipse cx="0" cy="232" rx="38" ry="22"/>
+      <ellipse cx="0" cy="-110" rx="118" ry="142"/>
+      <path d="M-115 -140 Q0 -168 115 -140 A118 142 0 0 1 115 -80 Q0 -108 -115 -80 A118 142 0 0 1 -115 -140 Z"/>
+    </g>
+  </g>
+</svg>

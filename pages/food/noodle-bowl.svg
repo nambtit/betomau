@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Noodles" data-vi="Bát mì" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M150 440 C140 330 250 275 400 275 C550 275 660 330 650 440 Z"/>
+    <path d="M200 370 Q235 350 270 370 Q305 390 340 370 M180 410 Q215 390 250 410 Q285 430 320 410 Q355 390 390 410 Q425 430 460 410 M560 380 Q590 365 615 385" fill="none" stroke-width="8"/>
+    <path d="M335 238 Q322 262 338 282 Q354 304 340 330 M357 246 Q345 272 360 292 Q374 312 362 336 M378 254 Q368 280 382 300 Q395 318 386 340" fill="none" stroke-width="8"/>
+    <path d="M336 223.1 L613.6 58.7 L626.4 81.3 L344 236.9 Z"/>
+    <path d="M351.6 237.8 L644.4 93.2 L655.6 116.8 L358.4 252.2 Z"/>
+    <ellipse cx="510" cy="345" rx="78" ry="52" transform="rotate(-8 510 345)"/>
+    <circle cx="515" cy="345" r="30"/>
+    <circle cx="240" cy="335" r="36"/>
+    <path d="M240 335 m-14 0 a14 14 0 1 1 14 14" fill="none" stroke-width="8"/>
+    <path d="M300 670 L500 670 L512 712 Q514 720 504 720 L296 720 Q286 720 288 712 Z"/>
+    <path d="M140 450 C150 610 270 680 400 680 C530 680 650 610 660 450 Z"/>
+    <rect x="115" y="425" width="570" height="44" rx="22"/>
+    <path d="M180 540 C260 590 540 590 620 540" fill="none" stroke-width="9"/>
+  </g>
+</svg>

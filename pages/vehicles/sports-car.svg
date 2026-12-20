@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Sports Car" data-vi="Xe thể thao" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0,-90)">
+      <path d="M108 460 L118 392 L146 392 L142 460 Z"/>
+      <rect x="70" y="370" width="115" height="30" rx="14"/>
+      <path d="M80 500 C80 470 95 455 130 452 L290 440 C330 395 390 368 460 368 C520 368 560 390 600 428 L700 445 C728 452 735 480 730 510 C727 535 712 548 690 548 L110 548 C90 548 80 530 80 500 Z"/>
+      <path d="M335 435 C365 405 405 392 445 392 L445 435 Z"/>
+      <path d="M470 392 C510 393 540 408 568 432 L470 436 Z"/>
+      <path d="M455 448 L455 525" fill="none" stroke-width="9"/>
+      <path d="M690 455 L716 460 C725 467 729 476 730 486 L696 484 C686 482 682 474 684 464 Z" stroke-width="9"/>
+      <path d="M80 470 L108 470 L108 496 L82 496 Z" stroke-width="9"/>
+      <circle cx="220" cy="548" r="70"/>
+      <circle cx="220" cy="548" r="40"/>
+      <circle cx="220" cy="548" r="12" fill="#222"/>
+      <circle cx="600" cy="548" r="70"/>
+      <circle cx="600" cy="548" r="40"/>
+      <circle cx="600" cy="548" r="12" fill="#222"/>
+      <path d="M70 618 L740 618" fill="none" stroke-width="9"/>
+    </g>
+  </g>
+</svg>

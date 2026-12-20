@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Submarine" data-vi="Tàu ngầm" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(40,35)">
+      <path d="M440 225 L440 170 L490 170" fill="none" stroke-width="16"/>
+      <path d="M160 365 L125 300 L195 300 L230 355 Z"/>
+      <ellipse cx="75" cy="450" rx="22" ry="62"/>
+      <path d="M330 345 L350 240 C352 228 360 222 372 222 L470 222 C482 222 490 228 492 240 L510 345 Z"/>
+      <rect x="95" y="340" width="565" height="220" rx="110"/>
+      <circle cx="285" cy="450" r="34"/>
+      <circle cx="400" cy="450" r="34"/>
+      <circle cx="515" cy="450" r="34"/>
+    </g>
+  </g>
+</svg>

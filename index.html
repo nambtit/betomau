@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bé Tô Màu - Tranh tô màu cho bé 2-4 tuổi | Baby Coloring Book</title>
+  <meta name="description" content="Hơn 500 tranh tô màu miễn phí cho bé 2-4 tuổi: con vật, trái cây, xe cộ, chữ cái, số đếm. In ngay khổ A4 hoặc tô màu trên máy. Free printable coloring pages for toddlers.">
+  <meta property="og:title" content="Bé Tô Màu - Baby Coloring Book">
+  <meta property="og:description" content="Free printable coloring pages for kids aged 2-4, in Vietnamese and English.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ff8a5b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <img src="assets/favicon.svg" alt="" width="44" height="44">
+      <span class="brand-text">
+        <span class="brand-title" data-i18n="brand">Bé Tô Màu</span>
+        <span class="brand-sub" data-i18n="tagline">Tranh tô màu cho bé 2-4 tuổi</span>
+      </span>
+    </a>
+    <nav class="topnav">
+      <a class="btn btn-ghost print-list-link" href="#/print">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>
+        <span data-i18n="printList">Danh sách in</span>
+        <span class="badge" id="print-count">0</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="vi">VI</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerNote">Tranh vẽ gốc, miễn phí cho gia đình và lớp học. In khổ A4, tô bằng bút sáp hoặc tô ngay trên máy.</p>
+  </footer>
+
+  <div id="print-root" aria-hidden="true"></div>
+
+  <script src="assets/vendor/opentype.min.js"></script>
+  <script src="catalog.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

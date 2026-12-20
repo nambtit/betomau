@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Custard Apple" data-vi="Quả mãng cầu" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M396 230 C394 190 398 150 410 118" fill="none" stroke-width="18"/>
+    <path d="M408 156 C450 96 550 86 610 116 C560 182 470 196 408 156 Z"/>
+    <path d="M430 152 C480 132 540 122 590 118" fill="none" stroke-width="8"/>
+    <circle cx="400" cy="470" r="240" stroke="none"/>
+    <path d="M345 246 L345 310 L289 342 L234 310 L234 297 A69 69 0 0 1 333 239 L345 246 Z" stroke-width="10"/>
+    <path d="M369 232 A38 38 0 0 1 431 232 L455 246 L455 310 L400 342 L345 310 L345 246 L369 232 Z" stroke-width="10"/>
+    <path d="M467 239 A69 69 0 0 1 566 297 L566 310 L511 342 L455 310 L455 246 L467 239 Z" stroke-width="10"/>
+    <path d="M234 310 L289 342 L289 406 L234 438 L178 406 L178 378 A38 38 0 0 1 210 324 L234 310 Z" stroke-width="10"/>
+    <path d="M345 310 L400 342 L400 406 L345 438 L289 406 L289 342 L345 310 Z" stroke-width="10"/>
+    <path d="M455 310 L511 342 L511 406 L455 438 L400 406 L400 342 L455 310 Z" stroke-width="10"/>
+    <path d="M566 310 L590 324 A38 38 0 0 1 622 378 L622 406 L566 438 L511 406 L511 342 L566 310 Z" stroke-width="10"/>
+    <path d="M178 406 L234 438 L234 502 L178 534 L167 527 A69 69 0 0 1 167 413 L178 406 Z" stroke-width="10"/>
+    <path d="M289 406 L345 438 L345 502 L289 534 L234 502 L234 438 L289 406 Z" stroke-width="10"/>
+    <path d="M400 406 L455 438 L455 502 L400 534 L345 502 L345 438 L400 406 Z" stroke-width="10"/>
+    <path d="M511 406 L566 438 L566 502 L511 534 L455 502 L455 438 L511 406 Z" stroke-width="10"/>
+    <path d="M622 406 L633 413 A69 69 0 0 1 633 527 L622 534 L566 502 L566 438 L622 406 Z" stroke-width="10"/>
+    <path d="M234 502 L289 534 L289 598 L234 630 L210 616 A38 38 0 0 1 178 562 L178 534 L234 502 Z" stroke-width="10"/>
+    <path d="M345 502 L400 534 L400 598 L345 630 L289 598 L289 534 L345 502 Z" stroke-width="10"/>
+    <path d="M455 502 L511 534 L511 598 L455 630 L400 598 L400 534 L455 502 Z" stroke-width="10"/>
+    <path d="M566 502 L622 534 L622 562 A38 38 0 0 1 590 616 L566 630 L511 598 L511 534 L566 502 Z" stroke-width="10"/>
+    <path d="M289 598 L345 630 L345 694 L333 701 A69 69 0 0 1 234 643 L234 630 L289 598 Z" stroke-width="10"/>
+    <path d="M400 598 L455 630 L455 694 L431 708 A38 38 0 0 1 369 708 L345 694 L345 630 L400 598 Z" stroke-width="10"/>
+    <path d="M511 598 L566 630 L566 643 A69 69 0 0 1 467 701 L455 694 L455 630 L511 598 Z" stroke-width="10"/>
+  </g>
+</svg>

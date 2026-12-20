@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Candy" data-vi="Viên kẹo" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M250 382 L105 262 Q132 300 92 332 Q128 366 92 400 Q128 434 92 468 Q132 500 105 538 L250 418 Z"/>
+    <path d="M550 382 L695 262 Q668 300 708 332 Q672 366 708 400 Q672 434 708 468 Q668 500 695 538 L550 418 Z"/>
+    <path d="M230 400 L130 330 M230 400 L130 470 M570 400 L670 330 M570 400 L670 470" fill="none" stroke-width="8"/>
+    <ellipse cx="400" cy="400" rx="170" ry="130"/>
+    <path d="M233.5 426.4 L322.3 284.4 A170 130 0 0 1 430 272 L288.6 498.2 A170 130 0 0 1 233.5 426.4 Z" stroke-width="10"/>
+    <path d="M370 528 L511.4 301.8 A170 130 0 0 1 566.5 373.6 L477.7 515.6 A170 130 0 0 1 370 528 Z" stroke-width="10"/>
+  </g>
+</svg>

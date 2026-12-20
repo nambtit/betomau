@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mug" data-vi="Cốc" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(-35 0)">
+      <path d="M520 330 C645 305 680 385 668 455 C655 535 595 565 520 550 L520 495 C572 505 608 485 614 448 C620 405 592 378 520 390 Z"/>
+      <path d="M220 270 L520 270 L520 610 C520 655 490 680 440 680 L300 680 C250 680 220 655 220 610 Z"/>
+      <ellipse cx="370" cy="270" rx="150" ry="36"/>
+      <ellipse cx="370" cy="276" rx="124" ry="22"/>
+      <circle cx="310" cy="450" r="26" fill="#222"/>
+      <circle cx="430" cy="450" r="26" fill="#222"/>
+      <circle cx="319" cy="440" r="9" stroke="none"/>
+      <circle cx="439" cy="440" r="9" stroke="none"/>
+      <path d="M335 505 C350 530 390 530 405 505" fill="none" stroke-width="9"/>
+      <path d="M310 200 C285 170 335 150 310 115 M370 190 C345 155 395 135 370 95 M430 200 C405 170 455 150 430 115" fill="none" stroke-width="9"/>
+    </g>
+  </g>
+</svg>

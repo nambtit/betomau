@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Umbrella" data-vi="Cái ô" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 400 L400 650 Q400 710 345 710 Q290 710 290 655" fill="none" stroke-width="22"/>
+    <path d="M400 135 L400 95" fill="none" stroke-width="16"/>
+    <g>
+      <path d="M400 130 C240 130 100 240 100 420 Q175 370 250 420 C260 300 320 190 400 130 Z"/>
+      <path d="M400 130 C320 190 260 300 250 420 Q325 370 400 420 Z"/>
+    </g>
+    <g transform="translate(800 0) scale(-1 1)">
+      <path d="M400 130 C240 130 100 240 100 420 Q175 370 250 420 C260 300 320 190 400 130 Z"/>
+      <path d="M400 130 C320 190 260 300 250 420 Q325 370 400 420 Z"/>
+    </g>
+  </g>
+</svg>

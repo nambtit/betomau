@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Spinning Top" data-vi="Con quay" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="372" y="150" width="56" height="170" rx="22"/>
+    <circle cx="400" cy="140" r="36"/>
+    <path d="M170 420 C170 285 630 285 630 420 Q400 462 170 420 Z"/>
+    <path d="M170 420 Q400 462 630 420 C628 458 620 482 606 505 Q400 548 194 505 C180 482 172 458 170 420 Z"/>
+    <path d="M194 505 Q400 548 606 505 C568 575 455 650 400 718 C345 650 232 575 194 505 Z"/>
+    <path d="M250 720 Q300 745 350 735 M550 720 Q500 745 450 735" fill="none" stroke-width="9"/>
+    <path d="M250 370 C270 340 300 325 340 318" fill="none" stroke-width="10"/>
+  </g>
+</svg>

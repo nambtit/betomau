@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Star" data-vi="Ngôi sao" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M384.5 116.6 Q400 90 415.5 116.6 L495.2 253.4 Q503.5 267.6 519.5 271.1 L674.2 304.6 Q704.3 311.1 683.8 334.1 L578.3 452.1 Q567.4 464.4 569 480.7 L585 638.2 Q588.1 668.9 559.9 656.5 L415 592.6 Q400 586 385 592.6 L240.1 656.5 Q211.9 668.9 215 638.2 L231 480.7 Q232.6 464.4 221.7 452.1 L116.2 334.1 Q95.7 311.1 125.8 304.6 L280.5 271.1 Q296.5 267.6 304.8 253.4 Z"/>
+    <circle cx="345" cy="390" r="26" fill="#222"/>
+    <circle cx="455" cy="390" r="26" fill="#222"/>
+    <circle cx="354" cy="381" r="9" stroke="none"/>
+    <circle cx="464" cy="381" r="9" stroke="none"/>
+    <circle cx="300" cy="450" r="25" stroke-width="9"/>
+    <circle cx="500" cy="450" r="25" stroke-width="9"/>
+    <path d="M355 455 Q400 500 445 455" fill="none" stroke-width="11"/>
+  </g>
+</svg>

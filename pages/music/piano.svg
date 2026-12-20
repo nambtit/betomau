@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Piano" data-vi="Đàn piano" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="160" y="630" width="50" height="100" rx="6"/>
+    <rect x="590" y="630" width="50" height="100" rx="6"/>
+    <rect x="160" y="250" width="480" height="235"/>
+    <rect x="140" y="220" width="520" height="38" rx="10"/>
+    <rect x="198" y="292" width="184" height="150" rx="16" stroke-width="10"/>
+    <rect x="418" y="292" width="184" height="150" rx="16" stroke-width="10"/>
+    <rect x="130" y="482" width="540" height="32" rx="8"/>
+    <rect x="140" y="514" width="65" height="126"/>
+    <rect x="205" y="514" width="65" height="126"/>
+    <rect x="270" y="514" width="65" height="126"/>
+    <rect x="335" y="514" width="65" height="126"/>
+    <rect x="400" y="514" width="65" height="126"/>
+    <rect x="465" y="514" width="65" height="126"/>
+    <rect x="530" y="514" width="65" height="126"/>
+    <rect x="595" y="514" width="65" height="126"/>
+    <rect x="185" y="514" width="40" height="76" rx="4"/>
+    <rect x="250" y="514" width="40" height="76" rx="4"/>
+    <rect x="380" y="514" width="40" height="76" rx="4"/>
+    <rect x="445" y="514" width="40" height="76" rx="4"/>
+    <rect x="510" y="514" width="40" height="76" rx="4"/>
+    <path d="M248 172 V82 C272 98 292 112 282 140" fill="none" stroke-width="10"/>
+    <ellipse cx="222" cy="180" rx="30" ry="22" transform="rotate(-20 222 180)"/>
+    <path d="M548 172 V92 M638 152 V72" fill="none" stroke-width="10"/>
+    <polygon points="542,84 644,64 644,90 542,110"/>
+    <ellipse cx="522" cy="180" rx="30" ry="22" transform="rotate(-20 522 180)"/>
+    <ellipse cx="612" cy="160" rx="30" ry="22" transform="rotate(-20 612 160)"/>
+  </g>
+</svg>

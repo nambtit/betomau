@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Diplodocus" data-vi="Khủng long đuôi dài" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M240 430 C170 420 110 440 60 500 C55 512 68 518 80 510 C125 480 185 490 240 520 Z"/>
+    <rect x="285" y="500" width="70" height="170" rx="30"/>
+    <rect x="455" y="500" width="70" height="170" rx="30"/>
+    <path d="M480 410 C540 360 600 300 630 230 L700 262 C670 335 610 425 545 485 Z"/>
+    <ellipse cx="380" cy="470" rx="175" ry="105"/>
+    <rect x="235" y="520" width="80" height="185" rx="34"/>
+    <rect x="410" y="520" width="80" height="185" rx="34"/>
+    <ellipse cx="675" cy="228" rx="75" ry="48" transform="rotate(-12 675 228)"/>
+    <circle cx="672" cy="212" r="17" fill="#222"/>
+    <circle cx="678" cy="206" r="5.5" stroke="none"/>
+    <path d="M690 250 Q715 255 738 232" fill="none" stroke-width="9"/>
+  </g>
+</svg>

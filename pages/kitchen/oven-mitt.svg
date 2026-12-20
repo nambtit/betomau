@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Oven Mitt" data-vi="Găng tay nhà bếp" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M590 640 C640 640 650 700 600 705" fill="none" stroke-width="12"/>
+    <path d="M310 470 C245 472 195 430 192 365 C190 312 238 298 265 330 C282 352 295 385 312 398 Z"/>
+    <path d="M290 620 L290 330 C290 215 345 145 428 145 C512 145 565 215 565 330 L565 620 Z"/>
+    <rect x="265" y="600" width="325" height="120" rx="26"/>
+    <path d="M428 470 C350 420 335 360 372 345 C398 336 420 352 428 372 C436 352 458 336 484 345 C521 360 506 420 428 470 Z"/>
+    <path d="M295 660 L560 660" fill="none" stroke-width="9"/>
+  </g>
+</svg>

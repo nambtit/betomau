@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Popcorn" data-vi="Bỏng ngô" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="330" cy="215" r="50"/>
+    <circle cx="440" cy="190" r="55"/>
+    <circle cx="275" cy="295" r="60"/>
+    <circle cx="380" cy="265" r="65"/>
+    <circle cx="490" cy="270" r="62"/>
+    <circle cx="545" cy="330" r="55"/>
+    <circle cx="245" cy="365" r="50"/>
+    <circle cx="335" cy="350" r="58"/>
+    <circle cx="430" cy="345" r="60"/>
+    <circle cx="515" cy="375" r="50"/>
+    <path d="M230 390 L570 390 L530 720 L270 720 Z"/>
+    <path d="M298 400 L366 400 L374 720 L322 720 Z"/>
+    <path d="M434 400 L502 400 L478 720 L426 720 Z"/>
+    <rect x="212" y="375" width="376" height="52" rx="16"/>
+  </g>
+</svg>

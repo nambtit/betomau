@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cereal" data-vi="Bát ngũ cốc" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="370" rx="280" ry="95"/>
+    <ellipse cx="400" cy="380" rx="248" ry="72"/>
+    <circle cx="295" cy="365" r="32"/>
+    <circle cx="380" cy="340" r="32"/>
+    <circle cx="465" cy="362" r="32"/>
+    <circle cx="335" cy="418" r="32"/>
+    <circle cx="430" cy="420" r="32"/>
+    <circle cx="215" cy="395" r="30"/>
+    <path d="M295 365 m-11 0 a11 11 0 1 0 22 0 a11 11 0 1 0 -22 0 M380 340 m-11 0 a11 11 0 1 0 22 0 a11 11 0 1 0 -22 0 M465 362 m-11 0 a11 11 0 1 0 22 0 a11 11 0 1 0 -22 0 M335 418 m-11 0 a11 11 0 1 0 22 0 a11 11 0 1 0 -22 0 M430 420 m-11 0 a11 11 0 1 0 22 0 a11 11 0 1 0 -22 0 M215 395 m-10 0 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0" fill="none" stroke-width="8"/>
+    <path d="M517.6 389.9 L687.6 169.9 L712.4 190.1 L542.4 410.1 Z"/>
+    <ellipse cx="545" cy="400" rx="50" ry="26"/>
+    <path d="M300 668 L500 668 L515 712 Q517 720 505 720 L295 720 Q283 720 285 712 Z"/>
+    <path d="M120 370 A280 95 0 0 0 680 370 C672 570 550 680 400 680 C250 680 128 570 120 370 Z"/>
+    <circle cx="335" cy="545" r="24" fill="#222"/>
+    <circle cx="465" cy="545" r="24" fill="#222"/>
+    <circle cx="343" cy="536" r="8" stroke="none"/>
+    <circle cx="473" cy="536" r="8" stroke="none"/>
+    <path d="M370 590 C385 612 415 612 430 590" fill="none" stroke-width="9"/>
+  </g>
+</svg>

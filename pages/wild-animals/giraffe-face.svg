@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Giraffe" data-vi="Hươu cao cổ" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M320 560 L300 760 L500 760 L480 560 Z"/>
+    <path d="M335 640 C360 625 385 645 378 672 C372 700 340 702 330 685 C320 668 320 650 335 640 Z"/>
+    <path d="M440 600 C470 590 485 615 475 635 C462 655 435 650 430 632 C426 618 428 606 440 600 Z"/>
+    <path d="M410 712 C440 700 465 715 460 740 L405 740 C400 728 402 717 410 712 Z"/>
+    <path d="M345 240 L335 135 L370 135 L380 240 Z"/>
+    <path d="M455 240 L465 135 L430 135 L420 240 Z"/>
+    <circle cx="352" cy="125" r="32"/>
+    <circle cx="448" cy="125" r="32"/>
+    <path d="M285 285 C230 240 150 245 115 275 C150 320 235 330 285 315 Z"/>
+    <path d="M515 285 C570 240 650 245 685 275 C650 320 565 330 515 315 Z"/>
+    <ellipse cx="400" cy="330" rx="135" ry="148"/>
+    <path d="M380 205 C410 195 435 215 428 240 C420 262 390 262 380 248 C370 235 368 212 380 205 Z"/>
+    <ellipse cx="400" cy="500" rx="120" ry="92"/>
+    <circle cx="345" cy="335" r="25" fill="#222"/>
+    <circle cx="455" cy="335" r="25" fill="#222"/>
+    <circle cx="353" cy="327" r="8" stroke="none"/>
+    <circle cx="463" cy="327" r="8" stroke="none"/>
+    <ellipse cx="365" cy="480" rx="12" ry="18" fill="#222" stroke="none"/>
+    <ellipse cx="435" cy="480" rx="12" ry="18" fill="#222" stroke="none"/>
+    <path d="M350 538 Q400 568 450 538" fill="none" stroke-width="9"/>
+  </g>
+</svg>

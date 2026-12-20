@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bubble Tea" data-vi="Trà sữa trân châu" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M412 300 L440 70 L486 76 L458 306 Z"/>
+    <path d="M240 300 L560 300 L522 700 C520 715 510 724 495 724 L305 724 C290 724 280 715 278 700 Z"/>
+    <path d="M249 395 Q290 375 330 395 Q370 415 410 395 Q450 375 490 395 Q520 410 551 395 L522 700 C520 715 510 724 495 724 L305 724 C290 724 280 715 278 700 Z"/>
+    <circle cx="335" cy="676" r="27"/>
+    <circle cx="400" cy="682" r="27"/>
+    <circle cx="465" cy="676" r="27"/>
+    <circle cx="310" cy="622" r="27"/>
+    <circle cx="370" cy="628" r="27"/>
+    <circle cx="430" cy="628" r="27"/>
+    <circle cx="490" cy="622" r="27"/>
+    <path d="M232 296 C232 170 568 170 568 296 Z"/>
+    <rect x="215" y="282" width="370" height="36" rx="18"/>
+    <circle cx="345" cy="480" r="22" fill="#222"/>
+    <circle cx="455" cy="480" r="22" fill="#222"/>
+    <circle cx="352" cy="472" r="8" stroke="none"/>
+    <circle cx="462" cy="472" r="8" stroke="none"/>
+    <path d="M375 520 C388 540 412 540 425 520" fill="none" stroke-width="9"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Dinosaur Eggs" data-vi="Ổ trứng khủng long" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="480" rx="300" ry="70"/>
+    <ellipse cx="400" cy="340" rx="100" ry="135"/>
+    <ellipse cx="270" cy="400" rx="88" ry="118" transform="rotate(-15 270 400)"/>
+    <ellipse cx="530" cy="400" rx="88" ry="118" transform="rotate(15 530 400)"/>
+    <circle cx="420" cy="290" r="30"/>
+    <circle cx="250" cy="370" r="28"/>
+    <circle cx="555" cy="380" r="28"/>
+    <path d="M100 480 C110 650 250 720 400 720 C550 720 690 650 700 480 C620 525 500 545 400 545 C300 545 180 525 100 480 Z"/>
+    <path d="M160 580 Q250 615 340 605 M440 612 Q540 615 640 575 M240 660 Q320 685 400 680 M470 675 Q520 672 570 655" fill="none" stroke-width="9"/>
+  </g>
+</svg>

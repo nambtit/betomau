@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cat In A Box" data-vi="Mèo trong hộp" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M175 432 L92 340 L206 318 L268 432 Z"/>
+    <path d="M625 432 L708 340 L594 318 L532 432 Z"/>
+    <path d="M248 260 L236 96 L360 176 Z"/>
+    <path d="M552 260 L564 96 L440 176 Z"/>
+    <path d="M266 230 L262 146 L328 186 Z" stroke-width="9"/>
+    <path d="M534 230 L538 146 L472 186 Z" stroke-width="9"/>
+    <ellipse cx="400" cy="320" rx="175" ry="150"/>
+    <circle cx="336" cy="300" r="32" fill="#222"/>
+    <circle cx="464" cy="300" r="32" fill="#222"/>
+    <circle cx="347" cy="287" r="11" stroke="none"/>
+    <circle cx="475" cy="287" r="11" stroke="none"/>
+    <path d="M380 352 L420 352 L400 374 Z" fill="#222" stroke-width="8"/>
+    <path d="M400 374 C396 400 368 404 360 388 M400 374 C404 400 432 404 440 388" fill="none" stroke-width="9"/>
+    <path d="M290 360 L190 344 M290 388 L192 400 M510 360 L610 344 M510 388 L608 400" fill="none" stroke-width="8"/>
+    <rect x="170" y="430" width="460" height="290" rx="6"/>
+    <rect x="366" y="430" width="68" height="120"/>
+    <ellipse cx="310" cy="436" rx="56" ry="34"/>
+    <ellipse cx="490" cy="436" rx="56" ry="34"/>
+    <path d="M292 436 L292 452 M328 436 L328 452 M472 436 L472 452 M508 436 L508 452" fill="none" stroke-width="8"/>
+  </g>
+</svg>

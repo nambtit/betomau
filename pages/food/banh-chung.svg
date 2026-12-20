@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Banh Chung Rice Cake" data-vi="Bánh chưng" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M360 250 C330 120 190 50 70 70 C50 190 120 330 250 360 Z"/>
+      <path d="M290 290 L100 100" fill="none" stroke-width="8"/>
+      <path d="M230 230 L230 150 M230 230 L150 230 M170 170 L175 115 M170 170 L115 175" fill="none" stroke-width="8"/>
+    </g>
+    <g transform="translate(800 0) scale(-1 1)">
+      <path d="M360 250 C330 120 190 50 70 70 C50 190 120 330 250 360 Z"/>
+      <path d="M290 290 L100 100" fill="none" stroke-width="8"/>
+      <path d="M230 230 L230 150 M230 230 L150 230 M170 170 L175 115 M170 170 L115 175" fill="none" stroke-width="8"/>
+    </g>
+    <g transform="translate(0 800) scale(1 -1)">
+      <path d="M360 250 C330 120 190 50 70 70 C50 190 120 330 250 360 Z"/>
+      <path d="M290 290 L100 100" fill="none" stroke-width="8"/>
+      <path d="M230 230 L230 150 M230 230 L150 230 M170 170 L175 115 M170 170 L115 175" fill="none" stroke-width="8"/>
+    </g>
+    <g transform="translate(800 800) scale(-1 -1)">
+      <path d="M360 250 C330 120 190 50 70 70 C50 190 120 330 250 360 Z"/>
+      <path d="M290 290 L100 100" fill="none" stroke-width="8"/>
+      <path d="M230 230 L230 150 M230 230 L150 230 M170 170 L175 115 M170 170 L115 175" fill="none" stroke-width="8"/>
+    </g>
+    <rect x="200" y="200" width="400" height="400" rx="26"/>
+    <path d="M200 268 L268 200 M532 200 L600 268 M600 532 L532 600 M268 600 L200 532" fill="none" stroke-width="9"/>
+    <rect x="316" y="188" width="30" height="424" rx="8" stroke-width="9"/>
+    <rect x="454" y="188" width="30" height="424" rx="8" stroke-width="9"/>
+    <rect x="188" y="316" width="424" height="30" rx="8" stroke-width="9"/>
+    <rect x="188" y="454" width="424" height="30" rx="8" stroke-width="9"/>
+    <path d="M372 372 L428 428 M240 380 L280 420 M520 380 L560 420 M380 240 L420 280 M380 520 L420 560" fill="none" stroke-width="8"/>
+  </g>
+</svg>

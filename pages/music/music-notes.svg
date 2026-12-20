@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Music Notes" data-vi="Nốt nhạc" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="322" y="200" width="34" height="420"/>
+    <rect x="620" y="140" width="34" height="420"/>
+    <polygon points="322,200 654,140 654,230 322,290"/>
+    <ellipse cx="258" cy="625" rx="102" ry="72" transform="rotate(-22 258 625)"/>
+    <ellipse cx="556" cy="565" rx="102" ry="72" transform="rotate(-22 556 565)"/>
+    <path d="M150 300 L165 330 L198 335 L174 358 L180 391 L150 375 L120 391 L126 358 L102 335 L135 330 Z" stroke-width="9"/>
+  </g>
+</svg>

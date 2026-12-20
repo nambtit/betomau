@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Heart" data-vi="Hình trái tim" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 720 C140 560 60 400 90 270 C120 140 300 100 400 240 C500 100 680 140 710 270 C740 400 660 560 400 720 Z" stroke-width="14"/>
+    <circle cx="307" cy="380" r="39" fill="#222"/>
+    <circle cx="493" cy="380" r="39" fill="#222"/>
+    <circle cx="320.5" cy="366.5" r="13.5" stroke="none"/>
+    <circle cx="506.5" cy="366.5" r="13.5" stroke="none"/>
+    <path d="M328 467 Q400 545 472 467" fill="none" stroke-width="10"/>
+  </g>
+</svg>

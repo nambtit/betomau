@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cucumber" data-vi="Quả dưa chuột" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-35 400 400)">
+      <rect x="90" y="300" width="620" height="200" rx="100"/>
+      <path d="M710 400 L742 400" fill="none" stroke-width="18"/>
+      <path d="M180 360 C260 340 400 336 520 340" fill="none" stroke-width="10"/>
+      <circle cx="220" cy="430" r="7" fill="#222" stroke="none"/>
+      <circle cx="300" cy="460" r="7" fill="#222" stroke="none"/>
+      <circle cx="360" cy="410" r="7" fill="#222" stroke="none"/>
+      <circle cx="440" cy="450" r="7" fill="#222" stroke="none"/>
+      <circle cx="520" cy="400" r="7" fill="#222" stroke="none"/>
+      <circle cx="580" cy="456" r="7" fill="#222" stroke="none"/>
+      <circle cx="640" cy="380" r="7" fill="#222" stroke="none"/>
+    </g>
+    <circle cx="210" cy="590" r="120"/>
+    <circle cx="210" cy="590" r="96"/>
+    <ellipse cx="185" cy="560" rx="9" ry="15" fill="#222" stroke="none"/>
+    <ellipse cx="235" cy="560" rx="9" ry="15" fill="#222" stroke="none"/>
+    <ellipse cx="180" cy="620" rx="9" ry="15" fill="#222" stroke="none"/>
+    <ellipse cx="240" cy="620" rx="9" ry="15" fill="#222" stroke="none"/>
+    <ellipse cx="210" cy="590" rx="9" ry="15" fill="#222" stroke="none"/>
+  </g>
+</svg>

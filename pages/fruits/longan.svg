@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Longan" data-vi="Quả nhãn" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 70 C405 120 410 160 410 200 M410 200 C386 250 290 210 290 280 M410 200 C416 250 440 190 440 260 M410 200 C443 250 575 260 575 330 M410 200 C373 250 225 360 225 430 M410 200 C402 250 370 345 370 415 M410 200 C431 250 515 395 515 465 M410 200 C390 250 310 500 310 570 M410 200 C419 250 455 530 455 600" fill="none" stroke-width="11"/>
+    <path d="M402 140 C340 80 240 80 170 120 C240 180 340 180 402 140 Z"/>
+    <path d="M384 136 C324 118 254 116 199 122" fill="none" stroke-width="8"/>
+    <path d="M406 124 C454 74 544 64 614 94 C554 154 464 164 406 124 Z"/>
+    <path d="M424 122 C484 102 544 96 594 96" fill="none" stroke-width="8"/>
+    <circle cx="290" cy="340" r="70"/>
+    <path d="M246 328 C250 308 262 296 278 292" fill="none" stroke-width="8"/>
+    <circle cx="440" cy="320" r="70"/>
+    <path d="M396 308 C400 288 412 276 428 272" fill="none" stroke-width="8"/>
+    <circle cx="575" cy="390" r="70"/>
+    <path d="M531 378 C535 358 547 346 563 342" fill="none" stroke-width="8"/>
+    <circle cx="225" cy="490" r="70"/>
+    <path d="M181 478 C185 458 197 446 213 442" fill="none" stroke-width="8"/>
+    <circle cx="370" cy="475" r="70"/>
+    <path d="M326 463 C330 443 342 431 358 427" fill="none" stroke-width="8"/>
+    <circle cx="515" cy="525" r="70"/>
+    <path d="M471 513 C475 493 487 481 503 477" fill="none" stroke-width="8"/>
+    <circle cx="310" cy="630" r="70"/>
+    <path d="M266 618 C270 598 282 586 298 582" fill="none" stroke-width="8"/>
+    <circle cx="455" cy="660" r="70"/>
+    <path d="M411 648 C415 628 427 616 443 612" fill="none" stroke-width="8"/>
+  </g>
+</svg>

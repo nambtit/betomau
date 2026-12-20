@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Acorn" data-vi="Quả sồi" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M385 220 C385 180 395 150 420 115 L448 132 C425 162 418 185 418 220 Z"/>
+    <path d="M255 370 C255 560 330 680 400 712 C470 680 545 560 545 370 Z"/>
+    <path d="M225 385 C220 265 300 205 400 205 C500 205 580 265 575 385 Q400 425 225 385 Z"/>
+    <path d="M280 300 Q300 280 320 300 Q340 280 360 300 M440 300 Q460 280 480 300 Q500 280 520 300 M360 350 Q380 330 400 350 Q420 330 440 350" fill="none" stroke-width="8"/>
+    <circle cx="350" cy="500" r="22" fill="#222"/>
+    <circle cx="450" cy="500" r="22" fill="#222"/>
+    <circle cx="357" cy="493" r="7" stroke="none"/>
+    <circle cx="457" cy="493" r="7" stroke="none"/>
+    <path d="M370 560 Q400 585 430 560" fill="none" stroke-width="10"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Wizard Hat" data-vi="Mũ phù thủy" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="635" rx="310" ry="75"/>
+    <path d="M235 625 C300 470 340 300 380 170 C400 105 470 85 540 120 C485 140 455 185 458 235 C480 370 520 500 565 625 Z"/>
+    <path d="M255 550 Q400 595 545 550 L568 620 Q400 672 232 620 Z"/>
+    <path d="M390 330 L402 360 L434 361 L409 381 L418 412 L390 394 L362 412 L371 381 L346 361 L378 360 Z"/>
+    <path d="M470 420 C430 430 415 480 440 510 C455 525 480 530 500 520 C470 510 455 480 465 450 C470 440 475 430 470 420 Z"/>
+    <path d="M310 470 L318 490 L340 491 L323 505 L329 527 L310 514 L291 527 L297 505 L280 491 L302 490 Z" stroke-width="10"/>
+    <circle cx="540" cy="122" r="30"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pants" data-vi="Quần dài" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M230 180 L570 180 L615 700 L440 700 L400 330 L360 700 L185 700 Z"/>
+    <path d="M185 700 L360 700 L365 645 L190 645 Z"/>
+    <path d="M615 700 L440 700 L435 645 L610 645 Z"/>
+    <path d="M232 180 Q285 270 335 180 Z"/>
+    <path d="M568 180 Q515 270 465 180 Z"/>
+    <path d="M400 190 L400 310" fill="none" stroke-width="9"/>
+    <rect x="225" y="110" width="350" height="76" rx="12"/>
+    <circle cx="400" cy="148" r="11" fill="#222"/>
+  </g>
+</svg>

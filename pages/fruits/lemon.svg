@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Lemon" data-vi="Quả chanh vàng" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(-20 20) rotate(-24 400 440)">
+      <path d="M110 440 C110 416 128 398 156 392 C230 230 570 230 644 392 C672 398 690 416 690 440 C690 464 672 482 644 488 C570 650 230 650 156 488 C128 482 110 464 110 440 Z"/>
+      <path d="M250 380 C280 330 330 305 390 298" fill="none" stroke-width="10"/>
+      <circle cx="320" cy="470" r="7" fill="#222" stroke="none"/>
+      <circle cx="430" cy="520" r="7" fill="#222" stroke="none"/>
+      <circle cx="500" cy="420" r="7" fill="#222" stroke="none"/>
+      <circle cx="560" cy="500" r="7" fill="#222" stroke="none"/>
+      <circle cx="240" cy="440" r="7" fill="#222" stroke="none"/>
+      <circle cx="420" cy="380" r="7" fill="#222" stroke="none"/>
+    </g>
+    <path d="M636 342 C624 274 656 224 718 200 C730 266 700 318 636 342 Z"/>
+    <path d="M648 326 C666 288 688 254 710 222" fill="none" stroke-width="8"/>
+  </g>
+</svg>

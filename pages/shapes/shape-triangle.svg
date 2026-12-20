@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Triangle" data-vi="Hình tam giác" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="400,80 730,690 70,690" stroke-linejoin="round" stroke-width="14"/>
+    <circle cx="325.6" cy="500" r="31.2" fill="#222"/>
+    <circle cx="474.4" cy="500" r="31.2" fill="#222"/>
+    <circle cx="336.4" cy="489.2" r="10.8" stroke="none"/>
+    <circle cx="485.2" cy="489.2" r="10.8" stroke="none"/>
+    <path d="M342.4 569.6 Q400 632 457.6 569.6" fill="none" stroke-width="10"/>
+  </g>
+</svg>

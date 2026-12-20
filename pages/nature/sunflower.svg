@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Sunflower" data-vi="Hoa hướng dương" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M386 370 C380 500 392 620 386 745 L414 745 C420 620 408 500 414 370 Z"/>
+    <path d="M392 600 C330 520 260 500 205 520 C240 595 320 625 392 600 Z"/>
+    <path d="M385 598 Q300 560 225 525" fill="none" stroke-width="8"/>
+    <path d="M408 555 C470 475 540 455 595 475 C560 550 480 580 408 555 Z"/>
+    <path d="M415 553 Q500 515 575 480" fill="none" stroke-width="8"/>
+    <g>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(25.7 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(51.4 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(77.1 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(102.9 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(128.6 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(154.3 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(180.0 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(205.7 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(231.4 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(257.1 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(282.9 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(308.6 400 280)"/>
+      <path d="M400 175 C355 140 362 85 400 42 C438 85 445 140 400 175 Z" transform="rotate(334.3 400 280)"/>
+    </g>
+    <circle cx="400" cy="280" r="118"/>
+    <circle cx="362" cy="262" r="18" fill="#222"/>
+    <circle cx="438" cy="262" r="18" fill="#222"/>
+    <circle cx="368" cy="256" r="6" stroke="none"/>
+    <circle cx="444" cy="256" r="6" stroke="none"/>
+    <path d="M360 305 Q400 340 440 305" fill="none" stroke-width="10"/>
+  </g>
+</svg>

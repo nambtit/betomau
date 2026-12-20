@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Carp Lantern" data-vi="Đèn cá chép" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="100" y="88" width="600" height="24" rx="12"/>
+    <path d="M400 112 L400 275 M380 485 L380 560" fill="none" stroke-width="9"/>
+    <path d="M380 555 C348 600 343 660 350 695 L410 695 C417 660 412 600 380 555 Z"/>
+    <circle cx="380" cy="556" r="20"/>
+    <path d="M365 620 L362 685 M395 620 L398 685" fill="none" stroke-width="8"/>
+    <path d="M590 380 C640 300 690 250 725 225 C712 300 700 350 688 388 C700 425 715 480 730 545 C690 520 640 470 590 395 Z"/>
+    <path d="M605 383 L700 268 M605 388 L688 388 M605 393 L705 505" fill="none" stroke-width="8"/>
+    <path d="M290 292 C310 205 410 180 485 288 Z"/>
+    <path d="M330 295 L345 230 M380 290 L395 210 M430 290 L440 225" fill="none" stroke-width="8"/>
+    <path d="M320 470 C298 540 340 565 372 548 C360 522 360 496 366 472 Z"/>
+    <path d="M470 465 C458 532 500 550 528 533 C512 507 506 486 506 462 Z"/>
+    <path d="M135 405 C150 325 260 270 380 270 C485 270 565 320 610 388 C565 450 485 485 380 485 C260 485 145 470 135 405 Z"/>
+    <path d="M135 405 C150 325 220 286 262 282 C225 330 222 430 257 480 C195 474 140 452 135 405 Z"/>
+    <path d="M292 318 Q320 352 348 318 M352 318 Q380 352 408 318 M412 318 Q440 352 468 318 M472 318 Q500 352 528 318 M272 368 Q300 402 328 368 M332 368 Q360 402 388 368 M392 368 Q420 402 448 368 M452 368 Q480 402 508 368 M512 368 Q540 402 568 368 M292 418 Q320 452 348 418 M352 418 Q380 452 408 418 M412 418 Q440 452 468 418 M472 418 Q500 452 528 418" fill="none" stroke-width="8"/>
+    <circle cx="195" cy="368" r="32"/>
+    <circle cx="200" cy="372" r="16" fill="#222"/>
+    <circle cx="205" cy="366" r="6" stroke="none"/>
+    <path d="M142 425 Q157 436 172 428" fill="none" stroke-width="8"/>
+    <path d="M152 435 C122 458 118 495 145 505" fill="none" stroke-width="8"/>
+  </g>
+</svg>

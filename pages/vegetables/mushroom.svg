@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mushroom" data-vi="Cây nấm" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 700 L740 700" fill="none"/>
+    <path d="M270 450 C256 540 250 620 260 700 L460 700 C470 620 464 540 450 450 Z"/>
+    <path d="M100 430 C100 200 620 200 620 430 C620 476 560 488 360 488 C160 488 100 476 100 430 Z"/>
+    <ellipse cx="250" cy="330" rx="46" ry="34"/>
+    <ellipse cx="380" cy="280" rx="40" ry="30"/>
+    <ellipse cx="500" cy="350" rx="50" ry="36"/>
+    <ellipse cx="200" cy="430" rx="34" ry="22"/>
+    <ellipse cx="380" cy="410" rx="36" ry="24"/>
+    <circle cx="320" cy="570" r="18" fill="#222"/>
+    <circle cx="400" cy="570" r="18" fill="#222"/>
+    <circle cx="326" cy="564" r="6" stroke="none"/>
+    <circle cx="406" cy="564" r="6" stroke="none"/>
+    <path d="M338 614 C350 628 370 628 382 614" fill="none" stroke-width="9"/>
+    <path d="M600 600 C594 640 594 670 600 700 L670 700 C676 670 676 640 670 600 Z"/>
+    <path d="M540 600 C540 500 730 500 730 600 C730 620 700 624 635 624 C570 624 540 620 540 600 Z"/>
+    <ellipse cx="610" cy="560" rx="22" ry="16"/>
+    <ellipse cx="672" cy="572" rx="18" ry="13"/>
+    <path d="M170 615 C166 640 170 680 174 700" fill="none" stroke-width="10"/>
+    <path d="M172 660 C200 630 240 630 256 646 C230 670 196 672 172 660 Z"/>
+    <circle cx="170" cy="535" r="27"/>
+    <circle cx="208" cy="563" r="27"/>
+    <circle cx="194" cy="607" r="27"/>
+    <circle cx="146" cy="607" r="27"/>
+    <circle cx="132" cy="563" r="27"/>
+    <circle cx="170" cy="575" r="24"/>
+    <path d="M90 700 C96 670 104 656 116 646 M116 700 C118 676 128 660 142 652 M150 700 C150 680 156 668 166 660 M520 700 C524 676 534 662 548 654 M700 700 C704 680 712 668 724 660" fill="none" stroke-width="9"/>
+    <circle cx="650" cy="140" r="46"/>
+    <path d="M716 140 L740 140 M697 187 L714 204 M650 206 L650 230 M603 187 L586 204 M584 140 L560 140 M603 93 L586 76 M650 74 L650 50 M697 93 L714 76" fill="none" stroke-width="10"/>
+  </g>
+</svg>

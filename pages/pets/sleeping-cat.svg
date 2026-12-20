@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Sleeping Cat" data-vi="Mèo ngủ" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M70 640 C70 580 200 560 400 560 C600 560 730 580 730 640 C730 700 600 720 400 720 C200 720 70 700 70 640 Z"/>
+    <path d="M640 560 C704 620 622 692 420 692 C320 692 250 682 236 652 C226 626 262 616 300 626 C360 640 480 640 560 620 C600 610 620 590 620 560 Z"/>
+    <ellipse cx="450" cy="470" rx="255" ry="168"/>
+    <path d="M460 312 Q482 344 470 376 M540 318 Q556 350 540 382 M610 344 Q620 374 600 404" fill="none" stroke-width="9"/>
+    <path d="M178 400 L160 270 L262 358 Z"/>
+    <path d="M300 378 L338 262 L372 402 Z"/>
+    <ellipse cx="270" cy="470" rx="135" ry="118"/>
+    <path d="M200 462 Q225 486 250 462 M290 462 Q315 486 340 462" fill="none" stroke-width="10"/>
+    <path d="M258 500 L282 500 L270 514 Z" fill="#222" stroke-width="7"/>
+    <path d="M270 514 C266 532 248 534 242 524 M270 514 C274 532 292 534 298 524" fill="none" stroke-width="8"/>
+  </g>
+</svg>

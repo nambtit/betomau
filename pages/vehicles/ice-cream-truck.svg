@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Ice Cream Truck" data-vi="Xe bán kem" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0,20)">
+      <path d="M302 115 L388 115 L345 224 Z"/>
+      <path d="M318 132 L352 195 M372 132 L338 195" fill="none" stroke-width="8"/>
+      <path d="M295 122 C281 74 308 42 345 42 C382 42 409 74 395 122 C382 112 373 132 358 121 C345 134 332 112 318 125 C308 114 301 126 295 122 Z"/>
+      <path d="M95 560 L95 265 C95 238 110 222 136 222 L535 222 C585 222 612 242 636 290 L686 398 C712 408 724 428 724 458 L724 530 C724 548 712 560 694 560 Z"/>
+      <path d="M548 258 C580 258 596 272 610 302 L650 395 L548 395 Z"/>
+      <rect x="145" y="285" width="270" height="140" rx="10"/>
+      <path d="M130 258 L430 258 L430 292 Q400 322 370 292 Q340 322 310 292 Q280 322 250 292 Q220 322 190 292 Q160 322 130 292 Z"/>
+      <path d="M190 258 L190 292 M250 258 L250 292 M310 258 L310 292 M370 258 L370 292" fill="none" stroke-width="8"/>
+      <rect x="135" y="420" width="290" height="26" rx="10"/>
+      <path d="M724 440 L700 440 C689 440 684 447 684 458 L684 470 C684 481 690 486 700 486 L724 486 Z" stroke-width="10"/>
+      <circle cx="230" cy="560" r="76"/>
+      <circle cx="230" cy="560" r="29"/>
+      <circle cx="590" cy="560" r="76"/>
+      <circle cx="590" cy="560" r="29"/>
+    </g>
+  </g>
+</svg>

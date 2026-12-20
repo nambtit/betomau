@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Table" data-vi="Cái bàn" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="205" y="440" width="44" height="190"/>
+    <rect x="551" y="440" width="44" height="190"/>
+    <path d="M175 360 L625 360 L700 440 L100 440 Z"/>
+    <rect x="100" y="440" width="600" height="56" rx="10"/>
+    <rect x="130" y="496" width="58" height="214"/>
+    <rect x="612" y="496" width="58" height="214"/>
+    <circle cx="340" cy="290" r="52"/>
+    <circle cx="460" cy="290" r="52"/>
+    <circle cx="400" cy="250" r="52"/>
+    <path d="M400 198 C400 175 410 160 425 150" fill="none" stroke-width="10"/>
+    <path d="M410 172 C430 140 470 138 490 150 C470 178 435 185 410 172 Z" stroke-width="9"/>
+    <path d="M260 300 L540 300 Q530 400 400 400 Q270 400 260 300 Z"/>
+    <path d="M300 335 Q400 355 500 335" fill="none" stroke-width="9"/>
+  </g>
+</svg>

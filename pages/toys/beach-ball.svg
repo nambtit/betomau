@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Beach Ball" data-vi="Bóng bãi biển" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="400" cy="410" r="290"/>
+    <path d="M400 190 L400 120 A290 290 0 0 0 111 436 Q170 260 342 232 Z"/>
+    <path d="M342 232 Q170 260 111 436 A290 290 0 0 0 277 673 Q250 420 372 262 Z"/>
+    <path d="M372 262 Q250 420 277 673 A290 290 0 0 0 523 673 Q550 420 428 262 Z"/>
+    <path d="M428 262 Q550 420 523 673 A290 290 0 0 0 689 436 Q630 260 458 232 Z"/>
+    <path d="M458 232 Q630 260 689 436 A290 290 0 0 0 400 120 L400 190 Z"/>
+    <ellipse cx="400" cy="228" rx="64" ry="42"/>
+    <path d="M590 330 C615 370 628 410 630 450" fill="none" stroke-width="10"/>
+  </g>
+</svg>

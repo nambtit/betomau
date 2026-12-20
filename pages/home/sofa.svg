@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Sofa" data-vi="Ghế sofa" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M160 480 L160 270 Q160 190 240 190 L560 190 Q640 190 640 270 L640 480 Z"/>
+    <rect x="200" y="230" width="200" height="210" rx="34"/>
+    <rect x="400" y="230" width="200" height="210" rx="34"/>
+    <rect x="150" y="530" width="500" height="110" rx="20"/>
+    <rect x="200" y="430" width="200" height="110" rx="30"/>
+    <rect x="400" y="430" width="200" height="110" rx="30"/>
+    <path d="M90 640 L90 400 Q90 330 155 330 Q220 330 220 400 L220 640 Z"/>
+    <path d="M710 640 L710 400 Q710 330 645 330 Q580 330 580 400 L580 640 Z"/>
+    <path d="M115 640 L185 640 L175 700 L125 700 Z"/>
+    <path d="M685 640 L615 640 L625 700 L675 700 Z"/>
+  </g>
+</svg>

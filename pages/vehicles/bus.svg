@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bus" data-vi="Xe buýt" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0,-30)">
+      <rect x="70" y="230" width="660" height="330" rx="50"/>
+      <rect x="110" y="275" width="140" height="120" rx="18"/>
+      <rect x="280" y="275" width="140" height="120" rx="18"/>
+      <rect x="450" y="275" width="120" height="120" rx="18"/>
+      <path d="M600 275 L670 275 C690 275 700 285 702 305 L708 420 L600 420 Z"/>
+      <path d="M730 470 L705 470 C694 470 690 477 690 486 L690 500 C690 510 696 515 706 515 L730 515 Z" stroke-width="10"/>
+      <circle cx="210" cy="560" r="75"/>
+      <circle cx="210" cy="560" r="28"/>
+      <circle cx="585" cy="560" r="75"/>
+      <circle cx="585" cy="560" r="28"/>
+    </g>
+  </g>
+</svg>

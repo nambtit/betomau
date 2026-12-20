@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Chick On The Fence" data-vi="Gà con trên hàng rào" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 700 L60 400 L90 360 L120 400 L120 700 Z"/>
+    <path d="M215 700 L215 400 L245 360 L275 400 L275 700 Z"/>
+    <path d="M525 700 L525 400 L555 360 L585 400 L585 700 Z"/>
+    <path d="M680 700 L680 400 L710 360 L740 400 L740 700 Z"/>
+    <path d="M370 700 L370 400 L400 360 L430 400 L430 700 Z"/>
+    <rect x="44" y="450" width="712" height="54" rx="8"/>
+    <rect x="44" y="590" width="712" height="54" rx="8"/>
+    <g transform="translate(168 30) scale(0.58)" stroke-width="20.7">
+      <ellipse cx="335" cy="700" rx="55" ry="28"/>
+      <ellipse cx="465" cy="700" rx="55" ry="28"/>
+      <path d="M232 450 C160 428 118 478 138 530 C156 572 210 572 242 540 Z"/>
+      <path d="M568 450 C640 428 682 478 662 530 C644 572 590 572 558 540 Z"/>
+      <ellipse cx="400" cy="510" rx="210" ry="185"/>
+      <circle cx="400" cy="300" r="155"/>
+      <path d="M392 148 C380 112 396 92 420 98 C404 108 402 124 410 144 M410 148 C420 120 444 112 460 124" fill="none" stroke-width="16"/>
+      <circle cx="338" cy="282" r="30" fill="#222"/>
+      <circle cx="462" cy="282" r="30" fill="#222"/>
+      <circle cx="349" cy="270" r="11" stroke="none"/>
+      <circle cx="473" cy="270" r="11" stroke="none"/>
+      <path d="M362 330 Q400 312 438 330 L400 376 Z"/>
+      <path d="M330 560 Q365 590 400 560 Q435 590 470 560" fill="none" stroke-width="14"/>
+    </g>
+    <path d="M44 712 L756 712 M150 712 Q160 680 170 712 Q180 674 192 712 M610 712 Q620 680 630 712 Q640 674 652 712 M310 712 Q320 686 330 712 M470 712 Q480 686 490 712" fill="none" stroke-width="9"/>
+  </g>
+</svg>

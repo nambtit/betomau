@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Socks" data-vi="Đôi tất" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(330 110)">
+      <path d="M0 0 L150 0 L150 300 Q150 330 180 340 L300 368 Q360 382 350 440 Q340 500 280 495 L80 462 Q0 448 0 370 Z"/>
+      <rect x="0" y="0" width="150" height="64"/>
+      <rect x="0" y="150" width="150" height="54"/>
+      <path d="M0 360 Q45 365 68 398 Q82 425 80 462 Q0 448 0 370 Z"/>
+      <path d="M290 371 Q360 382 350 440 Q340 500 280 495 Q305 430 290 371 Z"/>
+      <path d="M40 8 L40 56 M75 8 L75 56 M110 8 L110 56" fill="none" stroke-width="8"/>
+    </g>
+    <g transform="translate(110 170)">
+      <path d="M0 0 L150 0 L150 300 Q150 330 180 340 L300 368 Q360 382 350 440 Q340 500 280 495 L80 462 Q0 448 0 370 Z"/>
+      <rect x="0" y="0" width="150" height="64"/>
+      <rect x="0" y="150" width="150" height="54"/>
+      <path d="M0 360 Q45 365 68 398 Q82 425 80 462 Q0 448 0 370 Z"/>
+      <path d="M290 371 Q360 382 350 440 Q340 500 280 495 Q305 430 290 371 Z"/>
+      <path d="M40 8 L40 56 M75 8 L75 56 M110 8 L110 56" fill="none" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

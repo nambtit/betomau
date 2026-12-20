@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Teapot" data-vi="Ấm trà" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M250 470 C200 465 160 430 135 340 L100 322 C92 316 96 302 108 302 L165 305 C185 380 215 410 255 415 Z"/>
+    <path d="M560 400 C650 375 700 445 668 525 C648 575 600 590 568 578 L574 540 C608 548 628 525 636 495 C646 455 620 425 568 440 Z"/>
+    <rect x="290" y="625" width="220" height="45" rx="14"/>
+    <path d="M220 560 C170 440 250 330 400 330 C550 330 630 440 580 560 C560 620 500 650 400 650 C300 650 240 620 220 560 Z"/>
+    <path d="M235 420 C330 445 470 445 565 420" fill="none" stroke-width="9"/>
+    <path d="M300 340 C300 260 500 260 500 340 Z"/>
+    <rect x="275" y="325" width="250" height="32" rx="16"/>
+    <circle cx="400" cy="245" r="30"/>
+    <circle cx="400" cy="468" r="30"/>
+    <circle cx="440" cy="497" r="30"/>
+    <circle cx="425" cy="544" r="30"/>
+    <circle cx="375" cy="544" r="30"/>
+    <circle cx="360" cy="497" r="30"/>
+    <circle cx="400" cy="510" r="24"/>
+    <path d="M150 230 C130 200 170 180 150 150 M210 220 C190 190 230 170 210 140" fill="none" stroke-width="9"/>
+  </g>
+</svg>

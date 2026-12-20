@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Gift" data-vi="Hộp quà" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 300 C330 170 220 200 250 270 C270 310 350 310 400 300 Z"/>
+    <path d="M400 300 C470 170 580 200 550 270 C530 310 450 310 400 300 Z"/>
+    <rect x="185" y="390" width="430" height="320" rx="12"/>
+    <rect x="370" y="390" width="60" height="320"/>
+    <rect x="160" y="295" width="480" height="100" rx="14"/>
+    <rect x="370" y="295" width="60" height="100"/>
+    <rect x="362" y="270" width="76" height="52" rx="20"/>
+  </g>
+</svg>

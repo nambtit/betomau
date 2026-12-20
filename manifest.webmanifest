@@ -1,0 +1,16 @@
+{
+  "name": "Bé Tô Màu - Baby Coloring Book",
+  "short_name": "Bé Tô Màu",
+  "description": "Tranh tô màu miễn phí cho bé 2-4 tuổi, dùng được không cần mạng. Free offline coloring pages for kids aged 2-4.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8ef",
+  "theme_color": "#ff8a5b",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

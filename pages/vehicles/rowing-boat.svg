@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Rowing Boat" data-vi="Thuyền chèo" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0,-50)">
+      <path d="M45 650 C85 625 125 625 165 650 C205 675 245 675 285 650 C325 625 365 625 405 650 C445 675 485 675 525 650 C565 625 605 625 645 650 C685 675 725 675 755 655" fill="none" stroke-width="10"/>
+      <path d="M95 420 L705 420 C685 525 612 575 520 575 L280 575 C188 575 115 525 95 420 Z"/>
+      <path d="M95 420 L705 420 C701 440 695 456 688 470 L112 470 C105 456 99 440 95 420 Z"/>
+      <path d="M150 522 L650 522" fill="none" stroke-width="9"/>
+      <g transform="rotate(115 330 300)">
+        <rect x="318" y="289" width="320" height="22" rx="11"/>
+        <ellipse cx="680" cy="300" rx="72" ry="34"/>
+      </g>
+      <g transform="translate(800,0) scale(-1,1)">
+        <g transform="rotate(115 330 300)">
+          <rect x="318" y="289" width="320" height="22" rx="11"/>
+          <ellipse cx="680" cy="300" rx="72" ry="34"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

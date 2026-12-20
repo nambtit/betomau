@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Backpack" data-vi="Ba lô" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M335 175 Q335 100 400 100 Q465 100 465 175" fill="none" stroke-width="22"/>
+    <path d="M205 440 Q135 440 135 510 L135 640 Q135 695 205 695 Z"/>
+    <path d="M595 440 Q665 440 665 510 L665 640 Q665 695 595 695 Z"/>
+    <path d="M200 650 L200 270 Q200 160 400 160 Q600 160 600 270 L600 650 Q600 705 545 705 L255 705 Q200 705 200 650 Z"/>
+    <path d="M200 350 L200 270 Q200 160 400 160 Q600 160 600 270 L600 350 Q400 410 200 350 Z"/>
+    <rect x="365" y="350" width="70" height="72" rx="14"/>
+    <rect x="260" y="480" width="280" height="175" rx="40"/>
+    <path d="M300 530 L500 530" fill="none" stroke-width="9"/>
+    <path d="M400 640 C350 608 335 585 348 565 C360 547 388 550 400 570 C412 550 440 547 452 565 C465 585 450 608 400 640 Z" stroke-width="9"/>
+  </g>
+</svg>

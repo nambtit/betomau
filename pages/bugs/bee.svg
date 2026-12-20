@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bee" data-vi="Con ong" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="470" cy="300" rx="80" ry="125" transform="rotate(-25 470 300)"/>
+    <ellipse cx="605" cy="315" rx="75" ry="115" transform="rotate(25 605 315)"/>
+    <path d="M650 470 L748 512 L650 555 Z"/>
+    <ellipse cx="450" cy="510" rx="220" ry="170"/>
+    <path d="M385 348 A220 170 0 0 1 475 341 Q488 510 475 679 A220 170 0 0 1 385 672 Q398 510 385 348 Z"/>
+    <path d="M545 357 A220 170 0 0 1 625 407 Q640 510 625 613 A220 170 0 0 1 545 663 Q558 510 545 357 Z"/>
+    <path d="M195 370 C180 310 150 270 120 250 M275 360 C285 300 300 265 320 240" fill="none" stroke-width="10"/>
+    <circle cx="115" cy="245" r="20" fill="#222"/>
+    <circle cx="324" cy="234" r="20" fill="#222"/>
+    <circle cx="235" cy="480" r="130"/>
+    <circle cx="190" cy="460" r="25" fill="#222"/>
+    <circle cx="280" cy="460" r="25" fill="#222"/>
+    <circle cx="198" cy="451" r="8" stroke="none"/>
+    <circle cx="288" cy="451" r="8" stroke="none"/>
+    <path d="M195 525 Q235 560 275 525" fill="none" stroke-width="10"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mouse And Haystack" data-vi="Chuột và đống rơm" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="120" cy="120" r="46"/>
+    <path d="M120 50 L120 34 M120 190 L120 206 M50 120 L34 120 M190 120 L206 120 M70 70 L58 58 M170 70 L182 58 M70 170 L58 182 M170 170 L182 182" fill="none" stroke-width="10"/>
+    <path d="M100 700 C90 480 220 250 400 250 C580 250 700 480 690 700 Z"/>
+    <path d="M92 700 C92 660 96 630 104 610 L130 640 L150 600 L180 640 L200 598 L230 640 L252 600 L280 642 L304 602 L330 642 L355 604 L380 644 L405 604 L430 644 L455 604 L480 642 L505 602 L530 642 L555 600 L580 640 L602 598 L628 640 L650 600 L676 636 L688 610 C696 630 698 660 698 700 Z"/>
+    <path d="M370 250 L350 205 M400 250 L400 198 M430 250 L452 205" fill="none" stroke-width="10"/>
+    <path d="M300 320 L280 380 M400 300 L400 360 M500 320 L520 380 M200 450 L180 510 M300 420 L290 480 M400 410 L400 470 M500 420 L510 480 M600 450 L620 510 M250 530 L240 570 M350 510 L345 560 M450 510 L455 560 M550 530 L560 570 M130 680 L150 650 M220 690 L230 660" fill="none" stroke-width="9"/>
+    <g transform="translate(346 318) scale(0.55)" stroke-width="21.8">
+      <path d="M500 640 C630 670 710 590 670 520 C648 482 600 500 618 536" fill="none"/>
+      <path d="M290 620 C270 520 320 420 400 420 C480 420 530 520 510 620 C500 680 300 680 290 620 Z"/>
+      <ellipse cx="340" cy="672" rx="48" ry="24"/>
+      <ellipse cx="460" cy="672" rx="48" ry="24"/>
+      <circle cx="236" cy="196" r="100"/>
+      <circle cx="564" cy="196" r="100"/>
+      <ellipse cx="400" cy="320" rx="172" ry="150"/>
+      <ellipse cx="400" cy="372" rx="34" ry="27" fill="#222"/>
+      <path d="M372 414 Q400 436 428 414" fill="none" stroke-width="15"/>
+      <circle cx="336" cy="300" r="32" fill="#222"/>
+      <circle cx="464" cy="300" r="32" fill="#222"/>
+      <circle cx="348" cy="287" r="12" stroke="none"/>
+      <circle cx="476" cy="287" r="12" stroke="none"/>
+    </g>
+    <path d="M60 700 L740 700" fill="none"/>
+  </g>
+</svg>

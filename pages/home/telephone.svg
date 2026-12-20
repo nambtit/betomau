@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Telephone" data-vi="Điện thoại" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M630 620 C700 610 700 660 670 665 C640 670 650 630 690 640 C730 650 720 700 690 700 C660 700 670 665 710 675" fill="none" stroke-width="10"/>
+    <path d="M150 640 L225 370 Q235 330 285 330 L515 330 Q565 330 575 370 L650 640 Q655 680 615 680 L185 680 Q145 680 150 640 Z"/>
+    <path d="M140 320 Q118 245 160 210 Q205 178 400 178 Q595 178 640 210 Q682 245 660 320 Q640 345 598 328 L580 288 Q400 262 220 288 L202 328 Q160 345 140 320 Z"/>
+    <circle cx="400" cy="510" r="125"/>
+    <circle cx="400" cy="428" r="25"/>
+    <circle cx="458" cy="452" r="25"/>
+    <circle cx="482" cy="510" r="25"/>
+    <circle cx="458" cy="568" r="25"/>
+    <circle cx="400" cy="592" r="25"/>
+    <circle cx="342" cy="568" r="25"/>
+    <circle cx="318" cy="510" r="25"/>
+    <circle cx="342" cy="452" r="25"/>
+    <circle cx="400" cy="510" r="28" fill="#222"/>
+  </g>
+</svg>

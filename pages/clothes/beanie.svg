@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Beanie" data-vi="Mũ len" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 85 Q430 75 445 100 Q475 100 478 130 Q500 150 480 175 Q488 205 458 212 Q445 238 415 228 Q395 245 372 228 Q342 236 332 210 Q305 200 315 172 Q298 145 322 128 Q326 98 355 98 Q372 75 400 85 Z"/>
+    <path d="M160 540 L160 430 Q160 200 400 200 Q640 200 640 430 L640 540 Z"/>
+    <rect x="160" y="420" width="480" height="64"/>
+    <path d="M190 452 L215 428 L240 452 L265 428 L290 452 L315 428 L340 452 L365 428 L390 452 L415 428 L440 452 L465 428 L490 452 L515 428 L540 452 L565 428 L590 452 L610 432" fill="none" stroke-width="8"/>
+    <path transform="translate(300 325) scale(1.2)" d="M0 -36 L8.8 -12.1 L34.2 -11.1 L14.3 4.6 L21.2 29.1 L0 15 L-21.2 29.1 L-14.3 4.6 L-34.2 -11.1 L-8.8 -12.1 Z" stroke-width="8"/>
+    <path transform="translate(500 325) scale(1.2)" d="M0 -36 L8.8 -12.1 L34.2 -11.1 L14.3 4.6 L21.2 29.1 L0 15 L-21.2 29.1 L-14.3 4.6 L-34.2 -11.1 L-8.8 -12.1 Z" stroke-width="8"/>
+    <rect x="125" y="484" width="550" height="150" rx="46"/>
+    <path d="M190 505 L190 615 M240 505 L240 615 M290 505 L290 615 M340 505 L340 615 M390 505 L390 615 M440 505 L440 615 M490 505 L490 615 M540 505 L540 615 M590 505 L590 615" fill="none" stroke-width="8"/>
+  </g>
+</svg>

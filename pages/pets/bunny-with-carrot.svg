@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bunny With A Carrot" data-vi="Thỏ và củ cà rốt" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M540 325 C500 280 482 222 500 180 C530 210 556 262 556 322 Z"/>
+    <path d="M562 322 C552 252 562 192 592 150 C612 200 602 262 574 324 Z"/>
+    <path d="M578 326 C604 272 644 234 684 224 C678 274 634 314 592 334 Z"/>
+    <path d="M482 332 C502 302 622 302 642 332 L586 700 C579 715 563 715 556 700 Z"/>
+    <path d="M500 410 L532 416 M600 470 L628 464 M520 540 L550 546 M590 600 L612 596" fill="none" stroke-width="9"/>
+    <g transform="translate(-106 91) scale(0.85)" stroke-width="14.1">
+      <ellipse cx="320" cy="185" rx="54" ry="135" transform="rotate(-10 320 185)"/>
+      <ellipse cx="480" cy="185" rx="54" ry="135" transform="rotate(10 480 185)"/>
+      <ellipse cx="320" cy="195" rx="26" ry="96" stroke-width="10.6" transform="rotate(-10 320 195)"/>
+      <ellipse cx="480" cy="195" rx="26" ry="96" stroke-width="10.6" transform="rotate(10 480 195)"/>
+      <path d="M250 710 C230 570 285 480 400 480 C515 480 570 570 550 710 Z"/>
+      <ellipse cx="400" cy="616" rx="84" ry="74"/>
+      <ellipse cx="316" cy="706" rx="74" ry="34"/>
+      <ellipse cx="484" cy="706" rx="74" ry="34"/>
+      <ellipse cx="400" cy="370" rx="165" ry="140"/>
+      <circle cx="356" cy="352" r="28" fill="#222"/>
+      <circle cx="484" cy="352" r="28" fill="#222"/>
+      <circle cx="366" cy="341" r="10" stroke="none"/>
+      <circle cx="494" cy="341" r="10" stroke="none"/>
+      <path d="M384 400 L416 400 L400 418 Z" fill="#222" stroke-width="9.4"/>
+      <path d="M400 418 C396 442 370 446 362 430 M400 418 C404 442 430 446 438 430" fill="none" stroke-width="10.6"/>
+      <path d="M300 410 L210 400 M300 432 L214 446 M500 410 L590 400 M500 432 L586 446" fill="none" stroke-width="9.4"/>
+    </g>
+    <path d="M346 520 C400 494 476 498 506 520 C522 544 504 566 478 562 C440 556 392 560 348 572 Z"/>
+    <path d="M60 724 L740 724" fill="none" stroke-width="9"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Sun" data-vi="Ông mặt trời" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M350 236 L400 66 L450 236 Z"/>
+      <path d="M350 236 L400 66 L450 236 Z" transform="rotate(45 400 400)"/>
+      <path d="M350 236 L400 66 L450 236 Z" transform="rotate(90 400 400)"/>
+      <path d="M350 236 L400 66 L450 236 Z" transform="rotate(135 400 400)"/>
+      <path d="M350 236 L400 66 L450 236 Z" transform="rotate(180 400 400)"/>
+      <path d="M350 236 L400 66 L450 236 Z" transform="rotate(225 400 400)"/>
+      <path d="M350 236 L400 66 L450 236 Z" transform="rotate(270 400 400)"/>
+      <path d="M350 236 L400 66 L450 236 Z" transform="rotate(315 400 400)"/>
+    </g>
+    <circle cx="400" cy="400" r="185"/>
+    <circle cx="335" cy="375" r="26" fill="#222"/>
+    <circle cx="465" cy="375" r="26" fill="#222"/>
+    <circle cx="344" cy="366" r="9" stroke="none"/>
+    <circle cx="474" cy="366" r="9" stroke="none"/>
+    <circle cx="290" cy="445" r="28" stroke-width="9"/>
+    <circle cx="510" cy="445" r="28" stroke-width="9"/>
+    <path d="M335 450 Q400 515 465 450" fill="none" stroke-width="11"/>
+  </g>
+</svg>

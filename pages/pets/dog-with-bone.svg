@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Dog With A Bone" data-vi="Chó gặm xương" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M630 370 C662 340 680 300 672 262 C704 284 708 340 686 378 C672 400 650 406 632 400 Z"/>
+    <rect x="310" y="440" width="58" height="200" rx="24"/>
+    <rect x="384" y="440" width="58" height="200" rx="24"/>
+    <rect x="516" y="440" width="58" height="200" rx="24"/>
+    <rect x="600" y="430" width="58" height="200" rx="24"/>
+    <ellipse cx="335" cy="648" rx="42" ry="24"/>
+    <ellipse cx="409" cy="648" rx="42" ry="24"/>
+    <ellipse cx="545" cy="648" rx="42" ry="24"/>
+    <ellipse cx="625" cy="638" rx="42" ry="24"/>
+    <ellipse cx="470" cy="410" rx="190" ry="100"/>
+    <circle cx="270" cy="300" r="125"/>
+    <path d="M160 214 C102 218 76 296 86 368 C94 420 142 424 162 388 C178 348 182 278 178 232 Z"/>
+    <path d="M380 214 C438 218 464 296 454 368 C446 420 398 424 378 388 C362 348 358 278 362 232 Z"/>
+    <ellipse cx="270" cy="360" rx="76" ry="54"/>
+    <ellipse cx="270" cy="336" rx="26" ry="17" fill="#222"/>
+    <circle cx="234" cy="280" r="23" fill="#222"/>
+    <circle cx="306" cy="280" r="23" fill="#222"/>
+    <circle cx="241" cy="272" r="8" stroke="none"/>
+    <circle cx="313" cy="272" r="8" stroke="none"/>
+    <path d="M203 375 L337 375 A28 28 0 1 1 384.6 395 A28 28 0 1 1 337 415 L203 415 A28 28 0 1 1 155.4 395 A28 28 0 1 1 203 375 Z"/>
+    <path d="M70 690 L730 690" fill="none" stroke-width="9"/>
+  </g>
+</svg>

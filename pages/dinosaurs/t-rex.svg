@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="T-Rex" data-vi="Khủng long bạo chúa" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M470 580 L475 680 L565 680 C580 680 580 655 560 650 L545 580 Z"/>
+    <path d="M470 300 C400 330 330 380 290 450 C220 520 140 590 60 650 C170 650 260 620 330 595 C380 620 470 625 520 580 C570 530 585 450 565 360 Z"/>
+    <path d="M555 420 C595 420 620 440 625 462 C605 472 575 466 552 452 Z"/>
+    <path d="M345 590 L335 695 L440 695 C455 695 455 670 435 665 L425 590 Z"/>
+    <ellipse cx="385" cy="525" rx="85" ry="100" transform="rotate(-15 385 525)"/>
+    <path d="M450 250 C440 170 505 120 590 120 C680 120 740 165 740 230 C740 295 700 330 640 330 L550 340 C490 345 455 310 450 250 Z"/>
+    <path d="M565 290 Q650 315 732 275" fill="none" stroke-width="10"/>
+    <circle cx="575" cy="215" r="26" fill="#222"/>
+    <circle cx="583" cy="206" r="8.5" stroke="none"/>
+    <circle cx="712" cy="200" r="8" fill="#222"/>
+  </g>
+</svg>

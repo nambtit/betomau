@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="French Fries" data-vi="Khoai tây chiên" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="272" y="190" width="56" height="300" rx="10" transform="rotate(-8 300 490)"/>
+    <rect x="372" y="140" width="56" height="300" rx="10"/>
+    <rect x="472" y="180" width="56" height="300" rx="10" transform="rotate(8 500 480)"/>
+    <rect x="222" y="250" width="56" height="300" rx="10" transform="rotate(-15 250 550)"/>
+    <rect x="322" y="215" width="56" height="300" rx="10" transform="rotate(-4 350 515)"/>
+    <rect x="422" y="205" width="56" height="300" rx="10" transform="rotate(5 450 505)"/>
+    <rect x="522" y="245" width="56" height="300" rx="10" transform="rotate(14 550 545)"/>
+    <path d="M195 365 Q400 455 605 365 L550 718 C548 730 540 736 528 736 L272 736 C260 736 252 730 250 718 Z"/>
+    <circle cx="340" cy="560" r="24" fill="#222"/>
+    <circle cx="460" cy="560" r="24" fill="#222"/>
+    <circle cx="348" cy="551" r="8" stroke="none"/>
+    <circle cx="468" cy="551" r="8" stroke="none"/>
+    <path d="M365 610 C380 635 420 635 435 610" fill="none" stroke-width="9"/>
+  </g>
+</svg>

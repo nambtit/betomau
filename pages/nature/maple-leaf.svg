@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Maple Leaf" data-vi="Lá phong" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M388 600 L388 730 L412 730 L412 600 Z"/>
+    <path d="M400 100 L445 205 L500 180 L480 320 L580 230 L600 280 L690 260 L660 360 L710 390 L560 510 L580 570 L425 550 L410 630 L390 630 L375 550 L220 570 L240 510 L90 390 L140 360 L110 260 L200 280 L220 230 L320 320 L300 180 L355 205 Z"/>
+    <path d="M400 600 L400 200 M400 500 L620 300 M400 500 L180 300" fill="none" stroke-width="9"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bubbles" data-vi="Thổi bong bóng" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(38 330 520)">
+      <rect x="310" y="560" width="40" height="230" rx="18"/>
+      <circle cx="330" cy="480" r="92"/>
+      <circle cx="330" cy="480" r="62"/>
+      <path d="M296 452 C302 438 312 430 326 426" fill="none" stroke-width="9"/>
+    </g>
+    <circle cx="560" cy="270" r="110"/>
+    <path d="M490 230 C500 200 520 180 548 172" fill="none" stroke-width="10"/>
+    <circle cx="290" cy="180" r="70"/>
+    <path d="M248 160 C254 140 266 128 284 122" fill="none" stroke-width="9"/>
+    <circle cx="640" cy="520" r="62"/>
+    <path d="M603 502 C608 485 618 475 634 470" fill="none" stroke-width="9"/>
+    <circle cx="440" cy="110" r="44"/>
+    <circle cx="160" cy="330" r="42"/>
+    <circle cx="700" cy="130" r="36"/>
+  </g>
+</svg>

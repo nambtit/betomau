@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Peach" data-vi="Quả đào" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M396 236 C394 200 398 170 410 144" fill="none" stroke-width="16"/>
+    <path d="M404 190 C340 120 240 120 190 160 C240 230 340 240 404 190 Z"/>
+    <path d="M384 186 C320 168 260 162 212 164" fill="none" stroke-width="8"/>
+    <path d="M410 176 C450 110 550 96 610 130 C560 196 470 210 410 176 Z"/>
+    <path d="M430 172 C490 150 550 138 590 132" fill="none" stroke-width="8"/>
+    <path d="M400 240 C480 180 660 210 668 410 C676 590 550 712 400 712 C250 712 124 590 132 410 C140 210 320 180 400 240 Z"/>
+    <path d="M400 244 C330 320 320 460 360 600" fill="none" stroke-width="10"/>
+    <path d="M560 350 C590 390 600 440 596 490" fill="none" stroke-width="10"/>
+  </g>
+</svg>

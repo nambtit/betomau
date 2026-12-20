@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Apple with Worm" data-vi="Quả táo và chú sâu" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M360 250 C295 195 140 205 112 350 C85 495 195 700 295 690 C327 687 341 672 360 672 C379 672 393 687 425 690 C525 700 635 495 608 350 C580 205 425 195 360 250 Z"/>
+    <path d="M356 254 C352 205 360 160 388 124" fill="none" stroke-width="18"/>
+    <path d="M380 186 C416 122 506 112 552 140 C516 204 434 222 380 186 Z"/>
+    <path d="M400 180 C446 158 492 148 532 142" fill="none" stroke-width="8"/>
+    <path d="M175 345 C188 308 210 286 238 276" fill="none" stroke-width="10"/>
+    <ellipse cx="520" cy="440" rx="46" ry="34"/>
+    <path d="M500 444 C490 400 520 360 570 350 C610 342 640 310 640 280 L700 290 C702 350 660 400 600 412 C566 418 548 432 548 444 Z"/>
+    <path d="M556 386 C566 404 570 418 568 432 M610 352 C624 368 640 380 660 384" fill="none" stroke-width="9"/>
+    <circle cx="664" cy="232" r="72"/>
+    <circle cx="640" cy="222" r="15" fill="#222"/>
+    <circle cx="692" cy="222" r="15" fill="#222"/>
+    <circle cx="645" cy="216" r="5" stroke="none"/>
+    <circle cx="697" cy="216" r="5" stroke="none"/>
+    <path d="M644 258 C656 272 676 272 688 258" fill="none" stroke-width="8"/>
+    <path d="M650 164 C640 130 630 115 612 108 M680 162 C690 128 700 114 718 106" fill="none" stroke-width="8"/>
+    <circle cx="610" cy="104" r="10" fill="#222"/>
+    <circle cx="720" cy="102" r="10" fill="#222"/>
+  </g>
+</svg>

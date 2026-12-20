@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Shrimp" data-vi="Con tôm" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0 40)">
+    <path d="M585 228 C560 110 410 70 230 110" fill="none" stroke-width="10"/>
+    <path d="M608 242 C625 150 545 100 420 105" fill="none" stroke-width="10"/>
+    <g transform="translate(384.5 558.9) rotate(-10)">
+      <path d="M-10 -26 L70 -88 Q118 -84 108 -38 Q130 0 108 38 Q118 84 70 88 L-10 26 Z"/>
+      <path d="M14 -8 L104 -38 M14 8 L104 38" fill="none" stroke-width="10"/>
+    </g>
+    <path d="M252.9 358.2 L289 396.9" fill="none" stroke-width="10"/>
+    <path d="M239.7 436.9 L291.9 444.8" fill="none" stroke-width="10"/>
+    <path d="M277.2 505.7 L322.8 479.5" fill="none" stroke-width="10"/>
+    <path d="M274.5 580.8 Q330.9 603.9 389.5 587.4 Q401.2 554.8 379.4 530.3 Q341.3 538.2 306.4 520.9 Z"/>
+    <path d="M182.6 499 Q214.5 555.7 274.5 580.8 Q306.9 558.3 306.4 520.9 Q270.8 503.2 253.6 467.4 Z"/>
+    <path d="M159.9 370.1 Q149 438.5 182.6 499 Q226.9 500 253.6 467.4 Q236.1 430.8 244.8 391.3 Z"/>
+    <path d="M225.6 247.9 Q171.7 297.7 159.9 370.1 Q198.7 400.2 244.8 391.3 Q253.7 351 285.5 324.7 Z"/>
+    <path d="M360 189.5 Q282.7 195.6 225.6 247.9 Q240 300 285.5 324.7 Q318 297.9 360 296.8 Z"/>
+    <path d="M468 372 L452 420 M500 374 L490 424 M532 370 L528 416" fill="none" stroke-width="10"/>
+    <path d="M352 195 C430 160 560 170 615 235 L690 228 L622 270 C632 330 590 372 515 378 C445 384 385 355 355 305 C340 270 340 225 352 195 Z"/>
+    <circle cx="540" cy="252" r="27" fill="#222"/>
+    <circle cx="549" cy="243" r="9" stroke="none"/>
+    <path d="M562 312 Q586 328 608 306" fill="none" stroke-width="9"/>
+    </g>
+  </g>
+</svg>

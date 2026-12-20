@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Teddy Bear" data-vi="Gấu bông" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="240" cy="470" rx="58" ry="105" transform="rotate(38 240 470)"/>
+    <ellipse cx="560" cy="470" rx="58" ry="105" transform="rotate(-38 560 470)"/>
+    <ellipse cx="400" cy="535" rx="165" ry="170"/>
+    <ellipse cx="400" cy="540" rx="95" ry="90"/>
+    <ellipse cx="275" cy="655" rx="88" ry="78"/>
+    <ellipse cx="525" cy="655" rx="88" ry="78"/>
+    <ellipse cx="268" cy="668" rx="50" ry="45"/>
+    <ellipse cx="532" cy="668" rx="50" ry="45"/>
+    <circle cx="272" cy="145" r="60"/>
+    <circle cx="528" cy="145" r="60"/>
+    <circle cx="272" cy="145" r="30" stroke-width="9"/>
+    <circle cx="528" cy="145" r="30" stroke-width="9"/>
+    <circle cx="400" cy="265" r="155"/>
+    <ellipse cx="400" cy="320" rx="74" ry="58"/>
+    <ellipse cx="400" cy="296" rx="27" ry="19" fill="#222"/>
+    <path d="M400 312 V336 M366 334 Q383 356 400 336 Q417 356 434 334" fill="none" stroke-width="9"/>
+    <circle cx="338" cy="238" r="21" fill="#222"/>
+    <circle cx="462" cy="238" r="21" fill="#222"/>
+    <circle cx="345" cy="231" r="7" stroke="none"/>
+    <circle cx="469" cy="231" r="7" stroke="none"/>
+  </g>
+</svg>

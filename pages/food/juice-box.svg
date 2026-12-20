@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Juice Box" data-vi="Hộp nước trái cây" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M220 290 L310 250 L580 250 L490 290 Z"/>
+    <path d="M490 290 L580 250 L580 670 L490 710 Z"/>
+    <rect x="220" y="290" width="270" height="420" rx="6"/>
+    <path d="M430 270 L430 125 L485 70 L508 93 L462 139 L462 270 Z"/>
+    <circle cx="355" cy="510" r="95"/>
+    <path d="M355 430 L355 590 M286 470 L424 550 M286 550 L424 470" fill="none" stroke-width="8"/>
+    <circle cx="355" cy="510" r="30"/>
+    <path d="M355 415 C360 385 375 370 395 365" fill="none" stroke-width="10"/>
+    <path d="M370 395 C385 360 430 355 450 370 C430 400 395 405 370 395 Z"/>
+  </g>
+</svg>

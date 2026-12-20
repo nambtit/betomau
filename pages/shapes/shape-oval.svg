@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Oval" data-vi="Hình bầu dục" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="400" rx="340" ry="240" stroke-width="14"/>
+    <circle cx="300.8" cy="370" r="41.6" fill="#222"/>
+    <circle cx="499.2" cy="370" r="41.6" fill="#222"/>
+    <circle cx="315.2" cy="355.6" r="14.4" stroke="none"/>
+    <circle cx="513.6" cy="355.6" r="14.4" stroke="none"/>
+    <path d="M323.2 462.8 Q400 546 476.8 462.8" fill="none" stroke-width="10"/>
+  </g>
+</svg>

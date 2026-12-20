@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mailbox" data-vi="Hộp thư" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="365" y="440" width="70" height="255"/>
+    <path d="M200 450 L200 300 Q200 210 290 210 L560 210 Q650 210 650 300 L650 450 Z"/>
+    <path d="M140 460 L140 310 Q140 220 225 220 Q310 220 310 310 L310 460 Z"/>
+    <rect x="200" y="320" width="50" height="34" rx="12"/>
+    <path d="M598 385 L598 150 L692 150 L692 222 L624 222 L624 385 Z"/>
+    <circle cx="611" cy="370" r="9" fill="#222" stroke="none"/>
+    <g transform="rotate(-14 180 120)">
+      <rect x="100" y="65" width="160" height="110" rx="8"/>
+      <path d="M100 75 L180 130 L260 75" fill="none" stroke-width="9"/>
+    </g>
+    <path d="M60 150 L85 150 M55 190 L85 185" fill="none" stroke-width="9"/>
+    <path d="M520 695 Q515 600 560 560 Q560 640 540 695 Z" stroke-width="9"/>
+    <path d="M540 695 Q590 610 640 600 Q620 660 560 695 Z" stroke-width="9"/>
+    <path d="M250 695 L250 600" fill="none" stroke-width="9"/>
+    <g transform="translate(250 540)">
+      <circle cx="0" cy="-40" r="28"/>
+      <circle cx="38" cy="-12" r="28"/>
+      <circle cx="24" cy="32" r="28"/>
+      <circle cx="-24" cy="32" r="28"/>
+      <circle cx="-38" cy="-12" r="28"/>
+      <circle cx="0" cy="0" r="24"/>
+    </g>
+    <path d="M250 650 Q210 610 190 630 Q215 665 250 650 Z" stroke-width="9"/>
+    <path d="M60 695 L740 695" fill="none"/>
+  </g>
+</svg>

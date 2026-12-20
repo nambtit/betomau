@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Jacket" data-vi="Áo khoác" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M275 250 Q265 70 400 70 Q535 70 525 250 Z"/>
+    <path d="M318 245 Q315 115 400 115 Q485 115 482 245 Z"/>
+    <g>
+      <path d="M400 222 Q345 220 300 185 L185 222 Q135 240 120 320 L80 600 L170 615 L215 360 L215 650 L400 650 Z"/>
+      <path d="M80 600 L170 615 L162 668 L72 653 Z"/>
+      <rect x="250" y="480" width="110" height="110" rx="12"/>
+      <path d="M250 480 L360 480 L360 512 Q305 535 250 512 Z" stroke-width="10"/>
+      <rect x="208" y="640" width="192" height="60" rx="10"/>
+    </g>
+    <g transform="translate(800 0) scale(-1 1)">
+      <path d="M400 222 Q345 220 300 185 L185 222 Q135 240 120 320 L80 600 L170 615 L215 360 L215 650 L400 650 Z"/>
+      <path d="M80 600 L170 615 L162 668 L72 653 Z"/>
+      <rect x="250" y="480" width="110" height="110" rx="12"/>
+      <path d="M250 480 L360 480 L360 512 Q305 535 250 512 Z" stroke-width="10"/>
+      <rect x="208" y="640" width="192" height="60" rx="10"/>
+    </g>
+    <path d="M400 222 L400 700" fill="none" stroke-width="10"/>
+    <rect x="388" y="250" width="24" height="46" rx="8" fill="#222"/>
+    <path d="M360 225 L355 330 M440 225 L445 330" fill="none" stroke-width="8"/>
+    <circle cx="355" cy="336" r="9" fill="#222"/>
+    <circle cx="445" cy="336" r="9" fill="#222"/>
+  </g>
+</svg>

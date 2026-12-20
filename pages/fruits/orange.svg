@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Orange" data-vi="Quả cam" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M392 170 C388 140 392 115 404 92 L436 102 C424 124 420 146 424 170 Z"/>
+    <circle cx="400" cy="440" r="290"/>
+    <path d="M425 150 C470 80 580 70 640 100 C600 170 500 190 425 150 Z"/>
+    <path d="M450 145 C510 122 570 110 615 103" fill="none" stroke-width="8"/>
+    <path d="M200 380 C215 320 250 280 300 255" fill="none" stroke-width="10"/>
+    <circle cx="300" cy="460" r="8" fill="#222" stroke="none"/>
+    <circle cx="520" cy="380" r="8" fill="#222" stroke="none"/>
+    <circle cx="560" cy="560" r="8" fill="#222" stroke="none"/>
+    <circle cx="380" cy="620" r="8" fill="#222" stroke="none"/>
+    <circle cx="420" cy="320" r="8" fill="#222" stroke="none"/>
+    <circle cx="240" cy="590" r="8" fill="#222" stroke="none"/>
+    <circle cx="470" cy="490" r="8" fill="#222" stroke="none"/>
+    <circle cx="620" cy="450" r="8" fill="#222" stroke="none"/>
+  </g>
+</svg>

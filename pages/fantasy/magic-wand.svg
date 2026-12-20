@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Magic Wand" data-vi="Đũa thần" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="300" y="553" width="420" height="54" rx="27" transform="rotate(45 510 580)"/>
+    <rect x="590" y="551" width="100" height="58" rx="22" transform="rotate(45 510 580)"/>
+    <path d="M330 140 L380 261 L511 271 L411 356 L442 484 L330 415 L218 484 L249 356 L149 271 L280 261 Z"/>
+    <circle cx="300" cy="310" r="15" fill="#222"/>
+    <circle cx="360" cy="310" r="15" fill="#222"/>
+    <circle cx="305" cy="304" r="5" stroke="none"/>
+    <circle cx="365" cy="304" r="5" stroke="none"/>
+    <path d="M305 350 Q330 372 355 350" fill="none" stroke-width="9"/>
+    <path d="M620 110 L636 150 L678 152 L646 178 L657 220 L620 196 L583 220 L594 178 L562 152 L604 150 Z"/>
+    <path d="M640 330 Q645 375 690 380 Q645 385 640 430 Q635 385 590 380 Q635 375 640 330 Z"/>
+    <path d="M140 560 Q145 605 190 610 Q145 615 140 660 Q135 615 90 610 Q135 605 140 560 Z"/>
+    <path d="M110 110 L118 130 L140 131 L123 145 L129 167 L110 154 L91 167 L97 145 L80 131 L102 130 Z" stroke-width="10"/>
+  </g>
+</svg>

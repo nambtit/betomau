@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="See-saw" data-vi="Bập bênh" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="150" cy="150" r="50"/>
+    <path d="M150 70 V48 M150 230 V252 M70 150 H48 M230 150 H252 M95 95 L80 80 M205 95 L220 80 M95 205 L80 220 M205 205 L220 220" fill="none" stroke-width="10"/>
+    <path d="M560 175 C530 175 520 140 548 128 C552 95 602 88 615 112 C640 98 678 115 668 145 C695 150 688 178 665 178 Z" stroke-width="10"/>
+    <path d="M320 690 L400 470 L480 690 Z"/>
+    <g transform="rotate(-14 400 455)">
+      <path d="M195 435 V385 Q195 365 215 365 Q235 365 235 385 V435" fill="none" stroke-width="12"/>
+      <path d="M565 435 V385 Q565 365 585 365 Q605 365 605 385 V435" fill="none" stroke-width="12"/>
+      <rect x="100" y="432" width="600" height="46" rx="20"/>
+      <rect x="105" y="402" width="85" height="36" rx="12"/>
+      <rect x="610" y="402" width="85" height="36" rx="12"/>
+    </g>
+    <circle cx="400" cy="455" r="18" fill="#222" stroke-width="8"/>
+    <path d="M80 690 C200 670 600 670 720 690 Z"/>
+    <path d="M60 692 H740" fill="none" stroke-width="10"/>
+  </g>
+</svg>

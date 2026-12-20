@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="7 - Seven Balls" data-vi="Số 7 - bảy quả bóng" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M326.7 54L326.7 54L480.4 54Q487.9 58.9 493.8 67.5Q499.8 76.1 499.8 88.9L499.8 88.9Q499.8 95.9 498.5 103.2Q497.1 110.5 494.1 117.6L494.1 117.6L402.2 325.6Q396.0 326 390.7 326L390.7 326L380.1 326Q360.3 326 347.9 318.3Q335.5 310.5 335.5 292.4L335.5 292.4Q335.5 283.2 340.2 272.4Q344.8 261.5 351.9 246.5L351.9 246.5L416.3 114.5L308.2 114.5Q305.5 109.6 302.9 101.7Q300.2 93.7 300.2 84.9L300.2 84.9Q300.2 68.1 307.7 61.1Q315.2 54 326.7 54Z" fill="#222" stroke-width="48"/>
+    <path d="M326.7 54L326.7 54L480.4 54Q487.9 58.9 493.8 67.5Q499.8 76.1 499.8 88.9L499.8 88.9Q499.8 95.9 498.5 103.2Q497.1 110.5 494.1 117.6L494.1 117.6L402.2 325.6Q396.0 326 390.7 326L390.7 326L380.1 326Q360.3 326 347.9 318.3Q335.5 310.5 335.5 292.4L335.5 292.4Q335.5 283.2 340.2 272.4Q344.8 261.5 351.9 246.5L351.9 246.5L416.3 114.5L308.2 114.5Q305.5 109.6 302.9 101.7Q300.2 93.7 300.2 84.9L300.2 84.9Q300.2 68.1 307.7 61.1Q315.2 54 326.7 54Z" stroke="#fff" stroke-width="24"/>
+    <circle cx="137.5" cy="472.5" r="59.5" stroke-width="10"/>
+    <path d="M78 472.5 Q137.5 505.2 197 472.5" fill="none" stroke-width="8"/>
+    <path d="M137.5 413 Q104.8 472.5 137.5 532" fill="none" stroke-width="8"/>
+    <circle cx="312.5" cy="472.5" r="59.5" stroke-width="10"/>
+    <path d="M253 472.5 Q312.5 505.2 372 472.5" fill="none" stroke-width="8"/>
+    <path d="M312.5 413 Q279.8 472.5 312.5 532" fill="none" stroke-width="8"/>
+    <circle cx="487.5" cy="472.5" r="59.5" stroke-width="10"/>
+    <path d="M428 472.5 Q487.5 505.2 547 472.5" fill="none" stroke-width="8"/>
+    <path d="M487.5 413 Q454.8 472.5 487.5 532" fill="none" stroke-width="8"/>
+    <circle cx="662.5" cy="472.5" r="59.5" stroke-width="10"/>
+    <path d="M603 472.5 Q662.5 505.2 722 472.5" fill="none" stroke-width="8"/>
+    <path d="M662.5 413 Q629.8 472.5 662.5 532" fill="none" stroke-width="8"/>
+    <circle cx="225" cy="647.5" r="59.5" stroke-width="10"/>
+    <path d="M165.5 647.5 Q225 680.2 284.5 647.5" fill="none" stroke-width="8"/>
+    <path d="M225 588 Q192.3 647.5 225 707" fill="none" stroke-width="8"/>
+    <circle cx="400" cy="647.5" r="59.5" stroke-width="10"/>
+    <path d="M340.5 647.5 Q400 680.2 459.5 647.5" fill="none" stroke-width="8"/>
+    <path d="M400 588 Q367.3 647.5 400 707" fill="none" stroke-width="8"/>
+    <circle cx="575" cy="647.5" r="59.5" stroke-width="10"/>
+    <path d="M515.5 647.5 Q575 680.2 634.5 647.5" fill="none" stroke-width="8"/>
+    <path d="M575 588 Q542.3 647.5 575 707" fill="none" stroke-width="8"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Tomato" data-vi="Quả cà chua" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 250 C520 214 668 270 668 450 C668 614 546 706 400 706 C254 706 132 614 132 450 C132 270 280 214 400 250 Z"/>
+    <path d="M386 236 C384 200 388 170 400 140 L430 146 C420 176 416 206 418 236 Z"/>
+    <path d="M404 222 C440 196 500 190 548 206 C510 226 476 240 446 246 C486 270 510 300 516 330 C470 316 430 292 404 266 C380 292 340 316 290 328 C298 298 322 270 360 248 C330 242 292 228 256 206 C306 190 366 196 404 222 Z"/>
+    <path d="M210 420 C220 370 250 330 290 310" fill="none" stroke-width="10"/>
+    <circle cx="330" cy="470" r="32" fill="#222"/>
+    <circle cx="470" cy="470" r="32" fill="#222"/>
+    <circle cx="341" cy="458" r="11" stroke="none"/>
+    <circle cx="481" cy="458" r="11" stroke="none"/>
+    <path d="M360 546 C385 576 415 576 440 546" fill="none" stroke-width="10"/>
+  </g>
+</svg>

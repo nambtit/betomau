@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cow With A Bell" data-vi="Bò đeo chuông" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M262 208 C222 180 200 130 214 84 C252 112 292 144 312 176 Z"/>
+    <path d="M538 208 C578 180 600 130 586 84 C548 112 508 144 488 176 Z"/>
+    <ellipse cx="180" cy="300" rx="85" ry="38" transform="rotate(-15 180 300)"/>
+    <ellipse cx="620" cy="300" rx="85" ry="38" transform="rotate(15 620 300)"/>
+    <path d="M258 536 C330 584 470 584 542 536 L552 584 C470 640 330 640 248 584 Z"/>
+    <ellipse cx="400" cy="340" rx="190" ry="200"/>
+    <ellipse cx="400" cy="462" rx="150" ry="95"/>
+    <ellipse cx="350" cy="458" rx="18" ry="26" fill="#222"/>
+    <ellipse cx="450" cy="458" rx="18" ry="26" fill="#222"/>
+    <path d="M366 520 Q400 538 434 520" fill="none" stroke-width="10"/>
+    <circle cx="320" cy="300" r="32" fill="#222"/>
+    <circle cx="480" cy="300" r="32" fill="#222"/>
+    <circle cx="331" cy="288" r="11" stroke="none"/>
+    <circle cx="491" cy="288" r="11" stroke="none"/>
+    <circle cx="400" cy="722" r="24"/>
+    <path d="M352 646 C352 596 448 596 448 646 L470 722 L330 722 Z"/>
+    <path d="M362 610 C380 600 420 600 438 610" fill="none" stroke-width="8"/>
+  </g>
+</svg>

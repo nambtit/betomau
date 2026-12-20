@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Koala" data-vi="Gấu túi" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M210 140 A45 45 0 0 1 280.7 165.7 A45 45 0 0 1 318.3 230.9 A45 45 0 0 1 305.3 305 A45 45 0 0 1 247.6 353.4 A45 45 0 0 1 172.4 353.4 A45 45 0 0 1 114.7 305 A45 45 0 0 1 101.7 230.9 A45 45 0 0 1 139.3 165.7 A45 45 0 0 1 210 140 Z"/>
+    <path d="M590 140 A45 45 0 0 1 660.7 165.7 A45 45 0 0 1 698.3 230.9 A45 45 0 0 1 685.3 305 A45 45 0 0 1 627.6 353.4 A45 45 0 0 1 552.4 353.4 A45 45 0 0 1 494.7 305 A45 45 0 0 1 481.7 230.9 A45 45 0 0 1 519.3 165.7 A45 45 0 0 1 590 140 Z"/>
+    <circle cx="205" cy="250" r="58" stroke-width="9"/>
+    <circle cx="595" cy="250" r="58" stroke-width="9"/>
+    <ellipse cx="400" cy="430" rx="235" ry="210"/>
+    <ellipse cx="400" cy="455" rx="56" ry="78"/>
+    <path d="M378 420 Q385 400 400 396" fill="none" stroke-width="8"/>
+    <circle cx="295" cy="400" r="26" fill="#222"/>
+    <circle cx="505" cy="400" r="26" fill="#222"/>
+    <circle cx="304" cy="391" r="9" stroke="none"/>
+    <circle cx="514" cy="391" r="9" stroke="none"/>
+    <path d="M365 568 Q400 592 435 568" fill="none" stroke-width="9"/>
+  </g>
+</svg>

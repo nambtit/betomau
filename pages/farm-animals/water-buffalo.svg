@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Water Buffalo" data-vi="Con trâu" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M676 400 C704 430 712 480 704 530" fill="none" stroke-width="10"/>
+    <path d="M704 516 C728 530 730 568 706 586 C684 568 682 534 704 516 Z"/>
+    <rect x="330" y="500" width="66" height="160" rx="22"/>
+    <rect x="414" y="500" width="66" height="160" rx="22"/>
+    <rect x="540" y="500" width="66" height="160" rx="22"/>
+    <rect x="620" y="490" width="62" height="160" rx="22"/>
+    <rect x="326" y="640" width="74" height="46" rx="14"/>
+    <rect x="410" y="640" width="74" height="46" rx="14"/>
+    <rect x="536" y="640" width="74" height="46" rx="14"/>
+    <rect x="614" y="630" width="74" height="46" rx="14"/>
+    <path d="M320 330 C440 296 600 296 654 336 C704 376 706 516 646 546 C566 574 420 574 340 548 C288 522 278 360 320 330 Z"/>
+    <path d="M222 252 C150 262 76 222 66 140 C106 182 168 198 226 198 Z"/>
+    <path d="M298 252 C370 262 444 222 454 140 C414 182 352 198 294 198 Z"/>
+    <ellipse cx="150" cy="300" rx="50" ry="22" transform="rotate(-12 150 300)"/>
+    <ellipse cx="370" cy="300" rx="50" ry="22" transform="rotate(12 370 300)"/>
+    <ellipse cx="260" cy="320" rx="100" ry="110"/>
+    <path d="M220 214 C236 236 284 236 300 214" fill="none" stroke-width="9"/>
+    <ellipse cx="260" cy="392" rx="84" ry="52"/>
+    <ellipse cx="230" cy="388" rx="13" ry="17" fill="#222"/>
+    <ellipse cx="290" cy="388" rx="13" ry="17" fill="#222"/>
+    <path d="M236 420 Q260 432 284 420" fill="none" stroke-width="9"/>
+    <circle cx="222" cy="300" r="22" fill="#222"/>
+    <circle cx="298" cy="300" r="22" fill="#222"/>
+    <circle cx="229" cy="292" r="8" stroke="none"/>
+    <circle cx="305" cy="292" r="8" stroke="none"/>
+    <path d="M80 720 Q92 690 104 720 Q114 684 128 720 M660 722 Q672 692 684 722 Q694 686 708 722" fill="none" stroke-width="9"/>
+  </g>
+</svg>

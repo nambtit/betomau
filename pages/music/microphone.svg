@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Microphone" data-vi="Cái micro" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 700 C400 760 520 760 560 700 C600 640 680 650 700 730" fill="none" stroke-width="12"/>
+    <path d="M300 420 L352 690 Q400 722 448 690 L500 420 Z"/>
+    <rect x="374" y="500" width="52" height="80" rx="20"/>
+    <circle cx="400" cy="240" r="150"/>
+    <path d="M263 180 Q400 200 537 180 M250 240 Q400 262 550 240 M263 300 Q400 322 537 300 M340 103 Q322 240 340 377 M460 103 Q478 240 460 377 M400 90 V390" fill="none" stroke-width="8"/>
+    <rect x="288" y="370" width="224" height="60" rx="24"/>
+    <path d="M150 140 Q160 180 200 190 Q160 200 150 240 Q140 200 100 190 Q140 180 150 140 Z" stroke-width="9"/>
+    <path d="M650 150 Q658 182 690 190 Q658 198 650 230 Q642 198 610 190 Q642 182 650 150 Z" stroke-width="9"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pine Tree" data-vi="Cây thông" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="352" y="590" width="96" height="135" rx="8"/>
+    <path d="M135 610 L400 335 L665 610 Q400 650 135 610 Z"/>
+    <path d="M185 465 L400 205 L615 465 Q400 500 185 465 Z"/>
+    <path d="M245 320 L400 75 L555 320 Q400 350 245 320 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pancakes" data-vi="Bánh kếp" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="655" rx="320" ry="55"/>
+    <rect x="140" y="555" width="520" height="85" rx="42"/>
+    <rect x="150" y="480" width="500" height="85" rx="42"/>
+    <rect x="135" y="405" width="530" height="85" rx="42"/>
+    <rect x="150" y="330" width="500" height="85" rx="42"/>
+    <path d="M178 360 C184 338 210 330 250 330 L550 330 C590 330 616 338 622 360 C626 378 618 388 605 388 Q600 445 578 445 Q556 445 552 388 L470 388 Q466 490 440 490 Q414 490 410 388 L310 388 Q306 440 284 440 Q262 440 258 388 L195 388 C182 388 174 378 178 360 Z"/>
+    <path d="M340 300 L400 270 L470 290 L470 320 L410 350 L340 330 Z"/>
+    <path d="M340 300 L410 320 L470 290 M410 320 L410 350" fill="none" stroke-width="9"/>
+    <path d="M200 520 C220 512 240 512 260 520 M540 445 C560 437 580 437 600 445 M560 595 C580 587 600 587 620 595" fill="none" stroke-width="8"/>
+  </g>
+</svg>

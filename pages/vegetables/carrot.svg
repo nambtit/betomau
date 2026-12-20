@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Carrot" data-vi="Củ cà rốt" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M390 250 C360 190 330 140 290 70 C330 70 370 110 400 160 C410 110 430 70 470 40 C480 100 450 170 420 250 Z"/>
+    <path d="M380 256 C330 220 270 200 200 200 C220 240 270 270 350 280 Z"/>
+    <path d="M420 256 C470 210 530 190 600 190 C590 236 530 270 450 282 Z"/>
+    <path d="M400 160 L398 240 M310 92 C340 140 370 190 392 246 M470 62 C450 120 430 190 410 246" fill="none" stroke-width="8"/>
+    <path d="M280 260 C320 238 480 238 520 260 C542 276 532 330 516 390 C490 490 440 630 412 724 C404 748 396 748 388 724 C360 630 310 490 284 390 C268 330 258 276 280 260 Z"/>
+    <path d="M286 380 L330 376 M500 450 L462 446 M318 530 L356 526 M470 590 L440 588" fill="none" stroke-width="9"/>
+    <circle cx="350" cy="330" r="22" fill="#222"/>
+    <circle cx="450" cy="330" r="22" fill="#222"/>
+    <circle cx="357" cy="322" r="8" stroke="none"/>
+    <circle cx="457" cy="322" r="8" stroke="none"/>
+    <path d="M378 380 C392 396 408 396 422 380" fill="none" stroke-width="9"/>
+  </g>
+</svg>

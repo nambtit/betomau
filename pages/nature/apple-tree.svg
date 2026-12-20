@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Apple Tree" data-vi="Cây táo" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M80 712 Q400 690 720 712" fill="none"/>
+    <path d="M330 705 C358 670 364 590 362 420 L438 420 C436 590 442 670 470 705 Z"/>
+    <path d="M400 110 A68.2 68.2 0 0 1 532.3 143.4 A59.9 59.9 0 0 1 614 230.9 A54.1 54.1 0 0 1 614 339.1 A59.9 59.9 0 0 1 532.3 426.6 A68.2 68.2 0 0 1 400 460 A68.2 68.2 0 0 1 267.7 426.6 A59.9 59.9 0 0 1 186 339.1 A54.1 54.1 0 0 1 186 230.9 A59.9 59.9 0 0 1 267.7 143.4 A68.2 68.2 0 0 1 400 110 Z"/>
+    <circle cx="300" cy="220" r="34"/>
+    <circle cx="480" cy="190" r="34"/>
+    <circle cx="560" cy="320" r="34"/>
+    <circle cx="400" cy="310" r="34"/>
+    <circle cx="250" cy="360" r="34"/>
+    <circle cx="470" cy="420" r="34"/>
+    <path d="M300 186 Q305 170 316 164 M480 156 Q485 140 496 134 M560 286 Q565 270 576 264 M400 276 Q405 260 416 254 M250 326 Q255 310 266 304 M470 386 Q475 370 486 364" fill="none" stroke-width="8"/>
+    <circle cx="580" cy="670" r="34"/>
+    <path d="M580 636 Q585 620 596 614" fill="none" stroke-width="8"/>
+    <path d="M150 705 L140 675 M165 705 L168 672 M180 705 L195 678" fill="none" stroke-width="8"/>
+    <path d="M650 705 L640 675 M665 705 L668 672 M680 705 L695 678" fill="none" stroke-width="8"/>
+  </g>
+</svg>

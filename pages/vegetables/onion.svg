@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Onion" data-vi="Củ hành tây" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M340 660 C330 690 310 710 290 724 M380 668 C378 696 370 718 360 734 M420 668 C424 696 432 718 442 734 M460 660 C472 690 490 710 510 724" fill="none" stroke-width="10"/>
+    <path d="M384 190 C380 150 384 110 396 76 L428 82 C418 114 414 150 418 190 Z"/>
+    <path d="M400 180 C420 240 500 270 580 330 C680 410 670 570 570 630 C510 668 290 668 230 630 C130 570 120 410 220 330 C300 270 380 240 400 180 Z"/>
+    <path d="M396 200 C320 290 290 470 330 650 M404 200 C480 290 510 470 470 650 M390 210 C250 300 200 460 250 630 M410 210 C550 300 600 460 550 630" fill="none" stroke-width="9"/>
+  </g>
+</svg>

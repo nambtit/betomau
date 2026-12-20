@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Rolling Pin" data-vi="Cây cán bột" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M140 560 C110 470 250 430 400 440 C560 445 700 470 670 560 C650 640 520 660 400 655 C260 652 160 625 140 560 Z"/>
+    <circle cx="250" cy="590" r="7" fill="#222" stroke="none"/>
+    <circle cx="520" cy="610" r="7" fill="#222" stroke="none"/>
+    <circle cx="600" cy="540" r="7" fill="#222" stroke="none"/>
+    <circle cx="200" cy="520" r="7" fill="#222" stroke="none"/>
+    <g transform="rotate(-12 400 380)">
+      <rect x="72" y="350" width="150" height="62" rx="31"/>
+      <rect x="578" y="350" width="150" height="62" rx="31"/>
+      <rect x="200" y="314" width="400" height="134" rx="34"/>
+      <path d="M250 350 C300 342 350 342 400 350 M380 410 C430 418 480 418 540 410" fill="none" stroke-width="9"/>
+    </g>
+  </g>
+</svg>

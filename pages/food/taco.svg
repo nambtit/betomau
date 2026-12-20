@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Taco" data-vi="Bánh taco" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(0 50)">
+      <path d="M82 610 A30 30 0 0 1 87 549 A30 30 0 0 1 101 490 A30 30 0 0 1 125 435 A30 30 0 0 1 156 385 A30 30 0 0 1 196 342 A30 30 0 0 1 241 307 A30 30 0 0 1 291 281 A30 30 0 0 1 345 265 A30 30 0 0 1 400 260 A30 30 0 0 1 455 265 A30 30 0 0 1 509 281 A30 30 0 0 1 559 307 A30 30 0 0 1 604 342 A30 30 0 0 1 644 385 A30 30 0 0 1 675 435 A30 30 0 0 1 699 490 A30 30 0 0 1 713 549 A30 30 0 0 1 718 610 Z"/>
+      <rect x="120" y="388" width="62" height="54" rx="14" transform="rotate(-55 151 415)"/>
+      <rect x="266" y="268" width="62" height="54" rx="14" transform="rotate(-20 297 295)"/>
+      <rect x="472" y="268" width="62" height="54" rx="14" transform="rotate(20 503 295)"/>
+      <rect x="618" y="388" width="62" height="54" rx="14" transform="rotate(55 649 415)"/>
+      <path d="M110 610 A290 320 0 0 1 690 610 C690 625 680 632 665 632 L135 632 C120 632 110 625 110 610 Z"/>
+      <path d="M180 560 C200 450 270 370 360 345" fill="none" stroke-width="9"/>
+      <circle cx="300" cy="470" r="8" fill="#222" stroke="none"/>
+      <circle cx="420" cy="420" r="8" fill="#222" stroke="none"/>
+      <circle cx="520" cy="480" r="8" fill="#222" stroke="none"/>
+      <circle cx="400" cy="540" r="8" fill="#222" stroke="none"/>
+      <circle cx="590" cy="560" r="8" fill="#222" stroke="none"/>
+      <circle cx="260" cy="575" r="8" fill="#222" stroke="none"/>
+    </g>
+  </g>
+</svg>

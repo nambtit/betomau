@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Door" data-vi="Cánh cửa" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M210 690 L210 230 Q210 90 400 90 Q590 90 590 230 L590 690 Z"/>
+    <path d="M250 690 L250 240 Q250 130 400 130 Q550 130 550 240 L550 690 Z"/>
+    <path d="M300 330 L300 260 Q300 190 400 190 Q500 190 500 260 L500 330 Z"/>
+    <path d="M400 190 L400 330 M300 270 L500 270" fill="none" stroke-width="9"/>
+    <rect x="290" y="380" width="95" height="250" rx="12"/>
+    <rect x="415" y="380" width="95" height="250" rx="12"/>
+    <circle cx="520" cy="450" r="16" fill="#222"/>
+    <rect x="180" y="690" width="440" height="50" rx="12"/>
+    <path d="M60 690 L180 690 M620 690 L740 690" fill="none"/>
+    <path d="M110 560 Q80 490 120 450 Q140 500 125 560 Z" stroke-width="9"/>
+    <path d="M125 560 Q150 470 190 450 Q195 510 140 560 Z" stroke-width="9"/>
+    <path d="M80 600 L170 600 L158 690 L92 690 Z"/>
+    <rect x="70" y="560" width="110" height="44" rx="10"/>
+  </g>
+</svg>

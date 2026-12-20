@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Spinosaurus" data-vi="Khủng long gai lưng" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M215 430 C215 250 330 190 400 190 C480 190 560 260 565 420 Z"/>
+    <path d="M290 420 L280 260 M350 420 L350 218 M410 420 L415 200 M470 420 L480 228 M525 420 L535 300" fill="none" stroke-width="8"/>
+    <path d="M220 450 C150 460 100 500 60 560 C130 560 200 535 245 510 Z"/>
+    <rect x="420" y="500" width="70" height="180" rx="30"/>
+    <ellipse cx="390" cy="460" rx="195" ry="100"/>
+    <rect x="290" y="550" width="80" height="150" rx="34"/>
+    <ellipse cx="330" cy="515" rx="70" ry="85"/>
+    <path d="M545 470 C585 475 605 495 605 515 C585 520 560 510 540 495 Z"/>
+    <path d="M520 370 C540 320 600 305 650 320 L735 350 C752 358 750 392 732 395 L640 410 C580 418 525 410 520 370 Z"/>
+    <circle cx="595" cy="348" r="18" fill="#222"/>
+    <circle cx="601" cy="341" r="6" stroke="none"/>
+    <circle cx="715" cy="362" r="6" fill="#222"/>
+    <path d="M610 390 Q670 398 728 382" fill="none" stroke-width="9"/>
+  </g>
+</svg>

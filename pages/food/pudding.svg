@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pudding" data-vi="Bánh flan" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="660" rx="300" ry="55"/>
+    <path d="M215 660 C215 600 250 410 290 330 C305 300 495 300 510 330 C550 410 585 600 585 660 C520 690 280 690 215 660 Z"/>
+    <path d="M287 336 C300 298 500 298 513 336 L528 372 Q512 405 492 374 Q472 428 446 376 Q424 402 402 376 Q378 432 352 376 Q332 405 312 372 Q290 400 272 370 Z"/>
+    <path d="M400 255 C405 220 420 200 448 188" fill="none" stroke-width="10"/>
+    <circle cx="400" cy="270" r="38"/>
+    <path d="M386 252 C391 246 398 243 405 242" fill="none" stroke-width="8"/>
+    <circle cx="335" cy="520" r="24" fill="#222"/>
+    <circle cx="465" cy="520" r="24" fill="#222"/>
+    <circle cx="343" cy="511" r="8" stroke="none"/>
+    <circle cx="473" cy="511" r="8" stroke="none"/>
+    <path d="M370 565 C385 588 415 588 430 565" fill="none" stroke-width="9"/>
+  </g>
+</svg>

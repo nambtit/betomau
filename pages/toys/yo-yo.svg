@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Yo-yo" data-vi="Con quay yo-yo" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 260 C400 210 360 190 380 150 C395 120 420 130 410 110" fill="none" stroke-width="10"/>
+    <circle cx="400" cy="86" r="30"/>
+    <circle cx="400" cy="480" r="250"/>
+    <circle cx="400" cy="480" r="165"/>
+    <circle cx="400" cy="480" r="62"/>
+    <path d="M220 400 C240 340 290 290 350 268" fill="none" stroke-width="10"/>
+  </g>
+</svg>

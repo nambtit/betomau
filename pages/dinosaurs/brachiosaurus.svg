@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Brachiosaurus" data-vi="Khủng long cổ dài" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M190 470 C130 500 90 560 65 620 C130 600 180 565 215 535 Z"/>
+    <rect x="245" y="520" width="80" height="170" rx="34"/>
+    <rect x="470" y="490" width="80" height="200" rx="34"/>
+    <path d="M440 430 C460 330 510 230 545 160 L640 185 C610 270 575 370 565 460 Z"/>
+    <ellipse cx="360" cy="490" rx="205" ry="125"/>
+    <rect x="200" y="540" width="85" height="170" rx="36"/>
+    <rect x="410" y="520" width="85" height="190" rx="36"/>
+    <path d="M520 170 C520 110 570 80 620 85 C680 90 735 120 740 160 C745 200 700 215 650 212 C590 210 520 220 520 170 Z"/>
+    <circle cx="600" cy="140" r="20" fill="#222"/>
+    <circle cx="606" cy="133" r="6.5" stroke="none"/>
+    <path d="M640 185 Q685 200 725 180" fill="none" stroke-width="9"/>
+    <circle cx="300" cy="450" r="34"/>
+    <circle cx="390" cy="420" r="26"/>
+  </g>
+</svg>

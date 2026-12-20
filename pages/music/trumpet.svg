@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Trumpet" data-vi="Kèn trumpet" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M240 400 V495 Q240 545 290 545 H480 Q530 545 530 495 V400 H500 V495 Q500 515 480 515 H290 Q270 515 270 495 V400 Z"/>
+    <rect x="128" y="378" width="44" height="24" rx="6"/>
+    <path d="M95 352 C118 352 130 372 134 380 V400 C130 408 118 428 95 428 Z"/>
+    <rect x="165" y="370" width="360" height="40" rx="8"/>
+    <path d="M510 368 C590 360 640 300 680 250 L680 530 C640 480 590 420 510 412 Z"/>
+    <ellipse cx="680" cy="390" rx="30" ry="140"/>
+    <rect x="313" y="262" width="20" height="42"/>
+    <rect x="373" y="262" width="20" height="42"/>
+    <rect x="433" y="262" width="20" height="42"/>
+    <rect x="296" y="238" width="54" height="28" rx="12"/>
+    <rect x="356" y="238" width="54" height="28" rx="12"/>
+    <rect x="416" y="238" width="54" height="28" rx="12"/>
+    <rect x="300" y="300" width="46" height="178" rx="8"/>
+    <rect x="360" y="300" width="46" height="178" rx="8"/>
+    <rect x="420" y="300" width="46" height="178" rx="8"/>
+  </g>
+</svg>

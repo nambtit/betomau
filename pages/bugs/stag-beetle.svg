@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Stag Beetle" data-vi="Con bọ kẹp kìm" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M300 360 L225 330 L195 280 M250 490 L165 475 L125 515 M275 630 L210 670 L200 725 M500 360 L575 330 L605 280 M550 490 L635 475 L675 515 M525 630 L590 670 L600 725" fill="none" stroke-width="14"/>
+    <path d="M318 245 L245 235 L225 190 M482 245 L555 235 L575 190" fill="none" stroke-width="10"/>
+    <path d="M400 400 C330 400 228 420 224 535 C220 660 320 735 400 735 Z"/>
+    <path d="M400 400 C470 400 572 420 576 535 C580 660 480 735 400 735 Z"/>
+    <path d="M300 470 C300 440 320 425 345 425 M500 470 C500 440 480 425 455 425" fill="none" stroke-width="9"/>
+    <ellipse cx="400" cy="350" rx="150" ry="65"/>
+    <path d="M372 205 C300 195 240 150 262 75 C282 98 288 118 302 130 L322 98 L334 146 C350 166 368 178 395 190 Z"/>
+    <path d="M428 205 C500 195 560 150 538 75 C518 98 512 118 498 130 L478 98 L466 146 C450 166 432 178 405 190 Z"/>
+    <ellipse cx="400" cy="245" rx="105" ry="72"/>
+    <circle cx="362" cy="235" r="19" fill="#222"/>
+    <circle cx="438" cy="235" r="19" fill="#222"/>
+    <circle cx="368" cy="229" r="6" stroke="none"/>
+    <circle cx="444" cy="229" r="6" stroke="none"/>
+    <path d="M378 270 Q400 290 422 270" fill="none" stroke-width="9"/>
+  </g>
+</svg>

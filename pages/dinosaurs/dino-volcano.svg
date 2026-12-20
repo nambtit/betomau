@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Dinosaur and Volcano" data-vi="Khủng long và núi lửa" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M230 215 C195 215 180 170 215 155 C205 110 265 95 285 130 C300 85 370 90 372 140 C415 130 430 200 385 212 Z"/>
+    <path d="M580 150 C560 150 550 120 575 112 C575 85 615 78 628 100 C640 80 680 85 680 112 C705 112 710 150 685 150 Z"/>
+    <path d="M50 700 L228 262 C260 285 340 285 372 262 L550 700 Z"/>
+    <ellipse cx="300" cy="262" rx="74" ry="22"/>
+    <path d="M245 282 C262 330 240 370 250 410 C258 445 292 438 292 402 C292 360 300 322 308 287 Z"/>
+    <path d="M330 287 C342 340 362 380 352 430 C346 472 388 474 392 432 C396 382 375 330 362 278 Z"/>
+    <path d="M150 560 Q200 570 230 600 M410 520 Q440 560 450 610" fill="none" stroke-width="9"/>
+    <path d="M40 700 L760 700" fill="none"/>
+    <g transform="translate(-35 0)">
+      <path d="M520 600 C480 620 450 650 430 695 C480 685 520 665 550 640 Z"/>
+      <rect x="560" y="620" width="52" height="80" rx="22"/>
+      <rect x="670" y="620" width="52" height="80" rx="22"/>
+      <path d="M660 560 C680 500 690 450 700 410 L755 425 C745 470 735 530 725 590 Z"/>
+      <ellipse cx="630" cy="600" rx="128" ry="78"/>
+      <rect x="530" y="625" width="56" height="75" rx="24"/>
+      <rect x="640" y="625" width="56" height="75" rx="24"/>
+      <ellipse cx="590" cy="575" rx="30" ry="22"/>
+      <ellipse cx="665" cy="560" rx="24" ry="18"/>
+      <path d="M690 405 C690 370 715 358 742 360 C775 363 790 385 790 400 C790 420 768 428 742 426 C715 425 690 432 690 405 Z"/>
+      <circle cx="735" cy="390" r="10" fill="#222"/>
+      <path d="M752 412 Q768 418 783 408" fill="none" stroke-width="8"/>
+    </g>
+    <path d="M90 700 C95 660 140 650 160 670 C175 650 215 660 215 700 Z"/>
+  </g>
+</svg>

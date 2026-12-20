@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Book" data-vi="Quyển sách" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M70 640 L70 270 L400 300 L730 270 L730 640 Q560 610 400 660 Q240 610 70 640 Z"/>
+    <path d="M105 605 L105 225 Q270 180 400 250 L400 625 Q270 565 105 605 Z"/>
+    <path d="M695 605 L695 225 Q530 180 400 250 L400 625 Q530 565 695 605 Z"/>
+    <path d="M252 470 C192 428 172 392 190 360 C208 330 242 334 252 364 C262 334 296 330 314 360 C332 392 312 428 252 470 Z"/>
+    <path d="M450 300 Q540 255 650 280 M450 360 Q540 315 650 340 M450 420 Q540 375 650 400 M450 480 Q540 435 650 460" fill="none" stroke-width="9"/>
+  </g>
+</svg>

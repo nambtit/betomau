@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Dragonfly" data-vi="Con chuồn chuồn" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <ellipse cx="235" cy="280" rx="175" ry="58" transform="rotate(12 235 280)"/>
+      <ellipse cx="250" cy="400" rx="155" ry="50" transform="rotate(-14 250 400)"/>
+      <path d="M115 254 L372 309 M134 429 L376 369" fill="none" stroke-width="8"/>
+    </g>
+    <g transform="translate(800 0) scale(-1 1)">
+      <ellipse cx="235" cy="280" rx="175" ry="58" transform="rotate(12 235 280)"/>
+      <ellipse cx="250" cy="400" rx="155" ry="50" transform="rotate(-14 250 400)"/>
+      <path d="M115 254 L372 309 M134 429 L376 369" fill="none" stroke-width="8"/>
+    </g>
+    <ellipse cx="400" cy="705" rx="26" ry="40"/>
+    <ellipse cx="400" cy="640" rx="28" ry="42"/>
+    <ellipse cx="400" cy="572" rx="30" ry="44"/>
+    <ellipse cx="400" cy="502" rx="32" ry="46"/>
+    <ellipse cx="400" cy="432" rx="34" ry="46"/>
+    <ellipse cx="400" cy="335" rx="56" ry="68"/>
+    <circle cx="400" cy="220" r="72"/>
+    <circle cx="352" cy="178" r="42"/>
+    <circle cx="448" cy="178" r="42"/>
+    <circle cx="358" cy="182" r="19" fill="#222"/>
+    <circle cx="442" cy="182" r="19" fill="#222"/>
+    <circle cx="364" cy="175" r="6" stroke="none"/>
+    <circle cx="448" cy="175" r="6" stroke="none"/>
+    <path d="M375 245 Q400 268 425 245" fill="none" stroke-width="9"/>
+  </g>
+</svg>
