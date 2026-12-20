@@ -45,18 +45,17 @@ No build is needed to run the site: open `index.html`, or serve the folder with 
 
 ## Publish on GitHub Pages
 
-This folder is the root of the repository, and the site is served as is from the `main` branch: there is no
-build step on GitHub. Create the repository, push, and turn on Pages:
+This folder is the root of the `nambtit/betomau` repository, and the site is served as is from the `main`
+branch: there is no build step on GitHub. Commit your changes, then run:
 
 ```sh
-gh repo create nambtit/beto --public --source . --remote origin
-git push -u origin main
-gh api repos/nambtit/beto/pages -X POST -f "source[branch]=main" -f "source[path]=/"
+./publish.sh
 ```
 
-The site is then live at https://nambtit.github.io/beto/ (the first deploy takes a minute or two). Pages on a
-free account needs a public repository. All paths are relative, so the site also works under any other
-repository name or a custom domain.
+The script checks the branch and working tree, rebuilds and validates the generated files when the tools
+are installed, asks before making the repository public (Pages on a free account needs a public repository),
+pushes `main`, turns Pages on for the repository root and waits until https://nambtit.github.io/betomau/
+answers. All paths are relative, so the site also works under another repository name or a custom domain.
 
 ## Project layout
 
@@ -69,6 +68,7 @@ repository name or a custom domain.
 | `pages/<topic>/<slug>.svg` | One coloring page per file |
 | `docs/drawing-guide.md` | Rules every drawing follows (size, colors, line weights, review) |
 | `tools/` | Node scripts to generate, validate and review pages |
+| `publish.sh` | Pushes and publishes the site to GitHub Pages |
 
 ## Adding or changing pages
 
