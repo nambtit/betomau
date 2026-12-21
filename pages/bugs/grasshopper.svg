@@ -1,18 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Grasshopper" data-vi="Con châu chấu" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M60 660 L740 660" fill="none"/>
-    <path d="M490 520 L530 595 L505 655 M440 530 L445 600 L415 655" fill="none" stroke-width="14"/>
-    <path d="M120 470 C120 415 260 390 400 390 C490 390 560 410 560 465 C560 520 490 540 400 540 C260 540 120 520 120 470 Z"/>
-    <path d="M230 525 Q220 465 232 405 M300 535 Q290 465 302 395" fill="none" stroke-width="9"/>
-    <path d="M530 410 C430 370 250 380 112 470 C250 470 420 455 530 440 Z"/>
-    <path d="M205 300 L125 645 L80 650" fill="none" stroke-width="16"/>
-    <path d="M455 525 C465 440 340 340 250 292 C210 272 178 295 190 330 C205 370 300 440 355 520 C385 560 450 565 455 525 Z"/>
-    <path d="M610 315 C590 230 520 170 430 140 M645 312 C650 230 630 170 590 120" fill="none" stroke-width="10"/>
-    <ellipse cx="625" cy="415" rx="105" ry="112" transform="rotate(-12 625 415)"/>
-    <circle cx="645" cy="380" r="42"/>
-    <circle cx="655" cy="382" r="20" fill="#222"/>
-    <circle cx="661" cy="375" r="6.5" stroke="none"/>
-    <path d="M640 465 Q680 495 715 450" fill="none" stroke-width="9"/>
-    <path d="M620 660 C625 620 635 600 650 590 C650 620 660 630 670 600 C680 625 682 645 682 660 Z"/>
+    <path d="M50 650 L750 650" fill="none"/>
+    <path d="M680 650 C675 620 680 600 692 585 C696 610 702 625 710 650 M720 650 C722 625 732 610 744 602 C742 620 742 635 744 650" fill="none" stroke-width="9"/>
+    <path d="M470 540 L500 600 L485 646 M540 530 L590 590 L595 646" fill="none" stroke-width="13"/>
+    <path d="M215 335 L140 625 L95 632" fill="none" stroke-width="16"/>
+    <path d="M120 500 C170 445 320 425 470 430 C565 435 600 480 590 518 C575 560 460 570 350 562 C230 555 130 535 120 500 Z"/>
+    <path d="M150 482 C240 430 400 422 530 445 C450 478 290 492 150 482 Z"/>
+    <path d="M405 548 C340 525 255 435 208 350 C196 326 220 308 238 322 C305 382 385 455 435 505 C452 525 430 555 405 548 Z"/>
+    <path d="M565 335 C545 250 505 200 445 175 M610 325 C605 245 585 195 548 160" fill="none" stroke-width="9"/>
+    <circle cx="615" cy="430" r="112"/>
+    <circle cx="640" cy="405" r="26" fill="#222"/>
+    <circle cx="649" cy="396" r="8" stroke="none"/>
+    <path d="M630 478 Q662 498 694 474" fill="none" stroke-width="9"/>
   </g>
 </svg>

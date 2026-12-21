@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Piglet In The Mud" data-vi="Lợn con tắm bùn" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
     <path d="M80 630 C80 560 200 540 400 540 C600 540 720 560 720 630 C720 695 580 715 400 715 C220 715 80 695 80 630 Z"/>
-    <path d="M660 440 C706 425 716 380 686 370 C658 362 656 400 690 406" fill="none" stroke-width="11"/>
+    <path d="M662 440 Q700 446 700 418 Q700 392 726 396" fill="none" stroke-width="11"/>
     <ellipse cx="470" cy="500" rx="200" ry="140"/>
     <path d="M520 430 C545 405 595 410 605 440 C615 470 580 490 550 480 C520 472 500 455 520 430 Z"/>
     <path d="M205 320 C185 280 185 245 200 220 C240 230 265 255 280 285 Z"/>
@@ -16,10 +16,6 @@
     <circle cx="355" cy="372" r="7" stroke="none"/>
     <path d="M274 520 Q300 534 326 520" fill="none" stroke-width="9"/>
     <path d="M140 632 C190 596 250 606 300 590 C350 604 420 584 470 598 C530 584 590 604 660 612 C668 650 600 684 400 688 C220 684 140 664 140 632 Z"/>
-    <circle cx="118" cy="520" r="28"/>
-    <circle cx="160" cy="470" r="24"/>
-    <circle cx="690" cy="525" r="26"/>
-    <circle cx="730" cy="470" r="20"/>
     <path d="M330 640 Q360 628 390 640 M480 650 Q510 638 540 650" fill="none" stroke-width="8"/>
   </g>
 </svg>

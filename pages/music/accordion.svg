@@ -1,44 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Accordion" data-vi="Đàn phong cầm" data-level="3">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Accordion" data-vi="Đàn phong cầm" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M248 172 V82 C272 98 292 112 282 140" fill="none" stroke-width="10"/>
-    <ellipse cx="222" cy="180" rx="30" ry="22" transform="rotate(-20 222 180)"/>
-    <path d="M548 162 V82 M638 142 V62" fill="none" stroke-width="10"/>
-    <polygon points="542,74 644,54 644,80 542,100"/>
-    <ellipse cx="522" cy="170" rx="30" ry="22" transform="rotate(-20 522 170)"/>
-    <ellipse cx="612" cy="150" rx="30" ry="22" transform="rotate(-20 612 150)"/>
-    <g transform="translate(0 70)">
-    <polygon points="275,238 315,252 315,568 275,582"/>
-    <polygon points="315,252 355,238 355,582 315,568"/>
-    <polygon points="355,238 395,252 395,568 355,582"/>
-    <polygon points="395,252 435,238 435,582 395,568"/>
-    <polygon points="435,238 475,252 475,568 435,582"/>
-    <polygon points="475,252 515,238 515,582 475,568"/>
-    <polygon points="515,238 555,252 555,568 515,582"/>
-    <rect x="365" y="390" width="100" height="40" rx="12"/>
-    <rect x="105" y="215" width="175" height="390" rx="20"/>
-    <circle cx="163" cy="275" r="20"/>
-    <circle cx="218" cy="275" r="20"/>
-    <circle cx="163" cy="340" r="20"/>
-    <circle cx="218" cy="340" r="20"/>
-    <circle cx="163" cy="405" r="20"/>
-    <circle cx="218" cy="405" r="20"/>
-    <circle cx="163" cy="470" r="20"/>
-    <circle cx="218" cy="470" r="20"/>
-    <circle cx="163" cy="535" r="20"/>
-    <circle cx="218" cy="535" r="20"/>
-    <rect x="550" y="215" width="150" height="390" rx="20"/>
-    <rect x="582" y="235" width="100" height="50"/>
-    <rect x="582" y="285" width="100" height="50"/>
-    <rect x="582" y="335" width="100" height="50"/>
-    <rect x="582" y="385" width="100" height="50"/>
-    <rect x="582" y="435" width="100" height="50"/>
-    <rect x="582" y="485" width="100" height="50"/>
-    <rect x="582" y="535" width="100" height="50"/>
-    <rect x="632" y="271" width="50" height="28" rx="4"/>
-    <rect x="632" y="321" width="50" height="28" rx="4"/>
-    <rect x="632" y="421" width="50" height="28" rx="4"/>
-    <rect x="632" y="471" width="50" height="28" rx="4"/>
-    <rect x="632" y="521" width="50" height="28" rx="4"/>
-    </g>
+    <polygon points="270,180 322,198 322,602 270,620"/>
+    <polygon points="322,198 374,180 374,620 322,602"/>
+    <polygon points="374,180 426,198 426,602 374,620"/>
+    <polygon points="426,198 478,180 478,620 426,602"/>
+    <polygon points="478,180 530,198 530,602 478,620"/>
+    <rect x="80" y="160" width="200" height="480" rx="26"/>
+    <circle cx="140" cy="270" r="32"/>
+    <circle cx="220" cy="270" r="32"/>
+    <circle cx="140" cy="400" r="32"/>
+    <circle cx="220" cy="400" r="32"/>
+    <circle cx="140" cy="530" r="32"/>
+    <circle cx="220" cy="530" r="32"/>
+    <rect x="520" y="160" width="200" height="480" rx="26"/>
+    <rect x="560" y="200" width="120" height="80"/>
+    <rect x="560" y="280" width="120" height="80"/>
+    <rect x="560" y="360" width="120" height="80"/>
+    <rect x="560" y="440" width="120" height="80"/>
+    <rect x="560" y="520" width="120" height="80"/>
+    <rect x="618" y="264" width="62" height="32" rx="6" fill="#222"/>
+    <rect x="618" y="344" width="62" height="32" rx="6" fill="#222"/>
+    <rect x="618" y="504" width="62" height="32" rx="6" fill="#222"/>
   </g>
 </svg>

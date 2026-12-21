@@ -29,16 +29,23 @@
         <span class="badge" id="print-count">0</span>
       </a>
       <div class="lang-switch" role="group" aria-label="Language">
-        <button type="button" data-lang="vi">VI</button>
-        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="vi" lang="vi" aria-label="Tiếng Việt">VI</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
       </div>
     </nav>
   </header>
 
-  <main id="app" aria-live="polite"></main>
+  <main id="app"></main>
+  <div id="status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <footer class="site-footer">
     <p data-i18n="footerNote">Tranh vẽ gốc, miễn phí cho gia đình và lớp học. In khổ A4, tô bằng bút sáp hoặc tô ngay trên máy.</p>
+    <p class="footer-links">
+      <a href="#/about" data-i18n="about">Giới thiệu & giấy phép</a>
+      <a href="#/settings" data-i18n="settings">Cài đặt & dữ liệu</a>
+      <a href="https://github.com/nambtit/betomau/archive/refs/heads/main.zip" data-i18n="offlineZip">Tải bản offline (ZIP)</a>
+    </p>
   </footer>
 
   <div id="print-root" aria-hidden="true"></div>

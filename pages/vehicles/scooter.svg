@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Scooter" data-vi="Xe tay ga" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <g transform="translate(0,-20)">
-      <circle cx="220" cy="580" r="72"/>
-      <circle cx="220" cy="580" r="28"/>
-      <circle cx="620" cy="580" r="72"/>
-      <circle cx="620" cy="580" r="28"/>
-      <path d="M110 535 C95 445 150 382 250 376 L392 380 C412 382 420 396 416 416 L400 535 Z"/>
-      <path d="M182 378 C180 342 205 330 240 330 L370 330 C396 330 406 346 400 380 Z"/>
-      <rect x="380" y="502" width="150" height="34" rx="14"/>
-      <path d="M488 536 L528 300 C532 282 548 270 570 272 L600 276 C614 280 618 292 614 310 L580 536 Z"/>
-      <path d="M545 548 C548 498 580 474 620 474 C660 474 692 498 695 548 Z"/>
-      <path d="M560 262 L510 246" fill="none" stroke-width="16"/>
-      <circle cx="600" cy="252" r="36"/>
+    <g transform="translate(0,-10)">
+      <circle cx="205" cy="585" r="92"/>
+      <circle cx="205" cy="585" r="28" fill="#222"/>
+      <circle cx="630" cy="585" r="92"/>
+      <circle cx="630" cy="585" r="28" fill="#222"/>
+      <path d="M78 540 C60 430 125 352 240 345 L396 350 C420 352 430 368 425 392 L408 540 Z"/>
+      <path d="M160 350 C158 306 188 290 230 290 L380 290 C410 290 422 310 414 352 Z"/>
+      <rect x="385" y="502" width="160" height="40" rx="16"/>
+      <path d="M492 545 L530 270 C534 250 552 236 576 238 L612 242 C628 246 632 260 628 280 L590 545 Z"/>
+      <path d="M545 545 C549 490 584 462 630 462 C676 462 711 490 715 545 Z"/>
+      <path d="M565 228 L505 210" fill="none" stroke-width="18"/>
+      <circle cx="616" cy="222" r="40"/>
     </g>
   </g>
 </svg>

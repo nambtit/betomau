@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Xylophone" data-vi="Đàn mộc cầm" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <polygon points="95,165 705,299 705,325 95,191"/>
-    <polygon points="95,519 705,385 705,411 95,545"/>
-    <rect x="118" y="150" width="66" height="410" rx="14"/>
-    <rect x="200" y="168" width="66" height="374" rx="14"/>
-    <rect x="282" y="186" width="66" height="338" rx="14"/>
-    <rect x="364" y="204" width="66" height="302" rx="14"/>
-    <rect x="446" y="222" width="66" height="266" rx="14"/>
-    <rect x="528" y="240" width="66" height="230" rx="14"/>
-    <rect x="610" y="258" width="66" height="194" rx="14"/>
+    <polygon points="60,150 740,288 740,330 60,192"/>
+    <polygon points="60,520 740,382 740,424 60,562"/>
+    <rect x="100" y="120" width="78" height="470" rx="18"/>
+    <rect x="184" y="140" width="78" height="430" rx="18"/>
+    <rect x="268" y="160" width="78" height="390" rx="18"/>
+    <rect x="352" y="180" width="78" height="350" rx="18"/>
+    <rect x="436" y="200" width="78" height="310" rx="18"/>
+    <rect x="520" y="220" width="78" height="270" rx="18"/>
+    <rect x="604" y="240" width="78" height="230" rx="18"/>
     <g fill="#222" stroke="none">
-      <circle cx="151" cy="190" r="9"/><circle cx="151" cy="520" r="9"/>
-      <circle cx="233" cy="208" r="9"/><circle cx="233" cy="502" r="9"/>
-      <circle cx="315" cy="226" r="9"/><circle cx="315" cy="484" r="9"/>
-      <circle cx="397" cy="244" r="9"/><circle cx="397" cy="466" r="9"/>
-      <circle cx="479" cy="262" r="9"/><circle cx="479" cy="448" r="9"/>
-      <circle cx="561" cy="280" r="9"/><circle cx="561" cy="430" r="9"/>
-      <circle cx="643" cy="298" r="9"/><circle cx="643" cy="412" r="9"/>
+      <circle cx="139" cy="175" r="10"/><circle cx="139" cy="535" r="10"/>
+      <circle cx="223" cy="192" r="10"/><circle cx="223" cy="518" r="10"/>
+      <circle cx="307" cy="209" r="10"/><circle cx="307" cy="501" r="10"/>
+      <circle cx="391" cy="226" r="10"/><circle cx="391" cy="484" r="10"/>
+      <circle cx="475" cy="243" r="10"/><circle cx="475" cy="467" r="10"/>
+      <circle cx="559" cy="260" r="10"/><circle cx="559" cy="450" r="10"/>
+      <circle cx="643" cy="277" r="10"/><circle cx="643" cy="433" r="10"/>
     </g>
-    <rect x="152" y="669" width="206" height="22" rx="11" transform="rotate(-36.3 255 680)"/>
-    <circle cx="345" cy="612" r="32"/>
-    <rect x="442" y="669" width="206" height="22" rx="11" transform="rotate(36.3 545 680)"/>
-    <circle cx="455" cy="612" r="32"/>
+    <rect x="130" y="676" width="210" height="30" rx="15" transform="rotate(-32 240 691)"/>
+    <circle cx="340" cy="628" r="40"/>
+    <rect x="460" y="676" width="210" height="30" rx="15" transform="rotate(32 560 691)"/>
+    <circle cx="460" cy="628" r="40"/>
   </g>
 </svg>

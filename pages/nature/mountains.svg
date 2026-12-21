@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mountains" data-vi="Núi" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M640 80 L640 60 M640 240 L640 260 M560 160 L540 160 M720 160 L740 160 M583 103 L569 89 M697 103 L711 89 M583 217 L569 231 M697 217 L711 231" fill="none" stroke-width="10"/>
-    <circle cx="640" cy="160" r="55"/>
-    <path d="M92.3 239.8 C62.5 239.8 57.3 199.5 87 192.5 C81.8 157.5 122 138.3 144.8 155.8 C157 117.3 211.3 113.8 221.8 152.3 C251.5 140 279.5 169.8 262 197.8 C288.3 206.5 283 241.5 251.5 241.5 Z"/>
+    <g transform="translate(0 -40)">
     <path d="M180 660 L400 170 L620 660 Z"/>
     <path d="M340 300 L400 170 L460 300 Q440 325 420 302 Q400 330 380 302 Q360 325 340 300 Z"/>
     <path d="M60 660 L250 320 L440 660 Z"/>
@@ -16,5 +14,6 @@
     <rect x="648" y="665" width="24" height="45" rx="4"/>
     <path d="M600 675 L660 585 L720 675 Q660 685 600 675 Z"/>
     <path d="M615 620 L660 540 L705 620 Q660 630 615 620 Z"/>
+  </g>
   </g>
 </svg>

@@ -1,15 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Diplodocus" data-vi="Khủng long đuôi dài" data-level="1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Diplodocus" data-vi="Khủng long đuôi roi" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M240 430 C170 420 110 440 60 500 C55 512 68 518 80 510 C125 480 185 490 240 520 Z"/>
-    <rect x="285" y="500" width="70" height="170" rx="30"/>
-    <rect x="455" y="500" width="70" height="170" rx="30"/>
-    <path d="M480 410 C540 360 600 300 630 230 L700 262 C670 335 610 425 545 485 Z"/>
-    <ellipse cx="380" cy="470" rx="175" ry="105"/>
-    <rect x="235" y="520" width="80" height="185" rx="34"/>
-    <rect x="410" y="520" width="80" height="185" rx="34"/>
-    <ellipse cx="675" cy="228" rx="75" ry="48" transform="rotate(-12 675 228)"/>
-    <circle cx="672" cy="212" r="17" fill="#222"/>
-    <circle cx="678" cy="206" r="5.5" stroke="none"/>
-    <path d="M690 250 Q715 255 738 232" fill="none" stroke-width="9"/>
+    <path d="M318 500 L322 652 C323 670 330 676 348 676 L370 676 C388 676 395 670 396 652 L400 500 Z"/>
+    <path d="M486 490 L490 652 C491 670 498 676 516 676 L538 676 C556 676 563 670 564 652 L568 490 Z"/>
+    <path d="M347 676 L347 662 M370 676 L370 662" fill="none" stroke-width="9"/>
+    <path d="M515 676 L515 662 M538 676 L538 662" fill="none" stroke-width="9"/>
+    <path d="M262 510 L266 666 C267 684 274 690 292 690 L318 690 C336 690 343 684 344 666 L348 510 Z"/>
+    <path d="M428 500 L432 666 C433 684 440 690 458 690 L484 690 C502 690 509 684 510 666 L514 500 Z"/>
+    <path d="M292 690 L292 676 M317 690 L317 676" fill="none" stroke-width="9"/>
+    <path d="M458 690 L458 676 M483 690 L483 676" fill="none" stroke-width="9"/>
+    <path d="M650 300 C580 300 520 330 480 365 C420 325 300 330 240 382 C175 420 110 425 50 398 C38 404 42 422 56 428 C130 458 200 472 250 505 C300 578 465 578 530 520 C570 480 610 395 672 350 Z"/>
+    <path d="M636 318 C632 278 670 260 706 262 C746 266 766 292 762 318 C758 346 726 352 696 350 C660 348 638 344 636 318 Z"/>
+    <circle cx="694" cy="302" r="18" fill="#222"/>
+    <circle cx="700" cy="296" r="6" stroke="none"/>
+    <path d="M712 334 Q734 338 750 324" fill="none" stroke-width="8"/>
   </g>
 </svg>

@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Tractor" data-vi="Máy cày" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <g transform="translate(0,-35)">
-      <rect x="565" y="320" width="28" height="90" rx="8"/>
-      <path d="M215 440 L235 240 L420 240 L435 440 Z"/>
-      <rect x="185" y="210" width="270" height="34" rx="12"/>
-      <path d="M262 272 L395 272 L405 410 L250 410 Z"/>
-      <rect x="380" y="400" width="300" height="135" rx="22"/>
-      <circle cx="250" cy="520" r="140"/>
-      <circle cx="250" cy="520" r="55"/>
-      <circle cx="605" cy="580" r="80"/>
-      <circle cx="605" cy="580" r="30"/>
+    <g transform="translate(0,-28)">
+      <rect x="578" y="268" width="34" height="130" rx="12"/>
+      <path d="M200 450 L222 212 L180 212 C170 212 164 206 164 196 L164 186 C164 176 170 170 180 170 L462 170 C472 170 478 176 478 186 L478 196 C478 206 472 212 462 212 L420 212 L440 450 Z"/>
+      <path d="M258 248 L388 248 L402 400 L246 400 Z"/>
+      <rect x="400" y="380" width="300" height="165" rx="26"/>
+      <path d="M640 420 L640 470 M672 420 L672 470" fill="none" stroke-width="10"/>
+      <circle cx="262" cy="545" r="150"/>
+      <circle cx="262" cy="545" r="58"/>
+      <circle cx="600" cy="595" r="98"/>
+      <circle cx="600" cy="595" r="38"/>
     </g>
   </g>
 </svg>

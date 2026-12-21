@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Puppy" data-vi="Chó con" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
     <path d="M540 640 C630 630 680 570 672 500 C668 466 630 466 630 500 C630 550 600 590 540 596 Z"/>
-    <path d="M250 710 C230 570 280 480 400 480 C520 480 570 570 550 710 Z"/>
-    <ellipse cx="330" cy="708" rx="60" ry="34"/>
-    <ellipse cx="470" cy="708" rx="60" ry="34"/>
+    <path d="M250 706 C230 570 280 480 400 480 C520 480 570 570 550 706 C556 732 530 740 474 740 C434 740 410 734 400 718 C390 734 366 740 326 740 C270 740 244 732 250 706 Z"/>
+    <path d="M306 740 L308 720 M346 740 L344 720 M454 740 L456 720 M494 740 L492 720" fill="none" stroke-width="8"/>
     <ellipse cx="400" cy="320" rx="190" ry="170"/>
     <path d="M433 152.6 A190 170 0 0 1 578.5 261.9 C566 320 530 358 486 360 C432 360 404 270 433 152.6 Z"/>
     <path d="M238 196 C170 196 128 282 138 384 C146 446 200 456 230 414 C252 372 262 284 256 222 Z"/>
@@ -13,7 +12,7 @@
     <path d="M400 386 L400 404 M362 408 Q382 428 400 404 Q418 428 438 408" fill="none" stroke-width="9"/>
     <circle cx="330" cy="296" r="30" fill="#222"/>
     <circle cx="470" cy="296" r="30" fill="#222"/>
-    <circle cx="340" cy="284" r="10" stroke="none"/>
-    <circle cx="480" cy="284" r="10" stroke="none"/>
+    <circle cx="339" cy="287" r="7" stroke="none"/>
+    <circle cx="479" cy="287" r="7" stroke="none"/>
   </g>
 </svg>

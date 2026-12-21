@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Year of the Pig" data-vi="Tuổi Hợi - Con lợn" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M506 640 C560 650 580 620 560 600 C540 584 520 606 540 618 C560 628 590 610 600 590" fill="none" stroke-width="10"/>
+    <path d="M324 430 C252 490 232 640 296 692 L504 692 C568 640 548 490 476 430 Z"/>
+    <ellipse cx="400" cy="594" rx="86" ry="78"/>
+    <ellipse cx="318" cy="560" rx="34" ry="56" transform="rotate(-24 318 560)"/>
+    <ellipse cx="482" cy="560" rx="34" ry="56" transform="rotate(24 482 560)"/>
+    <ellipse cx="326" cy="696" rx="64" ry="34"/>
+    <ellipse cx="474" cy="696" rx="64" ry="34"/>
+    <path d="M268 232 C230 216 196 180 196 140 C240 136 300 160 330 200 Z"/>
+    <path d="M532 232 C570 216 604 180 604 140 C560 136 500 160 470 200 Z"/>
+    <path d="M262 196 C250 186 238 172 236 160 C258 162 280 172 296 186" fill="none" stroke-width="9"/>
+    <path d="M538 196 C550 186 562 172 564 160 C542 162 520 172 504 186" fill="none" stroke-width="9"/>
+    <ellipse cx="400" cy="330" rx="170" ry="144"/>
+    <ellipse cx="400" cy="390" rx="74" ry="52"/>
+    <ellipse cx="376" cy="390" rx="13" ry="19" fill="#222"/>
+    <ellipse cx="424" cy="390" rx="13" ry="19" fill="#222"/>
+    <circle cx="334" cy="304" r="25" fill="#222"/>
+    <circle cx="466" cy="304" r="25" fill="#222"/>
+    <circle cx="342" cy="295" r="8.5" stroke="none"/>
+    <circle cx="474" cy="295" r="8.5" stroke="none"/>
+    <path d="M380 458 Q400 468 420 458" fill="none" stroke-width="9"/>
+  </g>
+</svg>

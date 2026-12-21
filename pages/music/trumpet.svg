@@ -1,19 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Trumpet" data-vi="Kèn trumpet" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M240 400 V495 Q240 545 290 545 H480 Q530 545 530 495 V400 H500 V495 Q500 515 480 515 H290 Q270 515 270 495 V400 Z"/>
-    <rect x="128" y="378" width="44" height="24" rx="6"/>
-    <path d="M95 352 C118 352 130 372 134 380 V400 C130 408 118 428 95 428 Z"/>
-    <rect x="165" y="370" width="360" height="40" rx="8"/>
-    <path d="M510 368 C590 360 640 300 680 250 L680 530 C640 480 590 420 510 412 Z"/>
-    <ellipse cx="680" cy="390" rx="30" ry="140"/>
-    <rect x="313" y="262" width="20" height="42"/>
-    <rect x="373" y="262" width="20" height="42"/>
-    <rect x="433" y="262" width="20" height="42"/>
-    <rect x="296" y="238" width="54" height="28" rx="12"/>
-    <rect x="356" y="238" width="54" height="28" rx="12"/>
-    <rect x="416" y="238" width="54" height="28" rx="12"/>
-    <rect x="300" y="300" width="46" height="178" rx="8"/>
-    <rect x="360" y="300" width="46" height="178" rx="8"/>
-    <rect x="420" y="300" width="46" height="178" rx="8"/>
+    <path d="M230 400 V520 Q230 580 290 580 H470 Q530 580 530 520 V400 H494 V520 Q494 544 470 544 H290 Q266 544 266 520 V400 Z"/>
+    <path d="M60 342 C88 342 104 366 110 378 L160 382 V418 L110 422 C104 434 88 458 60 458 Z"/>
+    <rect x="155" y="374" width="380" height="52" rx="10"/>
+    <path d="M515 372 C600 362 650 296 690 236 L690 564 C650 504 600 438 515 428 Z"/>
+    <ellipse cx="690" cy="400" rx="40" ry="164"/>
+    <rect x="286" y="290" width="64" height="210" rx="10"/>
+    <rect x="350" y="290" width="64" height="210" rx="10"/>
+    <rect x="414" y="290" width="64" height="210" rx="10"/>
+    <rect x="290" y="226" width="56" height="52" rx="16"/>
+    <rect x="354" y="226" width="56" height="52" rx="16"/>
+    <rect x="418" y="226" width="56" height="52" rx="16"/>
+    <path d="M318 278 V290 M382 278 V290 M446 278 V290" fill="none" stroke-width="16"/>
   </g>
 </svg>

@@ -1,12 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Monkey with a Banana" data-vi="Khỉ ăn chuối" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M700 44 C690 100 710 150 700 196" fill="none" stroke-width="10"/>
-    <path d="M698 100 C660 90 640 110 630 140 C664 146 690 130 698 100 Z"/>
-    <path d="M702 150 C740 140 758 160 752 190 C722 190 704 176 702 150 Z"/>
-    <path d="M110 44 C122 100 104 150 116 220" fill="none" stroke-width="10"/>
-    <path d="M112 96 C146 86 168 104 176 134 C142 140 118 126 112 96 Z"/>
-    <path d="M108 150 C72 140 52 160 56 190 C88 190 106 176 108 150 Z"/>
-    <path d="M114 196 C146 190 166 210 170 238 C138 242 118 228 114 196 Z"/>
     <path d="M48 700 C250 686 550 686 752 698 L752 742 C550 732 250 732 48 744 Z"/>
     <path d="M120 716 L200 714 M330 712 L440 712 M560 716 L660 718" fill="none" stroke-width="8"/>
     <path d="M700 700 C690 660 702 626 734 610 C746 648 734 680 700 700 Z"/>

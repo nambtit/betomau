@@ -7,7 +7,7 @@
     <path d="M445 470 C435 520 405 560 372 582 C445 585 495 545 515 482 Z"/>
     <path d="M470 335 C455 360 455 385 470 405 M505 330 C490 355 490 380 505 400 M540 328 C525 352 525 377 540 396" fill="none" stroke-width="9"/>
     <circle cx="612" cy="338" r="24" fill="#222"/>
-    <circle cx="620.4" cy="329.6" r="8.6" stroke="none"/>
+    <circle cx="620.4" cy="329.6" r="7.5" stroke="none"/>
     <path d="M570 398 Q620 432 676 400" fill="none" stroke-width="10"/>
   </g>
 </svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mosquito Net" data-vi="Cái màn" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M140 220 L120 90 M660 220 L680 90 M220 170 L210 70 M720 170 L730 70" fill="none" stroke-width="8"/>
+    <rect x="170" y="420" width="150" height="80" rx="34"/>
+    <path d="M330 440 C400 420 560 420 640 440 L650 520 L320 520 Z"/>
+    <path d="M400 440 L410 520 M500 436 L506 520" fill="none" stroke-width="8"/>
+    <rect x="100" y="510" width="600" height="80" rx="14"/>
+    <rect x="120" y="590" width="40" height="110" rx="10"/>
+    <rect x="640" y="590" width="40" height="110" rx="10"/>
+    <path d="M140 220 L660 220 L720 170 L220 170 Z" fill="none"/>
+    <path d="M140 220 C130 320 136 420 120 510 M660 220 C670 320 664 420 680 510 M720 170 C726 300 716 400 700 510" fill="none"/>
+    <path d="M260 240 Q250 300 262 380 M400 240 Q390 300 402 380 M540 240 Q530 300 542 380" fill="none" stroke-width="8"/>
+  </g>
+</svg>

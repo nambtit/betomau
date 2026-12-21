@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
-# Publishes the site to GitHub Pages: checks the working tree, rebuilds and validates the generated files
-# when the tools are installed, makes the repository public if it is private (after asking), pushes the
-# branch, turns Pages on for the repository root and waits until the live site answers.
+# Publishes the site to GitHub Pages: checks the working tree, rebuilds and validates the generated files,
+# runs the browser tests (Chromium, Firefox and WebKit, desktop and mobile), makes the repository public if
+# it is private (after asking), pushes the branch, turns Pages on for the repository root and waits until
+# the live site answers. Any failed check stops the script before anything is pushed.
 # Usage: ./publish.sh            (run from anywhere; it works on the repository the script lives in)
-# Needs: git, gh (logged in), curl. Node and `npm --prefix tools install` are optional, for the rebuild check.
+# Needs: git, gh (logged in), curl, node, and the tools installed once:
+#   npm --prefix tools install && npm --prefix tools run test:install
 set -euo pipefail
 
 REPO="nambtit/betomau"
@@ -18,6 +20,9 @@ step "Checking tools and login"
 command -v git >/dev/null || fail "git is not installed"
 command -v gh >/dev/null || fail "GitHub CLI (gh) is not installed"
 command -v curl >/dev/null || fail "curl is not installed"
+command -v node >/dev/null || fail "node is not installed"
+[ -d "$ROOT/tools/node_modules/@playwright/test" ] \
+  || fail "tools are not installed; run: npm --prefix tools install && npm --prefix tools run test:install"
 gh auth status >/dev/null 2>&1 || fail "gh is not logged in; run: gh auth login"
 
 step "Checking the repository"
@@ -30,15 +35,15 @@ case "$remote_url" in
   *) fail "origin is '$remote_url', expected $REPO" ;;
 esac
 
-if command -v node >/dev/null && [ -d "$ROOT/tools/node_modules" ]; then
-  step "Validating pages and rebuilding generated files"
-  node "$ROOT/tools/validate.mjs" | tail -1
-  npm --prefix "$ROOT/tools" run --silent build
-  [ -z "$(git -C "$ROOT" status --porcelain)" ] \
-    || fail "the build changed generated files; review and commit them, then run again"
-else
-  step "Skipping rebuild check (run 'npm --prefix tools install' to enable it)"
-fi
+step "Validating pages and rebuilding generated files"
+node "$ROOT/tools/validate.mjs" | tail -1
+npm --prefix "$ROOT/tools" run --silent build
+[ -z "$(git -C "$ROOT" status --porcelain)" ] \
+  || fail "the build changed generated files; review and commit them, then run again"
+
+step "Running browser tests (Chrome, Firefox, Safari engines; desktop and mobile)"
+npm --prefix "$ROOT/tools" test \
+  || fail "browser tests failed; nothing was published. Report: npx --prefix tools playwright show-report tools/playwright-report"
 
 step "Checking repository visibility"
 visibility="$(gh repo view "$REPO" --json visibility --jq .visibility)"

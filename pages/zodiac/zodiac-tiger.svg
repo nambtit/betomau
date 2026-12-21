@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Year of the Tiger" data-vi="Tuổi Dần - Con hổ" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M500 664 C610 690 690 640 676 540 C670 490 640 460 616 470 C596 480 610 500 622 520 C640 570 620 640 500 620 Z"/>
+    <path d="M668 600 L626 586 M676 548 L632 546 M650 488 L622 506" fill="none" stroke-width="10"/>
+    <path d="M324 430 C252 490 232 640 296 692 L504 692 C568 640 548 490 476 430 Z"/>
+    <path d="M262 560 Q300 566 318 586 Q290 594 256 590 Z"/>
+    <path d="M538 560 Q500 566 482 586 Q510 594 544 590 Z"/>
+    <ellipse cx="400" cy="594" rx="86" ry="78"/>
+    <ellipse cx="318" cy="560" rx="34" ry="56" transform="rotate(-24 318 560)"/>
+    <ellipse cx="482" cy="560" rx="34" ry="56" transform="rotate(24 482 560)"/>
+    <ellipse cx="326" cy="696" rx="64" ry="34"/>
+    <ellipse cx="474" cy="696" rx="64" ry="34"/>
+    <circle cx="268" cy="206" r="60"/>
+    <circle cx="532" cy="206" r="60"/>
+    <circle cx="270" cy="210" r="30" stroke-width="10"/>
+    <circle cx="530" cy="210" r="30" stroke-width="10"/>
+    <ellipse cx="400" cy="330" rx="170" ry="145"/>
+    <path d="M372 188 Q400 250 428 188 Z"/>
+    <path d="M232 306 Q282 316 300 344 Q262 346 230 336 Z"/>
+    <path d="M568 306 Q518 316 500 344 Q538 346 570 336 Z"/>
+    <path d="M238 376 Q282 382 298 404 Q264 406 240 400 Z"/>
+    <path d="M562 376 Q518 382 502 404 Q536 406 560 400 Z"/>
+    <ellipse cx="368" cy="404" rx="44" ry="34"/>
+    <ellipse cx="432" cy="404" rx="44" ry="34"/>
+    <path d="M380 370 Q400 362 420 370 Q416 388 400 394 Q384 388 380 370 Z" fill="#222" stroke-width="8"/>
+    <circle cx="338" cy="312" r="25" fill="#222"/>
+    <circle cx="462" cy="312" r="25" fill="#222"/>
+    <circle cx="346" cy="303" r="8.5" stroke="none"/>
+    <circle cx="470" cy="303" r="8.5" stroke="none"/>
+  </g>
+</svg>

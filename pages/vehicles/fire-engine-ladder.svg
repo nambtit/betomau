@@ -1,35 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Fire Ladder Truck" data-vi="Xe thang cứu hỏa" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M110 150 C80 150 78 112 108 108 C114 78 158 72 170 98 C186 78 226 88 220 118 C246 122 244 150 218 150 Z"/>
-    <rect x="600" y="90" width="155" height="565"/>
-    <rect x="625" y="120" width="48" height="56" rx="6"/>
-    <rect x="690" y="120" width="48" height="56" rx="6"/>
-    <rect x="625" y="200" width="48" height="56" rx="6"/>
-    <rect x="690" y="200" width="48" height="56" rx="6"/>
-    <rect x="625" y="280" width="48" height="56" rx="6"/>
-    <rect x="690" y="280" width="48" height="56" rx="6"/>
-    <rect x="625" y="360" width="48" height="56" rx="6"/>
-    <rect x="690" y="360" width="48" height="56" rx="6"/>
-    <path d="M40 655 L760 655" fill="none" stroke-width="10"/>
-    <rect x="140" y="470" width="420" height="120" rx="14"/>
-    <rect x="165" y="495" width="150" height="70" rx="8"/>
-    <rect x="335" y="495" width="150" height="70" rx="8"/>
-    <rect x="300" y="428" width="110" height="46" rx="10"/>
-    <g transform="rotate(-40 355 445)">
-      <rect x="355" y="420" width="330" height="50" rx="8"/>
-      <path d="M400 420 L400 470 M445 420 L445 470 M490 420 L490 470 M535 420 L535 470 M580 420 L580 470 M625 420 L625 470" fill="none" stroke-width="8"/>
+    <rect x="575" y="70" width="180" height="610"/>
+    <rect x="603" y="105" width="56" height="74" rx="8"/>
+    <rect x="672" y="105" width="56" height="74" rx="8"/>
+    <rect x="603" y="215" width="56" height="74" rx="8"/>
+    <rect x="672" y="215" width="56" height="74" rx="8"/>
+    <rect x="603" y="325" width="56" height="74" rx="8"/>
+    <rect x="672" y="325" width="56" height="74" rx="8"/>
+    <rect x="620" y="560" width="90" height="120" rx="6"/>
+    <g transform="rotate(-42 290 440)">
+      <rect x="290" y="412" width="410" height="56" rx="10"/>
+      <path d="M358 412 L358 468 M426 412 L426 468 M494 412 L494 468 M562 412 L562 468 M630 412 L630 468" fill="none" stroke-width="9"/>
     </g>
-    <circle cx="355" cy="445" r="20"/>
-    <rect x="545" y="200" width="82" height="60" rx="8"/>
-    <path d="M575 420 C575 392 613 392 613 420 Z"/>
-    <path d="M540 420 L630 420 C655 420 670 432 680 455 L712 520 C720 532 724 545 724 560 L724 590 C724 602 715 610 703 610 L540 610 Z"/>
-    <path d="M565 442 L625 442 C638 442 646 450 652 465 L675 520 L565 520 Z"/>
-    <path d="M724 540 L706 540 C698 540 694 546 694 553 L694 563 C694 571 699 575 707 575 L724 575 Z" stroke-width="9"/>
-    <circle cx="230" cy="600" r="55"/>
-    <circle cx="230" cy="600" r="21"/>
-    <circle cx="390" cy="600" r="55"/>
-    <circle cx="390" cy="600" r="21"/>
-    <circle cx="645" cy="600" r="55"/>
-    <circle cx="645" cy="600" r="21"/>
+    <path d="M440 400 C440 362 490 362 490 400 Z"/>
+    <rect x="50" y="460" width="360" height="160" rx="18"/>
+    <rect x="80" y="490" width="140" height="80" rx="10"/>
+    <path d="M395 400 L470 400 C495 400 508 412 520 438 L548 500 C556 512 560 525 560 540 L560 605 C560 615 552 620 542 620 L395 620 Z"/>
+    <path d="M420 425 L466 425 C480 425 488 432 494 446 L516 500 L420 500 Z"/>
+    <rect x="235" y="420" width="120" height="48" rx="12"/>
+    <circle cx="290" cy="440" r="26"/>
+    <circle cx="150" cy="620" r="60"/>
+    <circle cx="150" cy="620" r="22" fill="#222"/>
+    <circle cx="300" cy="620" r="60"/>
+    <circle cx="300" cy="620" r="22" fill="#222"/>
+    <circle cx="480" cy="620" r="60"/>
+    <circle cx="480" cy="620" r="22" fill="#222"/>
   </g>
 </svg>

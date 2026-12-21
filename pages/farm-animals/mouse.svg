@@ -9,12 +9,12 @@
     <circle cx="236" cy="196" r="58" stroke-width="9"/>
     <circle cx="564" cy="196" r="58" stroke-width="9"/>
     <ellipse cx="400" cy="320" rx="172" ry="150"/>
-    <ellipse cx="400" cy="372" rx="30" ry="24"/>
+    <ellipse cx="400" cy="372" rx="30" ry="24" fill="#222"/>
     <path d="M400 396 L400 412 M372 414 Q400 436 428 414" fill="none" stroke-width="9"/>
     <path d="M300 370 L200 350 M300 394 L204 410 M500 370 L600 350 M500 394 L596 410" fill="none" stroke-width="8"/>
     <circle cx="336" cy="300" r="28" fill="#222"/>
     <circle cx="464" cy="300" r="28" fill="#222"/>
-    <circle cx="346" cy="289" r="10" stroke="none"/>
-    <circle cx="474" cy="289" r="10" stroke="none"/>
+    <circle cx="346" cy="289" r="7" stroke="none"/>
+    <circle cx="474" cy="289" r="7" stroke="none"/>
   </g>
 </svg>

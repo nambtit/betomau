@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Vegetable Garden" data-vi="Vườn rau" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="140" cy="140" r="48"/>
-    <path d="M206 140 L232 140 M187 187 L205 205 M140 206 L140 232 M93 187 L75 205 M74 140 L48 140 M93 93 L75 75 M140 74 L140 48 M187 93 L205 75" fill="none" stroke-width="10"/>
-    <path d="M530 170 C510 170 496 154 500 136 C504 116 526 108 542 114 C550 88 580 76 604 88 C620 72 654 76 664 100 C690 100 706 120 700 142 C696 160 680 170 664 170 Z"/>
+  <g transform="translate(0 -60)">
     <rect x="56" y="300" width="688" height="32" rx="10"/>
     <rect x="56" y="390" width="688" height="32" rx="10"/>
     <path d="M56 470 L56 270 L80 242 L104 270 L104 470 Z"/>
@@ -41,5 +39,6 @@
     </g>
     <path d="M50 570 C120 540 200 550 260 562 C340 576 420 544 500 550 C580 556 660 540 750 566 L750 730 L50 730 Z"/>
     <path d="M130 650 C150 640 174 640 194 650 M330 630 C350 620 374 620 394 630 M520 670 C540 660 564 660 584 670 M640 630 C656 622 676 622 692 630" fill="none" stroke-width="9"/>
+    </g>
   </g>
 </svg>

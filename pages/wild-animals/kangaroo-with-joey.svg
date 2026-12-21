@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Kangaroo and Joey" data-vi="Chuột túi và con" data-level="3">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Kangaroo and Joey" data-vi="Chuột túi và con" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="140" cy="140" r="48"/>
-    <path d="M140 68 L140 48 M140 212 L140 232 M68 140 L48 140 M212 140 L232 140 M89 89 L75 75 M191 89 L205 75 M89 191 L75 205 M191 191 L205 205" fill="none" stroke-width="9"/>
-    <path d="M560 170 C560 140 590 125 615 138 C625 112 668 108 682 135 C710 128 735 148 725 172 Z"/>
     <path d="M60 640 C160 600 240 610 320 640 M560 620 C620 600 690 600 740 625" fill="none" stroke-width="9"/>
     <path d="M60 712 L740 712" fill="none" stroke-width="10"/>
     <path d="M90 712 L82 690 M102 712 L104 684 M114 712 L124 692 M610 712 L602 690 M622 712 L624 684 M634 712 L644 692" fill="none" stroke-width="8"/>

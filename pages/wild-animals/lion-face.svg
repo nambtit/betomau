@@ -6,14 +6,14 @@
     <circle cx="262" cy="242" r="28" stroke-width="9"/>
     <circle cx="538" cy="242" r="28" stroke-width="9"/>
     <circle cx="400" cy="425" r="190"/>
-    <ellipse cx="400" cy="552" rx="44" ry="32"/>
     <ellipse cx="360" cy="505" rx="56" ry="44"/>
     <ellipse cx="440" cy="505" rx="56" ry="44"/>
+    <path d="M376 540 Q400 560 424 540" fill="none" stroke-width="9"/>
     <path d="M368 458 Q400 448 432 458 Q430 482 400 492 Q370 482 368 458 Z" fill="#222" stroke-width="8"/>
     <circle cx="325" cy="395" r="31" fill="#222"/>
     <circle cx="475" cy="395" r="31" fill="#222"/>
-    <circle cx="336" cy="384" r="11" stroke="none"/>
-    <circle cx="486" cy="384" r="11" stroke="none"/>
+    <circle cx="335" cy="386" r="7" stroke="none"/>
+    <circle cx="485" cy="386" r="7" stroke="none"/>
     <circle cx="345" cy="510" r="6" fill="#222" stroke="none"/>
     <circle cx="368" cy="528" r="6" fill="#222" stroke="none"/>
     <circle cx="455" cy="510" r="6" fill="#222" stroke="none"/>

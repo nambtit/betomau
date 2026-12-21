@@ -9,8 +9,8 @@
     <path d="M378 420 Q385 400 400 396" fill="none" stroke-width="8"/>
     <circle cx="295" cy="400" r="26" fill="#222"/>
     <circle cx="505" cy="400" r="26" fill="#222"/>
-    <circle cx="304" cy="391" r="9" stroke="none"/>
-    <circle cx="514" cy="391" r="9" stroke="none"/>
+    <circle cx="304" cy="391" r="7" stroke="none"/>
+    <circle cx="514" cy="391" r="7" stroke="none"/>
     <path d="M365 568 Q400 592 435 568" fill="none" stroke-width="9"/>
   </g>
 </svg>

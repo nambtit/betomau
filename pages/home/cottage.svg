@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cottage" data-vi="Ngôi nhà nhỏ" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="125" cy="140" r="48"/>
-    <path d="M125 62 L125 76 M125 204 L125 218 M47 140 L61 140 M189 140 L203 140 M70 85 L80 95 M170 185 L180 195 M180 85 L170 95 M70 195 L80 185" fill="none" stroke-width="9"/>
     <ellipse cx="485" cy="142" rx="32" ry="24"/>
     <ellipse cx="538" cy="110" rx="40" ry="30"/>
     <ellipse cx="605" cy="92" rx="48" ry="34"/>

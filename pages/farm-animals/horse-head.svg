@@ -10,6 +10,6 @@
     <path d="M200 490 Q230 496 258 484" fill="none" stroke-width="9"/>
     <path d="M470 166 C440 168 410 184 394 206 C414 206 426 216 442 206 C452 196 466 192 482 186 Z"/>
     <circle cx="410" cy="290" r="27" fill="#222"/>
-    <circle cx="419" cy="280" r="9" stroke="none"/>
+    <circle cx="419" cy="280" r="7" stroke="none"/>
   </g>
 </svg>

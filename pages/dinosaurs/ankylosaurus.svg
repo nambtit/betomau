@@ -1,24 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Ankylosaurus" data-vi="Khủng long giáp" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M190 480 C140 470 115 445 100 415 L130 398 C142 428 162 448 200 455 Z"/>
-    <ellipse cx="95" cy="395" rx="48" ry="40"/>
-    <rect x="255" y="520" width="75" height="140" rx="32"/>
-    <rect x="480" y="520" width="75" height="140" rx="32"/>
-    <ellipse cx="400" cy="520" rx="250" ry="70"/>
-    <path d="M160 470 L130 500 L175 500 Z M640 470 L670 500 L625 500 Z"/>
-    <rect x="210" y="540" width="80" height="150" rx="34"/>
-    <rect x="430" y="540" width="80" height="150" rx="34"/>
-    <path d="M155 505 C150 360 290 290 400 290 C510 290 650 360 645 505 Z"/>
-    <path d="M270 330 L255 285 L300 315 Z M400 290 L400 245 L430 292 Z M530 330 L545 285 L500 315 Z" stroke-width="10"/>
-    <circle cx="400" cy="370" r="45"/>
-    <circle cx="290" cy="410" r="42"/>
-    <circle cx="510" cy="410" r="42"/>
-    <circle cx="215" cy="470" r="28"/>
-    <circle cx="585" cy="470" r="28"/>
-    <circle cx="400" cy="465" r="32"/>
-    <ellipse cx="690" cy="490" rx="72" ry="56"/>
-    <circle cx="700" cy="475" r="17" fill="#222"/>
-    <circle cx="706" cy="468" r="5.5" stroke="none"/>
-    <path d="M690 515 Q720 530 748 505" fill="none" stroke-width="9"/>
+    <path d="M176 490 C140 480 112 462 92 440 L76 468 C100 496 134 520 170 532 Z"/>
+    <ellipse cx="88" cy="440" rx="44" ry="38"/>
+    <path d="M178 446 L206 352 L254 424 Z"/>
+    <path d="M258 412 L294 320 L336 404 Z"/>
+    <path d="M360 404 L400 306 L440 404 Z"/>
+    <path d="M464 404 L506 320 L542 412 Z"/>
+    <path d="M546 424 L594 352 L622 446 Z"/>
+    <path d="M246 520 L250 662 C251 680 258 686 276 686 L300 686 C318 686 325 680 326 662 L330 520 Z"/>
+    <path d="M534 520 L538 662 C539 680 546 686 564 686 L588 686 C606 686 613 680 614 662 L618 520 Z"/>
+    <path d="M276 686 L276 672 M300 686 L300 672" fill="none" stroke-width="9"/>
+    <path d="M564 686 L564 672 M588 686 L588 672" fill="none" stroke-width="9"/>
+    <path d="M190 520 L194 676 C195 694 202 700 220 700 L248 700 C266 700 273 694 274 676 L278 520 Z"/>
+    <path d="M478 520 L482 676 C483 694 490 700 508 700 L536 700 C554 700 561 694 562 676 L566 520 Z"/>
+    <path d="M221 700 L221 686 M246 700 L246 686" fill="none" stroke-width="9"/>
+    <path d="M509 700 L509 686 M534 700 L534 686" fill="none" stroke-width="9"/>
+    <path d="M150 520 C150 420 270 380 400 380 C530 380 650 420 650 520 C650 560 600 578 560 578 L240 578 C190 578 150 560 150 520 Z"/>
+    <path d="M151 500 C250 468 550 468 649 500" fill="none"/>
+    <path d="M300 480 L300 389 M400 477 L400 380 M500 480 L500 389" fill="none"/>
+    <path d="M620 500 C625 460 665 445 705 452 C745 460 765 490 757 520 C750 548 712 556 680 552 C640 548 618 535 620 500 Z"/>
+    <circle cx="688" cy="494" r="20" fill="#222"/>
+    <circle cx="695" cy="487" r="7" stroke="none"/>
+    <path d="M706 532 Q730 538 748 522" fill="none" stroke-width="9"/>
   </g>
 </svg>

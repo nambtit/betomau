@@ -1,20 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Baby T-Rex" data-vi="Khủng long bạo chúa con" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M520 600 C620 640 700 600 735 525 C690 560 625 570 545 550 Z"/>
-    <path d="M325 128 L352 65 L390 115 Z M370 110 L400 50 L430 110 Z M410 115 L448 65 L475 128 Z"/>
-    <ellipse cx="400" cy="535" rx="170" ry="170"/>
-    <ellipse cx="400" cy="575" rx="105" ry="118"/>
-    <ellipse cx="310" cy="695" rx="82" ry="42"/>
-    <ellipse cx="490" cy="695" rx="82" ry="42"/>
-    <path d="M265 440 C232 458 225 500 245 512 C268 502 282 472 288 452 Z"/>
-    <path d="M535 440 C568 458 575 500 555 512 C532 502 518 472 512 452 Z"/>
-    <ellipse cx="400" cy="255" rx="205" ry="150"/>
-    <circle cx="325" cy="225" r="34" fill="#222"/>
-    <circle cx="475" cy="225" r="34" fill="#222"/>
-    <circle cx="336" cy="212" r="11" stroke="none"/>
-    <circle cx="486" cy="212" r="11" stroke="none"/>
-    <circle cx="378" cy="300" r="7" fill="#222"/>
-    <circle cx="422" cy="300" r="7" fill="#222"/>
-    <path d="M295 325 Q400 395 505 325" fill="none" stroke-width="10"/>
+    <path d="M345 560 C280 575 190 565 130 500 C118 487 128 472 144 480 C210 510 280 505 350 480 Z"/>
+    <path d="M362 600 L362 662 C362 688 372 700 392 700 L452 700 C478 700 480 668 456 664 L426 658 L424 600 Z"/>
+    <path d="M472 600 L472 662 C472 688 482 700 502 700 L562 700 C588 700 590 668 566 664 L536 658 L534 600 Z"/>
+    <path d="M436 700 L436 684 M546 700 L546 684" fill="none" stroke-width="9"/>
+    <path d="M440 370 C530 370 570 450 565 530 C560 610 510 650 440 650 C365 650 320 600 322 525 C324 440 360 370 440 370 Z"/>
+    <path d="M470 445 C515 445 535 500 530 550 C525 600 500 628 468 626 C438 624 425 590 428 540 C431 490 440 445 470 445 Z"/>
+    <path d="M545 468 C575 455 605 462 615 482 C622 498 606 508 594 498 C582 490 565 494 552 500 Z"/>
+    <path d="M318 290 C310 185 395 125 500 125 C615 125 690 180 698 262 C706 345 650 392 560 396 L440 400 C365 402 325 360 318 290 Z"/>
+    <path d="M555 318 Q625 345 682 300" fill="none" stroke-width="10"/>
+    <circle cx="515" cy="250" r="30" fill="#222"/>
+    <circle cx="525" cy="240" r="10" stroke="none"/>
+    <circle cx="668" cy="228" r="7" fill="#222"/>
   </g>
 </svg>

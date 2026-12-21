@@ -15,8 +15,8 @@
       <path d="M400 386 L400 404 M362 408 Q382 428 400 404 Q418 428 438 408" fill="none" stroke-width="11"/>
       <circle cx="330" cy="296" r="30" fill="#222"/>
       <circle cx="470" cy="296" r="30" fill="#222"/>
-      <circle cx="340" cy="284" r="10" stroke="none"/>
-      <circle cx="480" cy="284" r="10" stroke="none"/>
+      <circle cx="339" cy="286" r="8" stroke="none"/>
+      <circle cx="479" cy="286" r="8" stroke="none"/>
     </g>
     <circle cx="610" cy="612" r="110"/>
     <path d="M505.7 577 C570 602 650 602 714.3 577 A110 110 0 0 1 714.3 647 C650 672 570 672 505.7 647 A110 110 0 0 1 505.7 577 Z"/>

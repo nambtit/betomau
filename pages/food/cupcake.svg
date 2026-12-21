@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cupcake" data-vi="Bánh cupcake" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
     <path d="M210 470 L590 470 L538 712 C536 722 528 728 518 728 L282 728 C272 728 264 722 262 712 Z"/>
-    <path d="M273 480 L306 718 M336 480 L353 718 M400 480 L400 718 M464 480 L447 718 M527 480 L494 718" fill="none" stroke-width="9"/>
+    <path d="M290 540 L306 690 M342 540 L353 690 M400 540 L400 690 M458 540 L447 690 M510 540 L494 690" fill="none" stroke-width="9"/>
     <path d="M318 330 C300 270 350 240 400 190 C450 240 500 270 482 330 Z"/>
     <path d="M260 410 C215 410 215 318 280 318 L520 318 C585 318 585 410 540 410 Z"/>
     <path d="M200 492 C150 488 158 400 225 400 L575 400 C642 400 650 488 600 492 Q560 520 520 492 Q480 520 440 492 Q400 520 360 492 Q320 520 280 492 Q240 520 200 492 Z"/>

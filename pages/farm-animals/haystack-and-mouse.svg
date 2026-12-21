@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mouse And Haystack" data-vi="Chuột và đống rơm" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="120" cy="120" r="46"/>
-    <path d="M120 50 L120 34 M120 190 L120 206 M50 120 L34 120 M190 120 L206 120 M70 70 L58 58 M170 70 L182 58 M70 170 L58 182 M170 170 L182 182" fill="none" stroke-width="10"/>
     <path d="M100 700 C90 480 220 250 400 250 C580 250 700 480 690 700 Z"/>
     <path d="M92 700 C92 660 96 630 104 610 L130 640 L150 600 L180 640 L200 598 L230 640 L252 600 L280 642 L304 602 L330 642 L355 604 L380 644 L405 604 L430 644 L455 604 L480 642 L505 602 L530 642 L555 600 L580 640 L602 598 L628 640 L650 600 L676 636 L688 610 C696 630 698 660 698 700 Z"/>
     <path d="M370 250 L350 205 M400 250 L400 198 M430 250 L452 205" fill="none" stroke-width="10"/>
@@ -18,8 +16,8 @@
       <path d="M372 414 Q400 436 428 414" fill="none" stroke-width="15"/>
       <circle cx="336" cy="300" r="32" fill="#222"/>
       <circle cx="464" cy="300" r="32" fill="#222"/>
-      <circle cx="348" cy="287" r="12" stroke="none"/>
-      <circle cx="476" cy="287" r="12" stroke="none"/>
+      <circle cx="348" cy="287" r="7" stroke="none"/>
+      <circle cx="476" cy="287" r="7" stroke="none"/>
     </g>
     <path d="M60 700 L740 700" fill="none"/>
   </g>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Vietnamese Pancake" data-vi="Bánh xèo" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="470" rx="340" ry="250"/>
+    <path d="M540 330 Q632 331 699 245 Q591 253 540 330 Z"/>
+    <path d="M560 320 Q620 296 690 258" fill="none" stroke-width="8"/>
+    <g transform="rotate(-12 400 470)">
+    <path d="M250 474 C220 400 290 350 350 380 C310 400 300 440 312 474 Z"/>
+    <path d="M470 474 C460 404 520 360 580 386 C540 410 528 444 532 474 Z"/>
+    <path d="M370 474 Q376 420 392 380 M410 474 Q424 424 444 392 M200 474 Q196 440 180 412 M620 474 Q630 440 646 420" fill="none" stroke-width="8"/>
+    <path d="M150 470 L650 470 Q663 493 644 512 Q650 536 625 552 Q625 577 595 588 Q588 613 556 619 Q542 642 508 641 Q489 663 456 655 Q430 673 400 660 Q370 673 344 655 Q311 663 292 641 Q258 642 244 619 Q212 613 205 588 Q175 577 175 552 Q150 536 156 512 Q137 493 150 470 Z"/>
+    <path d="M190 474 L610 474" fill="none" stroke-width="8"/>
+    <circle cx="300" cy="540" r="9" fill="#222"/>
+    <circle cx="420" cy="590" r="9" fill="#222"/>
+    <circle cx="520" cy="530" r="9" fill="#222"/>
+    <circle cx="360" cy="620" r="9" fill="#222"/>
+    <path d="M230 530 Q260 520 280 540 M450 530 Q480 522 500 540 M540 590 Q560 580 580 594" fill="none" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

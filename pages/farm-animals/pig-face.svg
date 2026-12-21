@@ -12,8 +12,8 @@
     <ellipse cx="442" cy="508" rx="18" ry="30" fill="#222"/>
     <circle cx="300" cy="380" r="33" fill="#222"/>
     <circle cx="500" cy="380" r="33" fill="#222"/>
-    <circle cx="311" cy="368" r="11" stroke="none"/>
-    <circle cx="511" cy="368" r="11" stroke="none"/>
+    <circle cx="311" cy="368" r="7" stroke="none"/>
+    <circle cx="511" cy="368" r="7" stroke="none"/>
     <path d="M345 630 Q400 662 455 630" fill="none" stroke-width="10"/>
   </g>
 </svg>

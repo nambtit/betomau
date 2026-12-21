@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Tow Truck" data-vi="Xe cứu hộ" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <g transform="translate(0,-35)">
-      <path d="M590 302 C590 266 632 266 632 302 Z"/>
-      <rect x="170" y="440" width="390" height="80" rx="12"/>
-      <rect x="230" y="370" width="120" height="75" rx="12"/>
-      <g transform="rotate(-150 290 405)"><rect x="290" y="383" width="200" height="44" rx="22"/></g>
-      <circle cx="290" cy="405" r="20"/>
-      <circle cx="117" cy="305" r="20"/>
-      <path d="M117 325 L117 445 C117 486 162 486 162 452" fill="none" stroke-width="12"/>
-      <path d="M550 300 L640 300 C665 300 680 315 692 340 L720 420 C726 435 730 450 730 470 L730 520 C730 535 720 545 705 545 L550 545 Z"/>
-      <path d="M575 325 L635 325 C650 325 660 335 667 350 L690 420 L575 420 Z"/>
-      <path d="M585 460 L625 460" fill="none" stroke-width="10"/>
-      <path d="M730 455 L710 455 C700 455 696 462 696 470 L696 482 C696 492 702 496 712 496 L730 496 Z" stroke-width="10"/>
-      <circle cx="235" cy="545" r="72"/>
-      <circle cx="235" cy="545" r="28"/>
-      <circle cx="630" cy="545" r="72"/>
-      <circle cx="630" cy="545" r="28"/>
+    <g transform="translate(0,-20)">
+      <path d="M572 282 C572 236 628 236 628 282 Z"/>
+      <path d="M140 258 L140 470 C140 516 188 516 188 482" fill="none" stroke-width="12"/>
+      <g transform="rotate(-146 385 405)"><rect x="385" y="383" width="300" height="44" rx="22"/></g>
+      <circle cx="141" cy="240" r="28"/>
+      <rect x="300" y="370" width="170" height="85" rx="16"/>
+      <circle cx="385" cy="405" r="26"/>
+      <rect x="215" y="445" width="310" height="150" rx="18"/>
+      <path d="M510 280 L620 280 C652 280 670 298 686 332 L726 420 C736 434 742 452 742 478 L742 565 C742 585 728 595 708 595 L510 595 Z"/>
+      <path d="M545 315 L614 315 C632 315 643 327 654 350 L686 420 L545 420 Z"/>
+      <path d="M555 460 L600 460" fill="none" stroke-width="10"/>
+      <circle cx="712" cy="508" r="24"/>
+      <circle cx="320" cy="595" r="88"/>
+      <circle cx="320" cy="595" r="34"/>
+      <circle cx="620" cy="595" r="88"/>
+      <circle cx="620" cy="595" r="34"/>
     </g>
   </g>
 </svg>

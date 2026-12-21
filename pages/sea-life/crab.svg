@@ -16,9 +16,9 @@
     <circle cx="332" cy="240" r="42"/>
     <circle cx="468" cy="240" r="42"/>
     <circle cx="337" cy="245" r="22" fill="#222"/>
-    <circle cx="344.7" cy="237.3" r="7.9" stroke="none"/>
+    <circle cx="344.7" cy="237.3" r="7.5" stroke="none"/>
     <circle cx="473" cy="245" r="22" fill="#222"/>
-    <circle cx="480.7" cy="237.3" r="7.9" stroke="none"/>
+    <circle cx="480.7" cy="237.3" r="7.5" stroke="none"/>
     <path d="M335 500 Q400 555 465 500" fill="none" stroke-width="10"/>
   </g>
 </svg>

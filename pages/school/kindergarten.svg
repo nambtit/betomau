@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Kindergarten" data-vi="Trường mầm non" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="100" cy="100" r="38"/>
+    <path d="M154 100 L174 100 M138 138 L152 152 M100 154 L100 174 M62 138 L48 152 M46 100 L26 100 M62 62 L48 48 M100 46 L100 26 M138 62 L152 48" fill="none" stroke-width="10"/>
+    <path d="M700 470 L700 120" fill="none" stroke-width="14"/>
+    <path d="M706 126 L770 150 L706 176 Z"/>
+    <rect x="70" y="440" width="660" height="270" rx="10"/>
+    <path d="M40 452 L120 360 L680 360 L760 452 Z"/>
+    <path d="M250 452 L400 250 L550 452 Z"/>
+    <rect x="330" y="350" width="140" height="70" rx="16"/>
+    <polygon points="400,358 407.4,375.8 426.6,377.3 412,389.9 416.5,408.7 400,398.6 383.5,408.7 388,389.9 373.4,377.3 392.6,375.8" stroke-width="9"/>
+    <path d="M340 710 L340 560 Q340 500 400 500 Q460 500 460 560 L460 710 Z"/>
+    <path d="M400 504 L400 710" fill="none" stroke-width="9"/>
+    <rect x="110" y="500" width="90" height="110" rx="14"/>
+    <rect x="220" y="500" width="90" height="110" rx="14"/>
+    <rect x="490" y="500" width="90" height="110" rx="14"/>
+    <rect x="600" y="500" width="90" height="110" rx="14"/>
+    <path d="M40 710 L760 710" fill="none" stroke-width="10"/>
+  </g>
+</svg>

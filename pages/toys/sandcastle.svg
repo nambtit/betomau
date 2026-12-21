@@ -1,13 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Sandcastle" data-vi="Lâu đài cát" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="135" cy="135" r="48"/>
-    <path d="M135 55 V30 M135 215 V240 M55 135 H30 M215 135 H240 M78 78 L60 60 M192 78 L210 60 M78 192 L60 210 M192 192 L210 210" fill="none" stroke-width="10"/>
+    <g transform="translate(400 755) scale(1.08) translate(-400 -755)">
     <path d="M400 230 V100" fill="none" stroke-width="10"/>
     <polygon points="400,100 400,168 485,134"/>
     <path d="M233 330 V262 M567 330 V262" fill="none" stroke-width="9"/>
     <polygon points="233,262 233,302 285,282"/>
     <polygon points="567,262 567,302 619,282"/>
-    <path transform="translate(640 130) scale(1.2)" d="M-45 25 C-72 25 -72 -12 -42 -14 C-40 -42 2 -48 12 -26 C28 -46 66 -34 56 -4 C78 2 72 25 48 25 Z" stroke-width="10"/>
     <path d="M160 730 V330 H198 V365 H216 V330 H250 V365 H268 V330 H306 V730 Z"/>
     <path d="M494 730 V330 H532 V365 H550 V330 H584 V365 H602 V330 H640 V730 Z"/>
     <path d="M300 730 V215 H342 V250 H379 V215 H421 V250 H458 V215 H500 V730 Z"/>
@@ -19,5 +17,6 @@
     <polygon points="221,677 227,701 251,707 229,720 231,744 212,728 189,737 199,714 183,695 208,698" stroke-width="9"/>
     <path d="M592 736 L556 702 Q592 668 628 702 Z" stroke-width="9"/>
     <path d="M592 736 L580 690 M592 736 L604 690" fill="none" stroke-width="7"/>
+  </g>
   </g>
 </svg>

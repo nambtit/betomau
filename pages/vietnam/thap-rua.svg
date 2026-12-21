@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Turtle Tower" data-vi="Tháp Rùa Hồ Gươm" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="44" y="580" width="712" height="164" rx="60"/>
+    <path d="M110 690 Q140 676 170 690 M250 712 Q280 698 310 712 M420 700 Q450 686 480 700" fill="none" stroke-width="9"/>
+    <ellipse cx="380" cy="588" rx="250" ry="44"/>
+    <rect x="160" y="500" width="22" height="80" rx="8"/>
+    <circle cx="171" cy="462" r="60"/>
+    <rect x="262" y="424" width="276" height="164"/>
+    <path d="M362 588 L362 510 Q362 470 400 456 Q438 470 438 510 L438 588 Z"/>
+    <path d="M288 560 L288 504 Q288 478 311 468 Q334 478 334 504 L334 560 Z"/>
+    <path d="M466 560 L466 504 Q466 478 489 468 Q512 478 512 504 L512 560 Z"/>
+    <rect x="244" y="400" width="312" height="30" rx="8"/>
+    <rect x="300" y="296" width="200" height="106"/>
+    <path d="M330 390 L330 346 Q330 322 352 314 Q374 322 374 346 L374 390 Z"/>
+    <path d="M426 390 L426 346 Q426 322 448 314 Q470 322 470 346 L470 390 Z"/>
+    <rect x="284" y="274" width="232" height="28" rx="8"/>
+    <rect x="344" y="190" width="112" height="86"/>
+    <circle cx="400" cy="234" r="24"/>
+    <path d="M330 194 L470 194 Q446 158 400 140 Q354 158 330 194 Z"/>
+    <path d="M400 140 L400 112" fill="none" stroke-width="10"/>
+    <ellipse cx="688" cy="664" rx="30" ry="25"/>
+    <path d="M532 700 C534 620 664 616 670 700 Z"/>
+    <polygon points="584 684 584 662 601 650 618 662 618 684 601 694" stroke-width="9"/>
+    <path d="M512 700 L556 700 M648 700 L700 700" fill="none" stroke-width="9"/>
+    <circle cx="694" cy="656" r="9" fill="#222"/>
+    <circle cx="697" cy="652" r="3.5" stroke="none"/>
+    <path d="M684 676 Q696 682 708 674" fill="none" stroke-width="7"/>
+  </g>
+</svg>

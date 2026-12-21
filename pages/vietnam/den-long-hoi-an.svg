@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Hoi An Lanterns" data-vi="Đèn lồng Hội An" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M50 90 Q400 170 750 90" fill="none"/>
+    <path d="M180 112 L180 190 M400 130 L400 250 M620 112 L620 190" fill="none" stroke-width="9"/>
+    <path d="M150 206 C80 260 80 430 150 484 L210 484 C280 430 280 260 210 206 Z"/>
+    <path d="M166 206 C130 280 130 410 166 484 M194 206 C230 280 230 410 194 484" fill="none" stroke-width="9"/>
+    <rect x="136" y="186" width="88" height="24" rx="8"/>
+    <rect x="136" y="480" width="88" height="24" rx="8"/>
+    <path d="M166 504 L194 504 L206 600 L154 600 Z"/>
+    <path d="M330 272 C220 330 220 530 330 588 L470 588 C580 530 580 330 470 272 Z"/>
+    <path d="M370 272 C318 350 318 510 370 588 M430 272 C482 350 482 510 430 588" fill="none" stroke-width="9"/>
+    <rect x="314" y="250" width="172" height="28" rx="10"/>
+    <rect x="314" y="584" width="172" height="28" rx="10"/>
+    <path d="M378 612 L422 612 L440 730 L360 730 Z"/>
+    <path d="M384 690 L384 724 M400 690 L400 724 M416 690 L416 724" fill="none" stroke-width="8"/>
+    <path d="M620 206 L700 300 L700 390 L620 484 L540 390 L540 300 Z"/>
+    <path d="M540 300 L700 300 M540 390 L700 390" fill="none" stroke-width="9"/>
+    <rect x="576" y="186" width="88" height="24" rx="8"/>
+    <rect x="576" y="480" width="88" height="24" rx="8"/>
+    <path d="M606 504 L634 504 L646 600 L594 600 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Year of the Horse" data-vi="Tuổi Ngọ - Con ngựa" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M506 596 C566 586 606 600 626 640 C644 676 646 704 630 718 C618 700 604 696 590 712 C582 692 566 686 550 700 C544 672 526 654 504 652 Z"/>
+    <path d="M560 620 Q590 650 592 680" fill="none" stroke-width="9"/>
+    <path d="M324 430 C252 490 232 640 296 692 L504 692 C568 640 548 490 476 430 Z"/>
+    <ellipse cx="400" cy="594" rx="86" ry="78"/>
+    <ellipse cx="318" cy="560" rx="34" ry="56" transform="rotate(-24 318 560)"/>
+    <ellipse cx="482" cy="560" rx="34" ry="56" transform="rotate(24 482 560)"/>
+    <ellipse cx="326" cy="696" rx="64" ry="34"/>
+    <ellipse cx="474" cy="696" rx="64" ry="34"/>
+    <path d="M270 690 L382 690 M418 690 L530 690" fill="none" stroke-width="10"/>
+    <path d="M340 168 C290 160 256 196 262 238 C230 258 226 300 246 322 C220 346 222 386 246 402 C232 436 254 466 292 462 L330 300 Z"/>
+    <path d="M318 190 L300 84 L376 156 Z"/>
+    <path d="M482 190 L500 84 L424 156 Z"/>
+    <path d="M322 170 L314 124 L350 156 Z" stroke-width="10"/>
+    <path d="M478 170 L486 124 L450 156 Z" stroke-width="10"/>
+    <ellipse cx="400" cy="300" rx="128" ry="156"/>
+    <path d="M350 170 C330 130 370 110 390 134 C400 106 446 116 440 150 C470 150 470 190 446 200 C420 220 370 210 350 170 Z"/>
+    <ellipse cx="400" cy="408" rx="114" ry="70"/>
+    <circle cx="344" cy="290" r="25" fill="#222"/>
+    <circle cx="456" cy="290" r="25" fill="#222"/>
+    <circle cx="352" cy="281" r="8.5" stroke="none"/>
+    <circle cx="464" cy="281" r="8.5" stroke="none"/>
+    <ellipse cx="364" cy="402" rx="12" ry="16" fill="#222"/>
+    <ellipse cx="436" cy="402" rx="12" ry="16" fill="#222"/>
+    <path d="M378 442 Q400 456 422 442" fill="none" stroke-width="9"/>
+  </g>
+</svg>

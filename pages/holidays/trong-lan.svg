@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Lion Dance Drum" data-vi="Trống lân" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="282 236 482 116 494 136 294 256"/>
+    <circle cx="488" cy="124" r="22"/>
+    <polygon points="518 236 318 116 306 136 506 256"/>
+    <circle cx="312" cy="124" r="22"/>
+    <path d="M246 560 L196 720 L232 720 L282 560 Z"/>
+    <path d="M554 560 L604 720 L568 720 L518 560 Z"/>
+    <rect x="228" y="640" width="344" height="26" rx="8"/>
+    <path d="M202 320 C184 420 196 520 224 584 A176 46 0 0 0 576 584 C604 520 616 420 598 320 Z"/>
+    <path d="M419 460 A27 27 0 1 1 430 496 A27 27 0 1 1 400 518 A27 27 0 1 1 370 496 A27 27 0 1 1 381 460 A27 27 0 1 1 419 460 Z"/>
+    <ellipse cx="400" cy="320" rx="198" ry="58"/>
+    <circle cx="216" cy="391" r="7" fill="#222"/>
+    <circle cx="235" cy="404" r="7" fill="#222"/>
+    <circle cx="266" cy="415" r="7" fill="#222"/>
+    <circle cx="305" cy="423" r="7" fill="#222"/>
+    <circle cx="351" cy="428" r="7" fill="#222"/>
+    <circle cx="400" cy="430" r="7" fill="#222"/>
+    <circle cx="449" cy="428" r="7" fill="#222"/>
+    <circle cx="495" cy="423" r="7" fill="#222"/>
+    <circle cx="534" cy="415" r="7" fill="#222"/>
+    <circle cx="565" cy="404" r="7" fill="#222"/>
+    <circle cx="584" cy="391" r="7" fill="#222"/>
+  </g>
+</svg>

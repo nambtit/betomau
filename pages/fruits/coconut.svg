@@ -3,13 +3,11 @@
     <path d="M320 260 C240 280 150 380 140 490 C130 620 250 720 400 720 C550 720 670 620 660 490 C650 380 560 280 480 260 C440 250 360 250 320 260 Z"/>
     <ellipse cx="400" cy="262" rx="86" ry="26"/>
     <path d="M424 262 L528 84 Q542 60 570 58 L652 52 L656 90 L588 94 Q580 96 576 108 L494 262 Z"/>
-    <path d="M516 104 L562 126 M500 132 L546 154" fill="none" stroke-width="8"/>
-    <circle cx="320" cy="470" r="32" fill="#222"/>
-    <circle cx="480" cy="470" r="32" fill="#222"/>
-    <circle cx="331" cy="458" r="11" stroke="none"/>
-    <circle cx="491" cy="458" r="11" stroke="none"/>
+    <circle cx="320" cy="470" r="30" fill="#222"/>
+    <circle cx="480" cy="470" r="30" fill="#222"/>
+    <circle cx="330" cy="460" r="7.5" stroke="none"/>
+    <circle cx="490" cy="460" r="7.5" stroke="none"/>
     <path d="M355 540 C380 575 420 575 445 540" fill="none" stroke-width="10"/>
-    <ellipse cx="250" cy="530" rx="30" ry="18" fill="none" stroke-width="8"/>
-    <ellipse cx="550" cy="530" rx="30" ry="18" fill="none" stroke-width="8"/>
+    <path d="M226 532 L238 520 M250 536 L262 524 M538 524 L550 536 M562 520 L574 532" fill="none" stroke-width="8"/>
   </g>
 </svg>

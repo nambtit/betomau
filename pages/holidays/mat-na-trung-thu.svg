@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mid-Autumn Rabbit Mask" data-vi="Mặt nạ Trung thu" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M176 420 Q120 440 84 410 M624 420 Q680 440 716 410" fill="none" stroke-width="9"/>
+    <path d="M84 410 L64 450 L100 444 Z M716 410 L736 450 L700 444 Z" stroke-width="9"/>
+    <path d="M340 256 C300 200 270 120 290 70 C340 80 380 170 380 250 Z"/>
+    <path d="M460 256 C500 200 530 120 510 70 C460 80 420 170 420 250 Z"/>
+    <path d="M336 220 C316 180 304 136 310 108 C336 122 352 176 354 220 Z" stroke-width="9"/>
+    <path d="M464 220 C484 180 496 136 490 108 C464 122 448 176 446 220 Z" stroke-width="9"/>
+    <ellipse cx="400" cy="420" rx="232" ry="190"/>
+    <path d="M240 384 C270 330 350 330 370 384 C350 430 270 430 240 384 Z"/>
+    <path d="M560 384 C530 330 450 330 430 384 C450 430 530 430 560 384 Z"/>
+    <path d="M266 384 C286 356 336 356 348 384 C336 408 286 408 266 384 Z" stroke-width="9"/>
+    <path d="M534 384 C514 356 464 356 452 384 C464 408 514 408 534 384 Z" stroke-width="9"/>
+    <path d="M412 268 A17 17 0 1 1 419 290 A17 17 0 1 1 400 304 A17 17 0 1 1 381 290 A17 17 0 1 1 388 268 A17 17 0 1 1 412 268 Z"/>
+    <circle cx="262" cy="490" r="38"/>
+    <circle cx="538" cy="490" r="38"/>
+    <path d="M376 460 L424 460 L400 488 Z"/>
+    <path d="M400 488 L400 506 M370 506 Q385 524 400 506 Q415 524 430 506" fill="none" stroke-width="9"/>
+    <path d="M330 468 L250 440 M470 468 L550 440" fill="none" stroke-width="8"/>
+  </g>
+</svg>

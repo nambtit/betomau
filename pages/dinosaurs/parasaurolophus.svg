@@ -1,19 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Parasaurolophus" data-vi="Khủng long mào ống" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M180 450 C120 470 80 520 60 580 C120 570 170 540 210 510 Z"/>
-    <rect x="255" y="500" width="75" height="170" rx="32"/>
-    <rect x="455" y="500" width="65" height="160" rx="28"/>
-    <path d="M450 420 C490 350 530 300 560 265 L640 295 C610 340 585 390 570 450 Z"/>
-    <ellipse cx="350" cy="470" rx="195" ry="115"/>
-    <rect x="205" y="530" width="85" height="175" rx="36"/>
-    <rect x="410" y="530" width="72" height="165" rx="30"/>
-    <ellipse cx="290" cy="425" rx="38" ry="27"/>
-    <ellipse cx="385" cy="405" rx="32" ry="23"/>
-    <ellipse cx="215" cy="480" rx="30" ry="22"/>
-    <path d="M600 230 C560 190 520 160 465 140 C440 133 430 165 452 178 C495 200 545 230 575 265 Z"/>
-    <path d="M555 255 C555 205 605 192 648 200 C700 210 742 240 742 272 C742 302 702 312 660 308 C610 304 555 305 555 255 Z"/>
-    <circle cx="618" cy="245" r="19" fill="#222"/>
-    <circle cx="624" cy="238" r="6" stroke="none"/>
-    <path d="M650 285 Q690 300 735 280" fill="none" stroke-width="9"/>
+    <path d="M598 232 C548 196 486 166 424 156 C402 152 396 178 414 184 C474 202 532 232 578 268 Z"/>
+    <path d="M338 520 L342 664 C343 682 350 688 368 688 L388 688 C406 688 413 682 414 664 L418 520 Z"/>
+    <path d="M520 500 L524 664 C525 682 532 688 550 688 L550 688 C568 688 575 682 576 664 L580 500 Z"/>
+    <path d="M366 688 L366 674 M389 688 L389 674" fill="none" stroke-width="9"/>
+    <path d="M542 688 L542 674 M558 688 L558 674" fill="none" stroke-width="9"/>
+    <path d="M274 520 L278 678 C279 696 286 702 304 702 L330 702 C348 702 355 696 356 678 L360 520 Z"/>
+    <path d="M470 500 L474 678 C475 696 482 702 500 702 L506 702 C524 702 531 696 532 678 L536 500 Z"/>
+    <path d="M304 702 L304 688 M329 702 L329 688" fill="none" stroke-width="9"/>
+    <path d="M494 702 L494 688 M512 702 L512 688" fill="none" stroke-width="9"/>
+    <path d="M590 270 C545 320 470 345 390 350 C320 355 270 375 230 400 C170 432 110 432 62 412 C48 410 44 428 56 434 C140 470 210 490 260 520 C300 625 480 625 548 560 C590 515 615 450 622 392 C630 352 640 322 652 300 Z"/>
+    <ellipse cx="340" cy="430" rx="40" ry="28"/>
+    <ellipse cx="430" cy="410" rx="32" ry="23"/>
+    <ellipse cx="420" cy="500" rx="36" ry="25"/>
+    <path d="M560 280 C555 230 600 205 645 210 C690 215 718 240 734 264 C756 268 772 286 766 302 C760 320 734 324 714 320 C690 332 650 336 620 332 C585 328 565 312 560 280 Z"/>
+    <circle cx="628" cy="264" r="22" fill="#222"/>
+    <circle cx="636" cy="256" r="7" stroke="none"/>
+    <path d="M680 306 Q712 314 740 300" fill="none" stroke-width="9"/>
+    <circle cx="748" cy="282" r="5" fill="#222"/>
   </g>
 </svg>

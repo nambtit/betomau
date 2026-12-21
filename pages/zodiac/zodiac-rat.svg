@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Year of the Rat" data-vi="Tuổi Tý - Con chuột" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M500 668 C600 700 690 660 680 590 C672 540 620 540 640 500" fill="none" stroke-width="12"/>
+    <path d="M324 430 C252 490 232 640 296 692 L504 692 C568 640 548 490 476 430 Z"/>
+    <ellipse cx="400" cy="594" rx="86" ry="78"/>
+    <ellipse cx="318" cy="560" rx="34" ry="56" transform="rotate(-24 318 560)"/>
+    <ellipse cx="482" cy="560" rx="34" ry="56" transform="rotate(24 482 560)"/>
+    <ellipse cx="326" cy="696" rx="64" ry="34"/>
+    <ellipse cx="474" cy="696" rx="64" ry="34"/>
+    <circle cx="258" cy="206" r="80"/>
+    <circle cx="542" cy="206" r="80"/>
+    <circle cx="262" cy="210" r="46" stroke-width="10"/>
+    <circle cx="538" cy="210" r="46" stroke-width="10"/>
+    <ellipse cx="400" cy="330" rx="160" ry="140"/>
+    <circle cx="338" cy="312" r="25" fill="#222"/>
+    <circle cx="462" cy="312" r="25" fill="#222"/>
+    <circle cx="346" cy="303" r="8.5" stroke="none"/>
+    <circle cx="470" cy="303" r="8.5" stroke="none"/>
+    <ellipse cx="400" cy="372" rx="24" ry="17" fill="#222"/>
+    <path d="M400 389 L400 402 M374 400 Q387 416 400 402 Q413 416 426 400" fill="none" stroke-width="9"/>
+    <path d="M320 372 L250 360 M320 390 L254 404 M480 372 L550 360 M480 390 L546 404" fill="none" stroke-width="8"/>
+  </g>
+</svg>

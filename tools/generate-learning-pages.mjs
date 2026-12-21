@@ -65,13 +65,13 @@ function writePages(folder, pages) {
 
 // ---------- letters ----------
 
-function letterPage({ slug, upper, lower, en, vi, slugs }) {
+function letterPage({ slug, upper, lower, en, vi, slugs, level }) {
   const pic = picture(slugs, { x: 200, y: 370, w: 400, h: 400 });
   const pair = `${upper}${lower}`;
   const body = pic
     ? `${bubbleText(pair, { x: 110, y: 30, w: 580, h: 340 })}\n${pic}`
     : bubbleText(pair, { x: 60, y: 120, w: 680, h: 560 });
-  return { slug, en, vi, level: pic ? 2 : 1, body };
+  return { slug, en, vi, level: level ?? (pic ? 2 : 1), body };
 }
 
 const englishLetters = [
@@ -100,7 +100,7 @@ const englishLetters = [
   ['W', 'Whale', 'Cá voi', ['whale']],
   ['X', 'Xylophone', 'Đàn mộc cầm', ['xylophone']],
   ['Y', 'Yo-yo', 'Cái yo-yo', ['yo-yo', 'yoyo']],
-  ['Z', 'Zebra', 'Ngựa vằn', ['zebra']],
+  ['Z', 'Zebra', 'Ngựa vằn', ['zebra'], 3],
 ];
 
 const vietnameseLetters = [
@@ -110,11 +110,11 @@ const vietnameseLetters = [
   ['B', 'b', 'Bóng bay', 'Balloons', ['balloons', 'bunch-of-balloons', 'balloon']],
   ['C', 'c', 'Con cá', 'Fish', ['fish', 'tropical-fish', 'clownfish']],
   ['D', 'd', 'Con dê', 'Goat', ['goat', 'goat-on-rock']],
-  ['Đ', 'đ', 'Đèn ông sao', 'Star lantern', ['star-lantern', 'den-ong-sao']],
-  ['E', 'e', 'Kẹo', 'Candy', ['wrapped-candy', 'candy', 'lollipop']],
+  ['Đ', 'đ', 'Đèn ông sao', 'Star lantern', ['den-ong-sao', 'star-lantern']],
+  ['E', 'e', 'Kẹo', 'Candy', ['wrapped-candy', 'candy']],
   ['Ê', 'ê', 'Con ếch', 'Frog', ['frog', 'frog-on-lily-pad']],
   ['G', 'g', 'Con gà', 'Hen', ['hen', 'rooster', 'chick']],
-  ['H', 'h', 'Hoa hướng dương', 'Sunflower', ['sunflower']],
+  ['H', 'h', 'Bông hoa', 'Flower', ['tulip', 'daisy']],
   ['I', 'i', 'Bí ngô', 'Pumpkin', ['pumpkin']],
   ['K', 'k', 'Kem', 'Ice cream', ['ice-cream-cone', 'ice-cream']],
   ['L', 'l', 'Chiếc lá', 'Leaf', ['leaf', 'maple-leaf']],
@@ -123,7 +123,7 @@ const vietnameseLetters = [
   ['O', 'o', 'Con ong', 'Bee', ['bee', 'bee-on-flower']],
   ['Ô', 'ô', 'Cái ô', 'Umbrella', ['umbrella']],
   ['Ơ', 'ơ', 'Quả ớt', 'Chili', ['chili-pepper', 'chili']],
-  ['P', 'p', 'Đàn piano', 'Piano', ['piano']],
+  ['P', 'p', 'Đàn piano', 'Piano', ['piano'], 3],
   ['Q', 'q', 'Hộp quà', 'Gift', ['gift-box', 'gift', 'gift-with-bow']],
   ['R', 'r', 'Con rùa', 'Turtle', ['tortoise', 'pet-turtle', 'sea-turtle', 'turtle']],
   ['S', 's', 'Sư tử', 'Lion', ['lion', 'lion-face']],
@@ -140,14 +140,15 @@ const vietnameseSlug = {
   'Ơ': 'o-horn', 'Ư': 'u-horn',
 };
 
-const englishPages = englishLetters.map(([upper, word, viWord, slugs]) => letterPage({
-  slug: `letter-${upper.toLowerCase()}`, upper, lower: upper.toLowerCase(), slugs,
+const englishPages = englishLetters.map(([upper, word, viWord, slugs, level]) => letterPage({
+  slug: `letter-${upper.toLowerCase()}`, upper, lower: upper.toLowerCase(), slugs, level,
   en: `${upper} is for ${word}`, vi: `Chữ ${upper} - ${word} (${viWord.toLowerCase()})`,
 }));
 
-const vietnamesePages = vietnameseLetters.map(([upper, lower, viWord, enWord, slugs]) => letterPage({
-  slug: `chu-${vietnameseSlug[upper] ?? upper.toLowerCase()}`, upper, lower, slugs,
-  vi: `Chữ ${upper} - ${viWord}`, en: `Letter ${upper} - ${enWord}`,
+// The English name says which Vietnamese word the letter stands for, then what it means.
+const vietnamesePages = vietnameseLetters.map(([upper, lower, viWord, enWord, slugs, level]) => letterPage({
+  slug: `chu-${vietnameseSlug[upper] ?? upper.toLowerCase()}`, upper, lower, slugs, level,
+  vi: `Chữ ${upper} - ${viWord}`, en: `Vietnamese letter ${upper} - ${viWord.toLocaleLowerCase('vi')} (${enWord.toLowerCase()})`,
 }));
 
 // ---------- numbers ----------
@@ -172,19 +173,21 @@ const counters = {
     <ellipse cx="${r1(cx)}" cy="${r1(top)}" rx="${r1(rx)}" ry="${r1(ry)}" stroke-width="10"/>
     <path d="M${r1(cx - 9)} ${r1(top + ry + 12)} L${r1(cx + 9)} ${r1(top + ry + 12)} L${r1(cx)} ${r1(top + ry - 2)} Z" stroke-width="8"/>`;
   },
+  // One outline of five round petals (a single area) with a solid center dot.
   flower(cx, cy, r) {
-    const pr = r * 0.36;
-    const petals = Array.from({ length: 6 }, (_, i) => {
-      const a = (i * Math.PI) / 3;
-      return `    <circle cx="${r1(cx + r * 0.58 * Math.cos(a))}" cy="${r1(cy + r * 0.58 * Math.sin(a))}" r="${r1(pr)}" stroke-width="10"/>`;
-    });
-    return `${petals.join('\n')}\n    <circle cx="${r1(cx)}" cy="${r1(cy)}" r="${r1(r * 0.36)}" stroke-width="10"/>`;
+    const petal = r * 0.42, reach = r * 0.62;
+    const tips = Array.from({ length: 5 }, (_, i) => -Math.PI / 2 + (i * 2 * Math.PI) / 5);
+    const at = (a, d) => `${r1(cx + d * Math.cos(a))} ${r1(cy + d * Math.sin(a))}`;
+    let d = `M${at(tips[0] - Math.PI / 5, reach * 0.62)}`;
+    for (const a of tips) d += ` A${r1(petal)} ${r1(petal)} 0 1 1 ${at(a + Math.PI / 5, reach * 0.62)}`;
+    return `    <path d="${d} Z" stroke-width="10"/>
+    <circle cx="${r1(cx)}" cy="${r1(cy)}" r="${r1(r * 0.14)}" fill="#222" stroke="none"/>`;
   },
+  // A ball with one seam: two areas.
   ball(cx, cy, r) {
     const rr = r * 0.85;
     return `    <circle cx="${r1(cx)}" cy="${r1(cy)}" r="${r1(rr)}" stroke-width="10"/>
-    <path d="M${r1(cx - rr)} ${r1(cy)} Q${r1(cx)} ${r1(cy + rr * 0.55)} ${r1(cx + rr)} ${r1(cy)}" fill="none" stroke-width="8"/>
-    <path d="M${r1(cx)} ${r1(cy - rr)} Q${r1(cx - rr * 0.55)} ${r1(cy)} ${r1(cx)} ${r1(cy + rr)}" fill="none" stroke-width="8"/>`;
+    <path d="M${r1(cx - rr)} ${r1(cy)} Q${r1(cx)} ${r1(cy + rr * 0.6)} ${r1(cx + rr)} ${r1(cy)}" fill="none" stroke-width="8"/>`;
   },
   fish(cx, cy, r) {
     const s = r / 50;
@@ -215,14 +218,16 @@ const numbers = [
   [10, 'Ten', 'Số 10', 'mười', ['apple', 'Apples', 'quả táo']],
 ];
 
-function counterPositions(n) {
-  const area = { x: 50, y: 350, w: 700, h: 420 };
-  const rows = n <= 3 ? 1 : 2;
+// Centers and radius of n counters in rows below the digit. Balloons stay in one row so their strings never
+// cross; six or more counters get a larger area under a smaller digit.
+function counterPositions(n, kind) {
+  const area = n >= 6 ? { x: 30, y: 236, w: 740, h: 540 } : { x: 50, y: 350, w: 700, h: 420 };
+  const rows = kind === 'balloon' && n <= 4 ? 1 : n <= 3 ? 1 : n <= 8 ? 2 : 3;
   const perRow = Math.ceil(n / rows);
   const cell = Math.min(area.w / perRow, area.h / rows, 260);
   const positions = [];
   for (let row = 0; row < rows; row++) {
-    const count = row === rows - 1 ? n - perRow * row : perRow;
+    const count = Math.floor(n / rows) + (row < n % rows ? 1 : 0);
     const rowWidth = count * cell;
     for (let i = 0; i < count; i++) {
       positions.push({
@@ -235,17 +240,22 @@ function counterPositions(n) {
   return positions;
 }
 
+// An empty plate (rim and well, two areas) for zero.
+const emptyPlate = `    <ellipse cx="400" cy="615" rx="290" ry="125" stroke-width="12"/>
+    <ellipse cx="400" cy="608" rx="200" ry="75" stroke-width="10"/>`;
+
 const numberPages = numbers.map(([n, enWord, viTitle, viWord, counter]) => {
   if (!counter) {
-    return { slug: `number-${n}`, en: `${n} - ${enWord}`, vi: `${viTitle} - ${viWord}`, level: 1,
-      body: bubbleText(String(n), { x: 150, y: 80, w: 500, h: 640 }, 52) };
+    return { slug: `number-${n}`, en: `${n} - ${enWord} (an empty plate)`, vi: `${viTitle} - ${viWord} (cái đĩa trống)`, level: 1,
+      body: `${bubbleText(String(n), { x: 220, y: 30, w: 360, h: 410 }, 52)}\n${emptyPlate}` };
   }
   const [kind, enThing, viThing] = counter;
-  const items = counterPositions(n).map(({ cx, cy, r }) => counters[kind](cx, cy, r)).join('\n');
+  const items = counterPositions(n, kind).map(({ cx, cy, r }) => counters[kind](cx, cy, r)).join('\n');
+  const digitBox = n >= 6 ? { x: 240, y: 12, w: 320, h: 222 } : { x: 220, y: 30, w: 360, h: 320 };
   return {
     slug: `number-${n}`, level: n <= 5 ? 1 : 2,
     en: `${n} - ${enWord} ${enThing}`, vi: `${viTitle} - ${viWord} ${viThing}`,
-    body: `${bubbleText(String(n), { x: 220, y: 30, w: 360, h: 320 }, 48)}\n${items}`,
+    body: `${bubbleText(String(n), digitBox, n >= 6 ? 32 : 48)}\n${items}`,
   };
 });
 

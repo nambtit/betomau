@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Basket Boat" data-vi="Thuyền thúng" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="150" cy="140" r="50"/>
+    <path d="M150 60 L150 40 M150 220 L150 240 M70 140 L50 140 M230 140 L250 140 M93 83 L79 69 M207 83 L221 69 M93 197 L79 211 M207 197 L221 211" fill="none" stroke-width="10"/>
+    <path d="M132 384 C132 680 668 680 668 384 Z"/>
+    <path d="M140 470 C250 548 550 548 660 470" fill="none" stroke-width="10"/>
+    <path d="M196 448 L204 482 M262 470 L266 506 M330 482 L332 518 M400 486 L400 522 M470 482 L468 518 M538 470 L534 506 M604 448 L596 482" fill="none" stroke-width="8"/>
+    <ellipse cx="400" cy="384" rx="272" ry="80"/>
+    <ellipse cx="400" cy="380" rx="232" ry="56"/>
+    <polygon points="322 392 338 408 568 178 552 162"/>
+    <ellipse cx="598" cy="132" rx="64" ry="30" transform="rotate(-45 598 132)"/>
+    <path d="M50 590 Q100 566 150 590 Q200 614 250 590 Q300 566 350 590 Q400 614 450 590 Q500 566 550 590 Q600 614 650 590 Q700 566 750 590 L750 730 L50 730 Z"/>
+    <path d="M140 670 Q170 654 200 670 M380 696 Q410 680 440 696 M590 660 Q620 644 650 660" fill="none" stroke-width="9"/>
+  </g>
+</svg>

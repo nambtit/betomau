@@ -1,22 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Hamster" data-vi="Chuột hamster" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="262" cy="226" r="56"/>
-    <circle cx="538" cy="226" r="56"/>
-    <circle cx="262" cy="226" r="28" stroke-width="9"/>
-    <circle cx="538" cy="226" r="28" stroke-width="9"/>
-    <path d="M400 190 C568 190 666 304 666 452 C666 612 562 700 400 700 C238 700 134 612 134 452 C134 304 232 190 400 190 Z"/>
-    <path d="M400 464 C330 464 262 520 262 600 C262 660 320 694 400 694 C480 694 538 660 538 600 C538 520 470 464 400 464 Z"/>
-    <circle cx="272" cy="440" r="44"/>
-    <circle cx="528" cy="440" r="44"/>
-    <circle cx="332" cy="356" r="27" fill="#222"/>
-    <circle cx="468" cy="356" r="27" fill="#222"/>
-    <circle cx="342" cy="345" r="9" stroke="none"/>
-    <circle cx="478" cy="345" r="9" stroke="none"/>
-    <path d="M384 406 L416 406 L400 424 Z" fill="#222" stroke-width="8"/>
-    <path d="M400 424 C396 446 372 450 364 436 M400 424 C404 446 428 450 436 436" fill="none" stroke-width="9"/>
-    <ellipse cx="358" cy="516" rx="32" ry="24"/>
-    <ellipse cx="442" cy="516" rx="32" ry="24"/>
-    <ellipse cx="318" cy="700" rx="56" ry="26"/>
-    <ellipse cx="482" cy="700" rx="56" ry="26"/>
+    <circle cx="264" cy="216" r="60"/>
+    <circle cx="536" cy="216" r="60"/>
+    <ellipse cx="318" cy="702" rx="62" ry="30"/>
+    <ellipse cx="482" cy="702" rx="62" ry="30"/>
+    <path d="M400 186 C560 186 650 280 656 380 C700 420 700 500 650 520 C640 630 540 694 400 694 C260 694 160 630 150 520 C100 500 100 420 144 380 C150 280 240 186 400 186 Z"/>
+    <path d="M400 470 C326 470 268 528 268 604 C268 662 326 690 400 690 C474 690 532 662 532 604 C532 528 474 470 400 470 Z"/>
+    <path d="M196 410 C176 440 180 480 200 500 M604 410 C624 440 620 480 600 500" fill="none" stroke-width="9"/>
+    <ellipse cx="350" cy="512" rx="40" ry="30" transform="rotate(20 350 512)"/>
+    <ellipse cx="450" cy="512" rx="40" ry="30" transform="rotate(-20 450 512)"/>
+    <circle cx="324" cy="352" r="28" fill="#222"/>
+    <circle cx="476" cy="352" r="28" fill="#222"/>
+    <circle cx="333" cy="343" r="7" stroke="none"/>
+    <circle cx="485" cy="343" r="7" stroke="none"/>
+    <path d="M386 400 Q400 392 414 400 Q410 414 400 418 Q390 414 386 400 Z" fill="#222" stroke-width="8"/>
+    <path d="M400 418 L400 430 M374 436 Q388 450 400 430 Q412 450 426 436" fill="none" stroke-width="9"/>
+    <path d="M290 410 L220 400 M290 430 L224 444 M510 410 L580 400 M510 430 L576 444" fill="none" stroke-width="8"/>
   </g>
 </svg>

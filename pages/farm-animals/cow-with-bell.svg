@@ -12,9 +12,9 @@
     <path d="M366 520 Q400 538 434 520" fill="none" stroke-width="10"/>
     <circle cx="320" cy="300" r="32" fill="#222"/>
     <circle cx="480" cy="300" r="32" fill="#222"/>
-    <circle cx="331" cy="288" r="11" stroke="none"/>
-    <circle cx="491" cy="288" r="11" stroke="none"/>
-    <circle cx="400" cy="722" r="24"/>
+    <circle cx="331" cy="288" r="7" stroke="none"/>
+    <circle cx="491" cy="288" r="7" stroke="none"/>
+    <circle cx="400" cy="728" r="18" fill="#222"/>
     <path d="M352 646 C352 596 448 596 448 646 L470 722 L330 722 Z"/>
     <path d="M362 610 C380 600 420 600 438 610" fill="none" stroke-width="8"/>
   </g>

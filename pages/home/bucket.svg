@@ -2,8 +2,8 @@
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
     <path d="M182 330 Q400 20 618 330" fill="none" stroke-width="16"/>
     <path d="M170 320 L630 320 L565 680 Q400 715 235 680 Z"/>
-    <path d="M214 565 L586 565 L577 615 L223 615 Z"/>
-    <path transform="translate(400 450) scale(1.7)" d="M0 -36 L8.8 -12.1 L34.2 -11.1 L14.3 4.6 L21.2 29.1 L0 15 L-21.2 29.1 L-14.3 4.6 L-34.2 -11.1 L-8.8 -12.1 Z" stroke-width="7"/>
+    <path d="M236 600 Q400 630 564 600" fill="none" stroke-width="9"/>
+    <path d="M400 398 L417.6 445.8 L468.4 447.8 L428.6 479.2 L442.4 528.2 L400 500 L357.6 528.2 L371.4 479.2 L331.6 447.8 L382.4 445.8 Z"/>
     <ellipse cx="400" cy="320" rx="235" ry="52"/>
     <ellipse cx="400" cy="322" rx="200" ry="34"/>
     <circle cx="178" cy="345" r="28"/>

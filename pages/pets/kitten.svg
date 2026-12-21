@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Kitten" data-vi="Mèo con" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
     <path d="M560 640 C700 640 720 520 660 470 C630 445 600 470 620 500 C650 540 620 590 560 590 Z"/>
-    <path d="M250 700 C230 560 280 470 400 470 C520 470 570 560 550 700 Z"/>
-    <ellipse cx="330" cy="700" rx="60" ry="34"/>
-    <ellipse cx="470" cy="700" rx="60" ry="34"/>
+    <path d="M250 700 C230 560 280 470 400 470 C520 470 570 560 550 700 C556 726 530 734 474 734 C434 734 410 728 400 712 C390 728 366 734 326 734 C270 734 244 726 250 700 Z"/>
+    <path d="M306 734 L308 714 M346 734 L344 714 M454 734 L456 714 M494 734 L492 714" fill="none" stroke-width="8"/>
     <path d="M215 250 L200 90 L330 170 Z"/>
     <path d="M585 250 L600 90 L470 170 Z"/>
     <path d="M232 220 L226 135 L292 178 Z" stroke-width="9"/>
@@ -11,8 +10,8 @@
     <ellipse cx="400" cy="320" rx="215" ry="180"/>
     <circle cx="320" cy="300" r="38" fill="#222"/>
     <circle cx="480" cy="300" r="38" fill="#222"/>
-    <circle cx="332" cy="286" r="13" stroke="none"/>
-    <circle cx="492" cy="286" r="13" stroke="none"/>
+    <circle cx="332" cy="288" r="7" stroke="none"/>
+    <circle cx="492" cy="288" r="7" stroke="none"/>
     <path d="M378 352 L422 352 L400 378 Z" fill="#222" stroke-width="8"/>
     <path d="M400 378 C395 410 360 415 350 395 M400 378 C405 410 440 415 450 395" fill="none" stroke-width="9"/>
     <path d="M250 350 L150 330 M250 380 L150 395 M550 350 L650 330 M550 380 L650 395" fill="none" stroke-width="8"/>

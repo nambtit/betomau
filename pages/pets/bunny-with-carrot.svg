@@ -1,29 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bunny With A Carrot" data-vi="Thỏ và củ cà rốt" data-level="2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bunny with Carrot" data-vi="Thỏ con và củ cà rốt" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M540 325 C500 280 482 222 500 180 C530 210 556 262 556 322 Z"/>
-    <path d="M562 322 C552 252 562 192 592 150 C612 200 602 262 574 324 Z"/>
-    <path d="M578 326 C604 272 644 234 684 224 C678 274 634 314 592 334 Z"/>
-    <path d="M482 332 C502 302 622 302 642 332 L586 700 C579 715 563 715 556 700 Z"/>
-    <path d="M500 410 L532 416 M600 470 L628 464 M520 540 L550 546 M590 600 L612 596" fill="none" stroke-width="9"/>
-    <g transform="translate(-106 91) scale(0.85)" stroke-width="14.1">
-      <ellipse cx="320" cy="185" rx="54" ry="135" transform="rotate(-10 320 185)"/>
-      <ellipse cx="480" cy="185" rx="54" ry="135" transform="rotate(10 480 185)"/>
-      <ellipse cx="320" cy="195" rx="26" ry="96" stroke-width="10.6" transform="rotate(-10 320 195)"/>
-      <ellipse cx="480" cy="195" rx="26" ry="96" stroke-width="10.6" transform="rotate(10 480 195)"/>
-      <path d="M250 710 C230 570 285 480 400 480 C515 480 570 570 550 710 Z"/>
-      <ellipse cx="400" cy="616" rx="84" ry="74"/>
-      <ellipse cx="316" cy="706" rx="74" ry="34"/>
-      <ellipse cx="484" cy="706" rx="74" ry="34"/>
-      <ellipse cx="400" cy="370" rx="165" ry="140"/>
-      <circle cx="356" cy="352" r="28" fill="#222"/>
-      <circle cx="484" cy="352" r="28" fill="#222"/>
-      <circle cx="366" cy="341" r="10" stroke="none"/>
-      <circle cx="494" cy="341" r="10" stroke="none"/>
-      <path d="M384 400 L416 400 L400 418 Z" fill="#222" stroke-width="9.4"/>
-      <path d="M400 418 C396 442 370 446 362 430 M400 418 C404 442 430 446 438 430" fill="none" stroke-width="10.6"/>
-      <path d="M300 410 L210 400 M300 432 L214 446 M500 410 L590 400 M500 432 L586 446" fill="none" stroke-width="9.4"/>
-    </g>
-    <path d="M346 520 C400 494 476 498 506 520 C522 544 504 566 478 562 C440 556 392 560 348 572 Z"/>
-    <path d="M60 724 L740 724" fill="none" stroke-width="9"/>
+    <path d="M318 250 C280 160 282 50 334 40 C386 50 388 160 372 250 Z"/>
+    <path d="M336 228 C312 160 314 88 336 80 C358 88 360 160 352 228 Z" stroke-width="9"/>
+    <path d="M482 250 C520 160 518 50 466 40 C414 50 412 160 428 250 Z"/>
+    <path d="M464 228 C488 160 486 88 464 80 C442 88 440 160 448 228 Z" stroke-width="9"/>
+    <path d="M310 430 C240 500 236 620 256 690 L544 690 C564 620 560 500 490 430 Z"/>
+    <ellipse cx="306" cy="694" rx="68" ry="34"/>
+    <ellipse cx="494" cy="694" rx="68" ry="34"/>
+    <circle cx="400" cy="320" r="130"/>
+    <circle cx="350" cy="300" r="24" fill="#222"/>
+    <circle cx="450" cy="300" r="24" fill="#222"/>
+    <circle cx="358" cy="292" r="7" stroke="none"/>
+    <circle cx="458" cy="292" r="7" stroke="none"/>
+    <path d="M386 344 Q400 336 414 344 Q410 358 400 362 Q390 358 386 344 Z" fill="#222" stroke-width="8"/>
+    <path d="M400 362 L400 376 M376 384 Q390 396 400 376 Q410 396 424 384" fill="none" stroke-width="9"/>
+    <path d="M300 350 L238 340 M300 370 L240 380 M500 350 L562 340 M500 370 L560 380" fill="none" stroke-width="8"/>
+    <path d="M540 498 C568 458 608 448 640 458 C626 490 590 508 548 512 Z"/>
+    <path d="M546 520 C590 508 632 522 652 550 C616 564 578 554 546 536 Z"/>
+    <path d="M528 488 C536 450 562 424 594 416 C600 450 578 480 540 498 Z"/>
+    <path d="M488 475 C524 458 568 548 532 565 L266 644 Q250 648 258 634 Z"/>
+    <path d="M420 525 L430 546 M352 575 L361 595 M410 600 L400 580" fill="none" stroke-width="8"/>
+    <path d="M315 470 L385 553 A30 30 0 0 1 339 592 L269 510 A30 30 0 0 1 315 470 Z"/>
+    <path d="M495 461 L439 489 A30 30 0 0 0 465 543 L521 515 A30 30 0 0 0 495 461 Z"/>
+    <path d="M356 594 L364 578 M376 584 L382 570 M436 512 L452 506 M440 532 L456 524" fill="none" stroke-width="8"/>
   </g>
 </svg>

@@ -5,14 +5,13 @@
     <ellipse cx="320" cy="195" rx="26" ry="96" stroke-width="9" transform="rotate(-10 320 195)"/>
     <ellipse cx="480" cy="195" rx="26" ry="96" stroke-width="9" transform="rotate(10 480 195)"/>
     <path d="M250 710 C230 570 285 480 400 480 C515 480 570 570 550 710 Z"/>
-    <ellipse cx="400" cy="616" rx="84" ry="74"/>
     <ellipse cx="316" cy="706" rx="74" ry="34"/>
     <ellipse cx="484" cy="706" rx="74" ry="34"/>
     <ellipse cx="400" cy="370" rx="165" ry="140"/>
     <circle cx="336" cy="352" r="28" fill="#222"/>
     <circle cx="464" cy="352" r="28" fill="#222"/>
-    <circle cx="346" cy="341" r="10" stroke="none"/>
-    <circle cx="474" cy="341" r="10" stroke="none"/>
+    <circle cx="345" cy="343" r="7" stroke="none"/>
+    <circle cx="473" cy="343" r="7" stroke="none"/>
     <path d="M384 400 L416 400 L400 418 Z" fill="#222" stroke-width="8"/>
     <path d="M400 418 C396 442 370 446 362 430 M400 418 C404 442 430 446 438 430" fill="none" stroke-width="9"/>
     <path d="M300 410 L210 400 M300 432 L214 446 M500 410 L590 400 M500 432 L586 446" fill="none" stroke-width="8"/>

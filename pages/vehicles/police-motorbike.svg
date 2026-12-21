@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Police Motorbike" data-vi="Xe máy cảnh sát" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
     <path d="M40 645 L760 645" fill="none" stroke-width="10"/>
-    <path d="M80 690 L160 690 M260 690 L340 690 M440 690 L520 690 M620 690 L700 690" fill="none" stroke-width="10"/>
     <circle cx="200" cy="560" r="85"/>
     <circle cx="600" cy="560" r="85"/>
     <polygon points="531,333 559,327 614,557 586,563"/>

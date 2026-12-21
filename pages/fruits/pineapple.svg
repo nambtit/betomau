@@ -1,41 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pineapple" data-vi="Quả dứa" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M370 320 C350 240 370 140 400 60 C430 140 450 240 430 320 Z"/>
-    <path d="M360 320 C310 250 290 170 300 100 C350 150 400 230 410 320 Z"/>
-    <path d="M440 320 C490 250 510 170 500 100 C450 150 400 230 390 320 Z"/>
-    <path d="M350 325 C280 290 230 230 210 170 C280 190 350 240 390 320 Z"/>
-    <path d="M450 325 C520 290 570 230 590 170 C520 190 450 240 410 320 Z"/>
-    <path d="M345 330 C280 330 220 300 180 260 C250 250 320 270 370 320 Z"/>
-    <path d="M455 330 C520 330 580 300 620 260 C550 250 480 270 430 320 Z"/>
+    <path d="M352 330 C290 290 250 220 236 150 C300 170 360 220 400 300 Z"/>
+    <path d="M448 330 C510 290 550 220 564 150 C500 170 440 220 400 300 Z"/>
+    <path d="M340 340 C270 340 200 310 160 262 C240 250 310 270 370 316 Z"/>
+    <path d="M460 340 C530 340 600 310 640 262 C560 250 490 270 430 316 Z"/>
+    <path d="M372 326 C330 260 300 190 296 110 C350 160 390 240 404 316 Z"/>
+    <path d="M428 326 C470 260 500 190 504 110 C450 160 410 240 396 316 Z"/>
+    <path d="M360 330 C340 240 360 130 400 50 C440 130 460 240 440 330 Z"/>
     <ellipse cx="400" cy="520" rx="190" ry="225"/>
-    <path d="M551 383 L543 372 L534 361 L525 351 L516 341 L507 334 L483 364 L525 416 L551 383 Z" stroke-width="10"/>
-    <path d="M430 298 L425 297 L412 295 L400 295 L388 295 L375 297 L370 298 L358 312 L400 364 L442 312 Z" stroke-width="10"/>
-    <path d="M442 312 L400 364 L442 416 L483 364 Z" stroke-width="10"/>
-    <path d="M483 364 L442 416 L483 468 L525 416 Z" stroke-width="10"/>
-    <path d="M525 416 L483 468 L525 520 L566 468 Z" stroke-width="10"/>
-    <path d="M590 535 L590 520 L590 505 L589 496 L566 468 L525 520 L566 572 L589 544 Z" stroke-width="10"/>
-    <path d="M358 312 L317 364 L358 416 L400 364 Z" stroke-width="10"/>
-    <path d="M400 364 L358 416 L400 468 L442 416 Z" stroke-width="10"/>
-    <path d="M442 416 L400 468 L442 520 L483 468 Z" stroke-width="10"/>
-    <path d="M483 468 L442 520 L483 572 L525 520 Z" stroke-width="10"/>
-    <path d="M525 520 L483 572 L525 624 L566 572 Z" stroke-width="10"/>
-    <path d="M293 334 L284 341 L275 351 L266 361 L257 372 L249 383 L275 416 L317 364 Z" stroke-width="10"/>
-    <path d="M317 364 L275 416 L317 468 L358 416 Z" stroke-width="10"/>
-    <path d="M358 416 L317 468 L358 520 L400 468 Z" stroke-width="10"/>
-    <path d="M400 468 L358 520 L400 572 L442 520 Z" stroke-width="10"/>
-    <path d="M442 520 L400 572 L442 624 L483 572 Z" stroke-width="10"/>
-    <path d="M483 572 L442 624 L483 676 L525 624 Z" stroke-width="10"/>
-    <path d="M516 699 L525 689 L534 679 L543 668 L551 657 L525 624 L483 676 L507 706 Z" stroke-width="10"/>
-    <path d="M275 416 L234 468 L275 520 L317 468 Z" stroke-width="10"/>
-    <path d="M317 468 L275 520 L317 572 L358 520 Z" stroke-width="10"/>
-    <path d="M358 520 L317 572 L358 624 L400 572 Z" stroke-width="10"/>
-    <path d="M400 572 L358 624 L400 676 L442 624 Z" stroke-width="10"/>
-    <path d="M442 624 L400 676 L442 728 L483 676 Z" stroke-width="10"/>
-    <path d="M234 468 L211 496 L210 505 L210 520 L210 535 L211 544 L234 572 L275 520 Z" stroke-width="10"/>
-    <path d="M275 520 L234 572 L275 624 L317 572 Z" stroke-width="10"/>
-    <path d="M317 572 L275 624 L317 676 L358 624 Z" stroke-width="10"/>
-    <path d="M358 624 L317 676 L358 728 L400 676 Z" stroke-width="10"/>
-    <path d="M400 676 L358 728 L370 742 L375 743 L388 745 L400 745 L412 745 L425 743 L430 742 L442 728 Z" stroke-width="10"/>
-    <path d="M275 624 L249 657 L257 668 L266 679 L275 689 L284 699 L293 706 L317 676 Z" stroke-width="10"/>
+    <path d="M401 301 L584 529 M307 331 L554 639 M246 401 L493 709 M216 511 L399 739 M216 529 L399 301 M246 639 L493 331 M307 709 L554 401 M401 739 L584 511" fill="none" stroke-width="10"/>
   </g>
 </svg>

@@ -9,8 +9,8 @@
     <path d="M400 305 C430 240 545 240 545 335 C545 385 522 405 528 440 C565 535 490 600 400 600 C310 600 235 535 272 440 C278 405 255 385 255 335 C255 240 370 240 400 305 Z"/>
     <circle cx="335" cy="345" r="30" fill="#222"/>
     <circle cx="465" cy="345" r="30" fill="#222"/>
-    <circle cx="346" cy="334" r="10" stroke="none"/>
-    <circle cx="476" cy="334" r="10" stroke="none"/>
+    <circle cx="346" cy="334" r="7" stroke="none"/>
+    <circle cx="476" cy="334" r="7" stroke="none"/>
     <ellipse cx="382" cy="440" rx="9" ry="13" fill="#222" stroke="none"/>
     <ellipse cx="418" cy="440" rx="9" ry="13" fill="#222" stroke="none"/>
     <path d="M318 492 Q400 565 482 492" fill="none" stroke-width="10"/>

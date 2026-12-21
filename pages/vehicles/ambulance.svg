@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Ambulance" data-vi="Xe cứu thương" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <g transform="translate(0,-30)">
-      <path d="M545 302 C545 260 597 260 597 302 Z"/>
-      <rect x="80" y="230" width="440" height="330" rx="30"/>
-      <path d="M505 300 L605 300 C635 300 652 318 668 350 L705 420 C716 432 722 448 722 470 L722 530 C722 550 708 560 690 560 L505 560 Z"/>
-      <path d="M535 328 L598 328 C615 328 627 340 638 360 L668 420 L535 420 Z"/>
-      <path d="M545 455 L585 455" fill="none" stroke-width="10"/>
-      <polygon points="268,300 332,300 332,363 395,363 395,427 332,427 332,490 268,490 268,427 205,427 205,363 268,363"/>
-      <path d="M722 450 L702 450 C692 450 688 457 688 465 L688 478 C688 488 694 492 704 492 L722 492 Z" stroke-width="10"/>
-      <circle cx="215" cy="560" r="72"/>
-      <circle cx="215" cy="560" r="28"/>
-      <circle cx="605" cy="560" r="72"/>
-      <circle cx="605" cy="560" r="28"/>
+    <g transform="translate(0,-14)">
+      <path d="M570 282 C570 232 630 232 630 282 Z"/>
+      <rect x="58" y="175" width="450" height="420" rx="28"/>
+      <path d="M500 280 L610 280 C642 280 660 298 676 332 L716 420 C732 434 742 452 742 478 L742 565 C742 585 728 595 708 595 L500 595 Z"/>
+      <path d="M535 315 L604 315 C622 315 633 327 644 350 L676 420 L535 420 Z"/>
+      <path d="M545 460 L590 460" fill="none" stroke-width="10"/>
+      <circle cx="712" cy="508" r="24"/>
+      <polygon points="245,250 321,250 321,326 397,326 397,402 321,402 321,478 245,478 245,402 169,402 169,326 245,326"/>
+      <circle cx="210" cy="595" r="90"/>
+      <circle cx="210" cy="595" r="35"/>
+      <circle cx="600" cy="595" r="90"/>
+      <circle cx="600" cy="595" r="35"/>
     </g>
   </g>
 </svg>

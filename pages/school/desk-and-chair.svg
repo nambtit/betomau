@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Desk and Chair" data-vi="Bàn ghế" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="90" y="360" width="400" height="50" rx="12"/>
+    <rect x="124" y="410" width="332" height="80" rx="6"/>
+    <rect x="130" y="490" width="44" height="220" rx="12"/>
+    <rect x="406" y="490" width="44" height="220" rx="12"/>
+    <rect x="560" y="300" width="150" height="250" rx="26"/>
+    <rect x="536" y="500" width="198" height="46" rx="12"/>
+    <rect x="556" y="546" width="40" height="164" rx="12"/>
+    <rect x="674" y="546" width="40" height="164" rx="12"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Chalkboard" data-vi="Bảng đen" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="160" y="560" width="30" height="180" rx="8"/>
+    <rect x="610" y="560" width="30" height="180" rx="8"/>
+    <rect x="80" y="110" width="640" height="460" rx="20"/>
+    <rect x="120" y="150" width="560" height="380" rx="8"/>
+    <path d="M200 470 L200 360 L290 290 L380 360 L380 470 Z" stroke-width="10"/>
+    <rect x="266" y="400" width="48" height="70" rx="6" stroke-width="10"/>
+    <circle cx="560" cy="250" r="50" stroke-width="10"/>
+    <path d="M560 176 L560 160 M560 324 L560 340 M486 250 L470 250 M634 250 L650 250" fill="none" stroke-width="9"/>
+    <path d="M440 470 Q500 430 560 470 Q620 430 650 470" fill="none" stroke-width="9"/>
+    <rect x="70" y="566" width="660" height="34" rx="10"/>
+    <rect x="190" y="528" width="70" height="38" rx="8"/>
+    <rect x="470" y="540" width="90" height="26" rx="8"/>
+    <rect x="580" y="540" width="70" height="26" rx="8"/>
+  </g>
+</svg>

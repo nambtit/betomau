@@ -14,7 +14,7 @@
     <ellipse cx="400" cy="360" rx="28" ry="19" fill="#222"/>
     <circle cx="338" cy="300" r="27" fill="#222"/>
     <circle cx="462" cy="300" r="27" fill="#222"/>
-    <circle cx="347" cy="290" r="9" stroke="none"/>
-    <circle cx="471" cy="290" r="9" stroke="none"/>
+    <circle cx="347" cy="290" r="7" stroke="none"/>
+    <circle cx="471" cy="290" r="7" stroke="none"/>
   </g>
 </svg>

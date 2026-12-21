@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Tet Couplet Scrolls" data-vi="Câu đối Tết" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M140 156 L220 92 L300 156 M500 156 L580 92 L660 156" fill="none" stroke-width="9"/>
+    <circle cx="220" cy="90" r="12" fill="#222"/>
+    <circle cx="580" cy="90" r="12" fill="#222"/>
+    <rect x="150" y="160" width="140" height="490"/>
+    <rect x="510" y="160" width="140" height="490"/>
+    <path d="M233 262 A18 18 0 1 1 241 287 A18 18 0 1 1 220 302 A18 18 0 1 1 199 287 A18 18 0 1 1 207 262 A18 18 0 1 1 233 262 Z"/>
+    <path d="M233 392 A18 18 0 1 1 241 417 A18 18 0 1 1 220 432 A18 18 0 1 1 199 417 A18 18 0 1 1 207 392 A18 18 0 1 1 233 392 Z"/>
+    <path d="M233 522 A18 18 0 1 1 241 547 A18 18 0 1 1 220 562 A18 18 0 1 1 199 547 A18 18 0 1 1 207 522 A18 18 0 1 1 233 522 Z"/>
+    <path d="M593 262 A18 18 0 1 1 601 287 A18 18 0 1 1 580 302 A18 18 0 1 1 559 287 A18 18 0 1 1 567 262 A18 18 0 1 1 593 262 Z"/>
+    <path d="M593 392 A18 18 0 1 1 601 417 A18 18 0 1 1 580 432 A18 18 0 1 1 559 417 A18 18 0 1 1 567 392 A18 18 0 1 1 593 392 Z"/>
+    <path d="M593 522 A18 18 0 1 1 601 547 A18 18 0 1 1 580 562 A18 18 0 1 1 559 547 A18 18 0 1 1 567 522 A18 18 0 1 1 593 522 Z"/>
+    <rect x="124" y="140" width="192" height="26" rx="13"/>
+    <rect x="484" y="140" width="192" height="26" rx="13"/>
+    <rect x="124" y="644" width="192" height="26" rx="13"/>
+    <rect x="484" y="644" width="192" height="26" rx="13"/>
+  </g>
+</svg>

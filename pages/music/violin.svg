@@ -1,21 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Violin" data-vi="Đàn vĩ cầm" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
     <g transform="rotate(40 400 420)">
-      <rect x="388" y="40" width="24" height="720" rx="10"/>
-      <rect x="380" y="640" width="40" height="70" rx="8"/>
+      <rect x="386" y="40" width="28" height="720" rx="12"/>
+      <rect x="376" y="636" width="48" height="80" rx="10"/>
     </g>
-    <g transform="translate(400 410) scale(0.9) translate(-400 -400)">
-      <rect x="378" y="95" width="44" height="90" rx="10"/>
-      <circle cx="400" cy="78" r="30"/>
-      <circle cx="400" cy="78" r="10" fill="#222" stroke="none"/>
-      <path d="M378 115 H350 M378 160 H350 M422 135 H450 M422 175 H450" fill="none" stroke-width="14"/>
+    <g transform="translate(400 410) scale(0.92) translate(-400 -400)">
+      <rect x="376" y="95" width="48" height="90" rx="10"/>
+      <circle cx="400" cy="76" r="32"/>
+      <circle cx="400" cy="76" r="10" fill="#222" stroke="none"/>
+      <path d="M376 115 H346 M376 160 H346 M424 135 H454 M424 175 H454" fill="none" stroke-width="14"/>
       <path d="M400 250 C460 248 515 270 515 330 C515 365 500 385 505 400 C468 420 462 490 510 520 C560 545 565 650 480 700 C450 715 425 718 400 718 C375 718 350 715 320 700 C235 650 240 545 290 520 C338 490 332 420 295 400 C300 385 285 365 285 330 C285 270 340 248 400 250 Z"/>
       <path d="M455 430 C472 465 438 515 456 560 M345 430 C328 465 362 515 344 560" fill="none" stroke-width="8"/>
-      <path d="M380 185 L420 185 L432 545 L368 545 Z"/>
-      <path d="M380 600 L420 600 L412 690 Q400 700 388 690 Z"/>
-      <path d="M352 578 L448 578 L440 556 L360 556 Z" stroke-width="10"/>
-      <ellipse cx="325" cy="668" rx="46" ry="22"/>
-      <path d="M388 185 V600 M400 185 V600 M412 185 V600" fill="none" stroke-width="7"/>
+      <path d="M378 185 L422 185 L436 545 L364 545 Z"/>
+      <path d="M374 604 L426 604 L416 692 Q400 704 384 692 Z"/>
+      <path d="M342 586 L458 586 L446 550 L354 550 Z" stroke-width="10"/>
+      <path d="M392 205 V525 M408 205 V525" fill="none" stroke-width="7"/>
     </g>
   </g>
 </svg>

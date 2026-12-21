@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Year of the Goat" data-vi="Tuổi Mùi - Con dê" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M512 610 C536 580 566 584 568 606 C560 622 534 626 512 626 Z"/>
+    <path d="M324 430 C252 490 232 640 296 692 L504 692 C568 640 548 490 476 430 Z"/>
+    <ellipse cx="400" cy="594" rx="86" ry="78"/>
+    <ellipse cx="318" cy="560" rx="34" ry="56" transform="rotate(-24 318 560)"/>
+    <ellipse cx="482" cy="560" rx="34" ry="56" transform="rotate(24 482 560)"/>
+    <ellipse cx="326" cy="696" rx="64" ry="34"/>
+    <ellipse cx="474" cy="696" rx="64" ry="34"/>
+    <path d="M336 210 C318 140 270 100 220 104 C260 130 290 170 300 220 Z"/>
+    <path d="M464 210 C482 140 530 100 580 104 C540 130 510 170 500 220 Z"/>
+    <path d="M296 158 L272 176 M276 128 L250 140 M504 158 L528 176 M524 128 L550 140" fill="none" stroke-width="8"/>
+    <ellipse cx="236" cy="318" rx="62" ry="24" transform="rotate(18 236 318)"/>
+    <ellipse cx="564" cy="318" rx="62" ry="24" transform="rotate(-18 564 318)"/>
+    <path d="M360 436 C358 500 380 540 404 576 C414 540 442 500 440 436 Z"/>
+    <ellipse cx="400" cy="320" rx="140" ry="150"/>
+    <circle cx="342" cy="300" r="25" fill="#222"/>
+    <circle cx="458" cy="300" r="25" fill="#222"/>
+    <circle cx="350" cy="291" r="8.5" stroke="none"/>
+    <circle cx="466" cy="291" r="8.5" stroke="none"/>
+    <ellipse cx="380" cy="388" rx="8" ry="11" fill="#222"/>
+    <ellipse cx="420" cy="388" rx="8" ry="11" fill="#222"/>
+    <path d="M372 414 Q400 432 428 414" fill="none" stroke-width="9"/>
+  </g>
+</svg>

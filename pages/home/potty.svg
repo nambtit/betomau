@@ -1,19 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Potty" data-vi="Cái bô" data-level="2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Potty" data-vi="Cái bô" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M200 420 C200 360 250 330 268 300 L268 210 C268 150 532 150 532 210 L532 300 C550 330 600 360 600 420 Z"/>
-    <rect x="250" y="640" width="300" height="56" rx="28"/>
-    <path d="M222 470 C132 455 127 595 234 590 Z"/>
-    <path d="M578 470 C668 455 673 595 566 590 Z"/>
-    <ellipse cx="187" cy="527" rx="20" ry="30"/>
-    <ellipse cx="613" cy="527" rx="20" ry="30"/>
-    <path d="M190 430 C195 570 235 660 300 665 L500 665 C565 660 605 570 610 430 Z"/>
-    <ellipse cx="400" cy="430" rx="228" ry="95"/>
-    <ellipse cx="400" cy="436" rx="148" ry="56"/>
-    <path d="M345 508 C348 452 452 452 455 508 C420 516 380 516 345 508 Z"/>
-    <path d="M368 252 L330 262 L368 274 Z"/>
-    <ellipse cx="424" cy="284" rx="66" ry="38"/>
-    <circle cx="390" cy="244" r="34"/>
-    <circle cx="396" cy="238" r="7" fill="#222"/>
-    <path d="M410 284 Q432 302 458 284" fill="none" stroke-width="8"/>
+    <path d="M222 470 L236 230 C240 140 560 140 564 230 L578 470 Z"/>
+    <path d="M400 330 C380 290 320 296 324 340 C328 380 380 400 400 420 C420 400 472 380 476 340 C480 296 420 290 400 330 Z"/>
+    <rect x="250" y="650" width="300" height="60" rx="30"/>
+    <path d="M168 480 C172 610 230 668 310 676 L490 676 C570 668 628 610 632 480 Z"/>
+    <ellipse cx="400" cy="480" rx="238" ry="78"/>
+    <ellipse cx="400" cy="486" rx="160" ry="44"/>
+    <path d="M330 548 C336 500 464 500 470 548 C424 560 376 560 330 548 Z"/>
+    <circle cx="330" cy="608" r="18" fill="#222"/>
+    <circle cx="470" cy="608" r="18" fill="#222"/>
+    <circle cx="336" cy="602" r="6" fill="#fff" stroke="none"/>
+    <circle cx="476" cy="602" r="6" fill="#fff" stroke="none"/>
+    <path d="M374 626 Q400 650 426 626" fill="none" stroke-width="9"/>
   </g>
 </svg>

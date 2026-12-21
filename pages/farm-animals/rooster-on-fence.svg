@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Rooster On The Fence" data-vi="Gà trống gáy trên hàng rào" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="680" cy="112" r="44"/>
-    <path d="M680 46 L680 30 M680 178 L680 194 M614 112 L598 112 M746 112 L762 112 M634 66 L622 54 M726 66 L738 54 M634 158 L622 170 M726 158 L738 170" fill="none" stroke-width="10"/>
     <path d="M70 710 L70 450 L100 410 L130 450 L130 710 Z"/>
     <path d="M370 710 L370 450 L400 410 L430 450 L430 710 Z"/>
     <path d="M670 710 L670 450 L700 410 L730 450 L730 710 Z"/>

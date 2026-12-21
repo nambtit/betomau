@@ -9,9 +9,6 @@
     <circle cx="240" cy="375" r="32" fill="#222"/>
     <circle cx="251.2" cy="363.8" r="11.5" stroke="none"/>
     <path d="M150 438 Q205 470 270 450" fill="none" stroke-width="11"/>
-    <circle cx="390" cy="330" r="24"/>
-    <circle cx="470" cy="370" r="20"/>
-    <circle cx="380" cy="410" r="18"/>
     </g>
   </g>
 </svg>

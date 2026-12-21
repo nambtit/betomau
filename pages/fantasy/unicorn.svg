@@ -1,26 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Unicorn" data-vi="Kỳ lân" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M205 450 C130 425 75 485 85 570 C135 560 160 515 205 495 Z"/>
-    <path d="M212 475 C150 505 128 575 160 645 C200 605 210 545 228 505 Z"/>
-    <rect x="262" y="540" width="56" height="140" rx="24"/>
-    <rect x="478" y="540" width="56" height="140" rx="24"/>
-    <rect x="258" y="650" width="64" height="45" rx="16"/>
-    <rect x="474" y="650" width="64" height="45" rx="16"/>
+    <path d="M200 440 C125 420 70 480 80 570 C130 560 160 515 205 490 Z"/>
+    <path d="M210 470 C150 505 128 580 162 650 C200 610 212 545 230 505 Z"/>
+    <path d="M285 490 C285 560 293 590 293 642 L287 690 L357 690 L351 642 C351 590 359 560 359 490 Z"/>
+    <path d="M293 642 L351 642" fill="none" stroke-width="10"/>
+    <path d="M480 490 C480 560 488 590 488 642 L482 690 L552 690 L546 642 C546 590 554 560 554 490 Z"/>
+    <path d="M488 642 L546 642" fill="none" stroke-width="10"/>
+    <path d="M212 500 C212 570 220 612 220 664 L214 712 L284 712 L278 664 C278 612 286 570 286 500 Z"/>
+    <path d="M220 664 L278 664" fill="none" stroke-width="10"/>
+    <path d="M408 500 C408 570 416 612 416 664 L410 712 L480 712 L474 664 C474 612 482 570 482 500 Z"/>
+    <path d="M416 664 L474 664" fill="none" stroke-width="10"/>
     <path d="M430 440 C450 380 480 330 510 295 L605 322 C582 365 556 420 542 470 Z"/>
-    <ellipse cx="370" cy="495" rx="180" ry="105"/>
-    <rect x="212" y="555" width="60" height="140" rx="26"/>
-    <rect x="428" y="555" width="60" height="140" rx="26"/>
-    <rect x="208" y="665" width="68" height="45" rx="16"/>
-    <rect x="424" y="665" width="68" height="45" rx="16"/>
+    <ellipse cx="370" cy="480" rx="180" ry="100"/>
     <path d="M530 190 L540 110 L585 170 Z"/>
     <path d="M470 265 C470 185 540 155 600 165 C660 175 692 225 702 282 C712 332 692 372 642 374 C592 377 562 362 532 342 C492 322 470 302 470 265 Z"/>
     <path d="M575 165 C520 140 462 165 452 218 C418 232 402 280 422 312 C392 332 388 382 412 412 C398 432 404 462 432 470 L470 408 C482 352 502 302 532 252 C548 222 560 195 575 165 Z"/>
-    <path d="M588 172 L655 52 L628 184 Z"/>
-    <path d="M600 148 L634 158 M613 120 L641 128 M626 92 L647 98" fill="none" stroke-width="8"/>
-    <path d="M590 175 C560 180 545 205 548 232 C572 225 588 205 596 185 Z"/>
+    <path d="M584 175 L660 42 L632 188 Z"/>
     <circle cx="595" cy="255" r="22" fill="#222"/>
     <circle cx="602" cy="247" r="7" stroke="none"/>
-    <circle cx="670" cy="330" r="7" fill="#222"/>
-    <path d="M620 350 Q645 362 670 350" fill="none" stroke-width="8"/>
+    <circle cx="672" cy="322" r="7" fill="#222"/>
+    <path d="M622 348 Q645 360 668 348" fill="none" stroke-width="9"/>
   </g>
 </svg>

@@ -1,19 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Guitar" data-vi="Đàn ghi-ta" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
     <g transform="rotate(25 400 400) translate(0 8)">
-      <rect x="372" y="100" width="56" height="210"/>
-      <rect x="352" y="45" width="96" height="80" rx="20"/>
-      <circle cx="378" cy="70" r="9" fill="#222" stroke="none"/>
-      <circle cx="422" cy="70" r="9" fill="#222" stroke="none"/>
-      <circle cx="378" cy="100" r="9" fill="#222" stroke="none"/>
-      <circle cx="422" cy="100" r="9" fill="#222" stroke="none"/>
-      <path d="M372 165 H428 M372 210 H428 M372 255 H428" fill="none" stroke-width="8"/>
+      <rect x="370" y="100" width="60" height="210"/>
+      <rect x="350" y="40" width="100" height="86" rx="22"/>
+      <circle cx="378" cy="66" r="10" fill="#222" stroke="none"/>
+      <circle cx="422" cy="66" r="10" fill="#222" stroke="none"/>
+      <circle cx="378" cy="98" r="10" fill="#222" stroke="none"/>
+      <circle cx="422" cy="98" r="10" fill="#222" stroke="none"/>
       <path d="M400 285 C470 285 525 325 522 390 C519 440 485 455 490 485 C495 520 575 535 572 610 C569 690 490 725 400 725 C310 725 231 690 228 610 C225 535 305 520 310 485 C315 455 281 440 278 390 C275 325 330 285 400 285 Z"/>
-      <path d="M445 545 C505 545 525 600 495 620 C470 632 448 600 445 545 Z" stroke-width="10"/>
-      <circle cx="400" cy="480" r="68"/>
-      <circle cx="400" cy="480" r="48"/>
-      <rect x="345" y="610" width="110" height="30" rx="10"/>
-      <path d="M384 125 V612 M400 125 V612 M416 125 V612" fill="none" stroke-width="7"/>
+      <circle cx="400" cy="480" r="72"/>
+      <circle cx="400" cy="480" r="46"/>
+      <rect x="340" y="610" width="120" height="34" rx="12"/>
+      <path d="M386 152 V385 M414 152 V385 M386 565 V610 M414 565 V610" fill="none" stroke-width="7"/>
     </g>
   </g>
 </svg>

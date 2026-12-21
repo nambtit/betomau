@@ -9,9 +9,9 @@
     <circle cx="450" cy="380" r="60"/>
     <ellipse cx="400" cy="330" rx="40" ry="26" fill="#222"/>
     <circle cx="330" cy="265" r="22" fill="#222"/>
-    <circle cx="337.7" cy="257.3" r="7.9" stroke="none"/>
+    <circle cx="337.7" cy="257.3" r="7.5" stroke="none"/>
     <circle cx="470" cy="265" r="22" fill="#222"/>
-    <circle cx="477.7" cy="257.3" r="7.9" stroke="none"/>
+    <circle cx="477.7" cy="257.3" r="7.5" stroke="none"/>
     <g fill="#222" stroke="none"><circle cx="330" cy="385" r="8"/><circle cx="360" cy="405" r="8"/><circle cx="325" cy="415" r="8"/><circle cx="470" cy="385" r="8"/><circle cx="440" cy="405" r="8"/><circle cx="475" cy="415" r="8"/></g>
   </g>
 </svg>

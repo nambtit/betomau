@@ -1,31 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Swing" data-vi="Xích đu" data-level="3">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Swing" data-vi="Xích đu" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <polygon points="150,150 180,150 118,715 88,715"/>
-    <polygon points="150,150 180,150 242,715 212,715"/>
-    <rect x="125" y="510" width="110" height="24" rx="6"/>
-    <polygon points="620,150 650,150 712,715 682,715"/>
-    <polygon points="620,150 650,150 588,715 558,715"/>
-    <rect x="565" y="510" width="110" height="24" rx="6"/>
-    <path d="M325 160 V525 M475 160 V525" fill="none" stroke-width="10"/>
-    <ellipse cx="400" cy="485" rx="58" ry="52"/>
-    <ellipse cx="400" cy="492" rx="32" ry="30" stroke-width="9"/>
-    <circle cx="352" cy="352" r="24"/>
-    <circle cx="448" cy="352" r="24"/>
-    <circle cx="352" cy="352" r="11" stroke-width="8"/>
-    <circle cx="448" cy="352" r="11" stroke-width="8"/>
-    <circle cx="400" cy="400" r="62"/>
-    <ellipse cx="400" cy="420" rx="28" ry="22" stroke-width="9"/>
-    <ellipse cx="400" cy="410" rx="11" ry="8" fill="#222" stroke-width="7"/>
-    <path d="M400 418 V428 M388 428 Q400 438 412 428" fill="none" stroke-width="7"/>
-    <circle cx="376" cy="388" r="9" fill="#222" stroke="none"/>
-    <circle cx="424" cy="388" r="9" fill="#222" stroke="none"/>
-    <ellipse cx="337" cy="470" rx="20" ry="30"/>
-    <ellipse cx="463" cy="470" rx="20" ry="30"/>
-    <rect x="290" y="520" width="220" height="40" rx="14"/>
-    <ellipse cx="370" cy="572" rx="24" ry="32"/>
-    <ellipse cx="430" cy="572" rx="24" ry="32"/>
-    <rect x="100" y="128" width="600" height="42" rx="14"/>
-    <path d="M60 715 H740" fill="none" stroke-width="10"/>
-    <path d="M360 715 L350 690 M370 715 L374 686 M380 715 L392 692 M440 715 L430 690 M450 715 L454 686 M460 715 L472 692" fill="none" stroke-width="8"/>
+    <polygon points="132,140 168,140 112,720 76,720"/>
+    <polygon points="132,140 168,140 224,720 188,720"/>
+    <polygon points="632,140 668,140 724,720 688,720"/>
+    <polygon points="632,140 668,140 612,720 576,720"/>
+    <path d="M262 160 V550 M538 160 V550" fill="none" stroke-width="10"/>
+    <circle cx="335" cy="268" r="38"/>
+    <circle cx="465" cy="268" r="38"/>
+    <circle cx="400" cy="335" r="80"/>
+    <ellipse cx="400" cy="372" rx="40" ry="30"/>
+    <ellipse cx="400" cy="358" rx="13" ry="9" fill="#222" stroke-width="7"/>
+    <path d="M386 382 Q400 394 414 382" fill="none" stroke-width="8"/>
+    <circle cx="370" cy="315" r="11" fill="#222" stroke="none"/>
+    <circle cx="430" cy="315" r="11" fill="#222" stroke="none"/>
+    <circle cx="374" cy="311" r="4" stroke="none"/>
+    <circle cx="434" cy="311" r="4" stroke="none"/>
+    <ellipse cx="362" cy="596" rx="34" ry="44"/>
+    <ellipse cx="438" cy="596" rx="34" ry="44"/>
+    <ellipse cx="400" cy="475" rx="78" ry="74"/>
+    <ellipse cx="318" cy="455" rx="26" ry="44"/>
+    <ellipse cx="482" cy="455" rx="26" ry="44"/>
+    <rect x="236" y="540" width="328" height="40" rx="14"/>
+    <rect x="90" y="118" width="620" height="44" rx="16"/>
+    <path d="M50 720 H750" fill="none" stroke-width="10"/>
+    <path d="M330 720 L320 694 M340 720 L344 690 M350 720 L362 696 M450 720 L440 694 M460 720 L464 690 M470 720 L482 696" fill="none" stroke-width="8"/>
   </g>
 </svg>

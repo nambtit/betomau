@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Raincoat" data-vi="Áo mưa" data-level="3">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Raincoat" data-vi="Áo mưa" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M70 160 Q60 110 110 105 Q125 60 175 72 Q210 50 240 85 Q285 90 275 135 Q290 170 245 175 L110 175 Q70 178 70 160 Z"/>
     <path transform="translate(120 250)" d="M0 -26 C8 -12 18 0 18 10 C18 21 10 28 0 28 C-10 28 -18 21 -18 10 C-18 0 -8 -12 0 -26 Z" stroke-width="9"/>
     <path transform="translate(670 130)" d="M0 -26 C8 -12 18 0 18 10 C18 21 10 28 0 28 C-10 28 -18 21 -18 10 C-18 0 -8 -12 0 -26 Z" stroke-width="9"/>
     <path transform="translate(715 250)" d="M0 -26 C8 -12 18 0 18 10 C18 21 10 28 0 28 C-10 28 -18 21 -18 10 C-18 0 -8 -12 0 -26 Z" stroke-width="9"/>

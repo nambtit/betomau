@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Spring Rolls" data-vi="Chả giò" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="480" rx="330" ry="200"/>
+    <ellipse cx="400" cy="480" rx="270" ry="150" fill="none" stroke-width="9"/>
+    <path d="M190 420 C170 330 250 290 300 340 C320 300 380 310 380 360 C360 420 260 450 190 420 Z"/>
+    <rect x="240" y="380" width="300" height="70" rx="35"/>
+    <rect x="210" y="450" width="300" height="70" rx="35"/>
+    <rect x="250" y="520" width="300" height="70" rx="35"/>
+    <path d="M300 402 L310 412 M380 398 L390 408 M460 404 L470 414 M270 472 L280 482 M350 468 L360 478 M430 474 L440 484 M310 542 L320 552 M390 538 L400 548 M470 544 L480 554" fill="none" stroke-width="8"/>
+    <ellipse cx="610" cy="370" rx="80" ry="50"/>
+    <ellipse cx="610" cy="364" rx="60" ry="32"/>
+    <circle cx="594" cy="360" r="6" fill="#222"/>
+    <circle cx="622" cy="368" r="6" fill="#222"/>
+  </g>
+</svg>

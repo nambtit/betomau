@@ -1,2 +1,4 @@
 node_modules/
 .DS_Store
+tools/test-results/
+tools/playwright-report/

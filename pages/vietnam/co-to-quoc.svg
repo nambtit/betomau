@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Vietnamese Flag" data-vi="Cờ Tổ quốc" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M164 138 C290 96 420 176 540 136 C600 116 650 118 700 132 L700 456 C650 442 600 440 540 460 C420 500 290 420 164 462 Z"/>
+    <polygon points="422 186 447 263 529 263 463 311 488 389 422 341 356 389 381 311 315 263 397 263"/>
+    <rect x="138" y="104" width="28" height="590" rx="10"/>
+    <circle cx="152" cy="92" r="26"/>
+    <path d="M96 734 L112 690 L192 690 L208 734 Z"/>
+  </g>
+</svg>

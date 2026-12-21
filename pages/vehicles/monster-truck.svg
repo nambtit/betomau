@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Monster Truck" data-vi="Xe tải quái vật" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="110" cy="105" r="40"/>
-    <path d="M110 42 L110 28 M110 168 L110 182 M47 105 L33 105 M173 105 L187 105 M66 61 L56 51 M154 61 L164 51 M66 149 L56 159 M154 149 L164 159" fill="none" stroke-width="9"/>
-    <path d="M600 135 C568 135 566 97 598 93 C604 63 648 57 660 83 C676 63 716 73 710 103 C736 107 734 135 708 135 Z"/>
     <path d="M40 690 L760 690" fill="none" stroke-width="10"/>
     <path d="M205 388 L245 398 L205 408 L245 418 L205 428 M565 388 L605 398 L565 408 L605 418 L565 428" fill="none" stroke-width="9"/>
     <path d="M330 255 L355 162 C358 150 368 142 382 142 L470 142 C492 142 506 152 518 170 L575 255 Z"/>

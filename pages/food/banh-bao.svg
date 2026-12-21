@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Steamed Bun" data-vi="Bánh bao" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M360 150 Q340 120 360 92 M440 150 Q420 120 440 92" fill="none" stroke-width="10"/>
+    <path d="M190 520 C170 370 280 250 400 250 C520 250 630 370 610 520 Z"/>
+    <path d="M400 256 L400 286 M400 270 Q360 268 336 300 M400 270 Q440 268 464 300 M400 270 Q376 290 370 320 M400 270 Q424 290 430 320" fill="none" stroke-width="9"/>
+    <circle cx="350" cy="420" r="20" fill="#222"/>
+    <circle cx="450" cy="420" r="20" fill="#222"/>
+    <circle cx="357" cy="413" r="7" stroke="none"/>
+    <circle cx="457" cy="413" r="7" stroke="none"/>
+    <path d="M376 456 Q400 474 424 456" fill="none" stroke-width="9"/>
+    <rect x="130" y="500" width="540" height="44" rx="16"/>
+    <path d="M150 544 L650 544 L630 690 L170 690 Z"/>
+    <path d="M190 596 L610 596 M200 644 L600 644" fill="none" stroke-width="9"/>
+  </g>
+</svg>

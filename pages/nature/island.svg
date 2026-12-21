@@ -1,13 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Island" data-vi="Hòn đảo" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M130 60 L130 45 M130 220 L130 235 M50 140 L35 140 M210 140 L225 140 M73 83 L62 72 M187 83 L198 72 M73 197 L62 208 M187 197 L198 208" fill="none" stroke-width="10"/>
-    <circle cx="130" cy="140" r="52"/>
-    <path d="M553.5 175.5 C528 175.5 523.5 141 549 135 C544.5 105 579 88.5 598.5 103.5 C609 70.5 655.5 67.5 664.5 100.5 C690 90 714 115.5 699 139.5 C721.5 147 717 177 690 177 Z"/>
-    <path d="M60 600 Q94 580 128 600 T196 600 T264 600 T332 600 T400 600 T468 600 T536 600 T604 600 T672 600 T740 600 L740 740 L60 740 Z"/>
-    <path d="M100 690 Q125 675 150 690 M200 712 Q225 697 250 712 M440 700 Q465 685 490 700" fill="none" stroke-width="9"/>
-    <g transform="translate(75 40) scale(0.8)" stroke-width="15">
+    <g transform="translate(-45 -10)">
       <path d="M360 715 C395 570 410 430 425 300 L465 302 C458 430 452 570 452 715 Z"/>
-      <path d="M392 575 Q422 590 452 575 M402 505 Q430 520 455 505 M410 435 Q435 450 457 435 M417 370 Q440 383 460 370" fill="none" stroke-width="11"/>
+      <path d="M392 575 Q422 590 452 575 M402 505 Q430 520 455 505 M410 435 Q435 450 457 435 M417 370 Q440 383 460 370" fill="none" stroke-width="8"/>
       <path d="M0 0 C70 -75 200 -80 270 20 C190 -15 90 -5 0 0 Z" transform="translate(445 300) rotate(20) scale(0.9)"/>
       <path d="M0 0 C70 -75 200 -80 270 20 C190 -15 90 -5 0 0 Z" transform="translate(445 300) scale(-1 1) rotate(20) scale(0.9)"/>
       <path d="M0 0 C70 -75 200 -80 270 20 C190 -15 90 -5 0 0 Z" transform="translate(445 300) rotate(-30) scale(0.9)"/>
@@ -18,6 +13,8 @@
       <circle cx="475" cy="335" r="30"/>
       <circle cx="447" cy="372" r="30"/>
     </g>
+    <path d="M60 600 Q94 580 128 600 T196 600 T264 600 T332 600 T400 600 T468 600 T536 600 T604 600 T672 600 T740 600 L740 740 L60 740 Z"/>
+    <path d="M100 690 Q125 675 150 690 M200 712 Q225 697 250 712 M440 700 Q465 685 490 700" fill="none" stroke-width="9"/>
     <path d="M150 632 C220 525 580 525 650 632 Q400 655 150 632 Z"/>
     <path d="M285 568 L295 590 L318 592 L300 607 L306 630 L285 618 L264 630 L270 607 L252 592 L275 590 Z" stroke-width="9"/>
   </g>

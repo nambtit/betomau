@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="King Mandarin" data-vi="Quả cam sành" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 230 L404 170" fill="none" stroke-width="12"/>
+    <path d="M404 190 C440 130 530 120 576 146 C540 200 460 214 404 190 Z"/>
+    <path d="M404 190 C370 150 300 140 256 160 C290 200 350 208 404 190 Z"/>
+    <path d="M400 236 C560 220 690 320 680 460 C670 610 540 680 400 680 C260 680 130 610 120 460 C110 320 240 220 400 236 Z"/>
+    <path d="M350 250 Q400 290 450 250" fill="none" stroke-width="9"/>
+    <path d="M220 360 Q232 350 244 360 M330 340 Q342 330 354 340 M460 340 Q472 330 484 340 M570 380 Q582 370 594 380 M200 480 Q212 470 224 480 M300 450 Q312 440 324 450 M420 440 Q432 430 444 440 M540 470 Q552 460 564 480 M260 570 Q272 560 284 570 M380 560 Q392 550 404 560 M500 580 Q512 570 524 580 M610 540 Q622 530 634 540" fill="none" stroke-width="8"/>
+  </g>
+</svg>

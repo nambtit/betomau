@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cement Mixer" data-vi="Xe trộn bê tông" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <g transform="translate(0,-30)">
-      <rect x="85" y="478" width="480" height="50"/>
-      <rect x="160" y="400" width="32" height="85"/>
-      <rect x="455" y="420" width="36" height="65"/>
-      <g transform="rotate(12 320 360)">
-        <ellipse cx="320" cy="360" rx="215" ry="112"/>
-        <path d="M210 262 C250 310 250 410 210 458 M310 249 C350 300 350 420 310 471 M410 258 C450 310 450 410 410 462" fill="none" stroke-width="9"/>
-        <ellipse cx="112" cy="360" rx="24" ry="58"/>
+    <g transform="translate(0,-10)">
+      <rect x="70" y="490" width="460" height="60" rx="10"/>
+      <rect x="160" y="420" width="40" height="80" rx="8"/>
+      <rect x="420" y="430" width="40" height="70" rx="8"/>
+      <g transform="rotate(12 300 345)">
+        <ellipse cx="300" cy="345" rx="232" ry="138"/>
+        <path d="M200 222 C250 280 250 410 200 468 M330 208 C380 270 380 420 330 482" fill="none" stroke-width="10"/>
+        <ellipse cx="78" cy="345" rx="28" ry="70"/>
       </g>
-      <path d="M550 300 L640 300 C665 300 680 315 692 340 L720 420 C726 435 730 450 730 470 L730 520 C730 535 720 545 705 545 L550 545 Z"/>
-      <path d="M575 325 L635 325 C650 325 660 335 667 350 L690 420 L575 420 Z"/>
-      <path d="M585 460 L625 460" fill="none" stroke-width="10"/>
-      <path d="M730 455 L710 455 C700 455 696 462 696 470 L696 482 C696 492 702 496 712 496 L730 496 Z" stroke-width="10"/>
-      <circle cx="175" cy="545" r="70"/>
-      <circle cx="175" cy="545" r="27"/>
-      <circle cx="335" cy="545" r="70"/>
-      <circle cx="335" cy="545" r="27"/>
-      <circle cx="630" cy="545" r="70"/>
-      <circle cx="630" cy="545" r="27"/>
+      <path d="M510 280 L620 280 C652 280 670 298 686 332 L726 420 C736 434 742 452 742 478 L742 565 C742 585 728 595 708 595 L510 595 Z"/>
+      <path d="M545 315 L614 315 C632 315 643 327 654 350 L686 420 L545 420 Z"/>
+      <path d="M555 460 L600 460" fill="none" stroke-width="10"/>
+      <circle cx="712" cy="508" r="24"/>
+      <circle cx="175" cy="600" r="82"/>
+      <circle cx="175" cy="600" r="32"/>
+      <circle cx="365" cy="600" r="82"/>
+      <circle cx="365" cy="600" r="32"/>
+      <circle cx="625" cy="600" r="82"/>
+      <circle cx="625" cy="600" r="32"/>
     </g>
   </g>
 </svg>

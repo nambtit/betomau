@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Revolving Lantern" data-vi="Đèn kéo quân" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M400 70 L400 160" fill="none" stroke-width="10"/>
+    <circle cx="400" cy="62" r="16"/>
+    <rect x="250" y="250" width="300" height="300"/>
+    <path d="M320 420 C360 360 450 350 500 400 C450 450 360 450 320 420 Z"/>
+    <path d="M320 420 L284 388 L288 456 Z"/>
+    <path d="M394 370 C404 340 434 334 454 340 C444 356 434 366 424 374 Z"/>
+    <circle cx="472" cy="398" r="7" fill="#222"/>
+    <path d="M376 402 Q388 414 376 426 M412 396 Q424 410 412 424" fill="none" stroke-width="8"/>
+    <path d="M290 506 Q330 486 370 506 Q410 526 450 506 Q490 486 520 506" fill="none" stroke-width="9"/>
+    <path d="M300 300 L304 316 L320 316 L307 326 L312 342 L300 332 L288 342 L293 326 L280 316 L296 316 Z" stroke-width="8"/>
+    <rect x="236" y="250" width="28" height="300" rx="6"/>
+    <rect x="536" y="250" width="28" height="300" rx="6"/>
+    <path d="M196 254 Q226 272 262 272 L538 272 Q574 272 604 254 Q566 240 546 196 L254 196 Q234 240 196 254 Z"/>
+    <rect x="340" y="164" width="120" height="36" rx="12"/>
+    <path d="M220 546 L580 546 L548 596 L252 596 Z"/>
+    <path d="M276 596 L276 616 M400 596 L400 616 M524 596 L524 616" fill="none" stroke-width="8"/>
+    <path d="M262 616 L290 616 L300 690 L252 690 Z"/>
+    <path d="M386 616 L414 616 L424 700 L376 700 Z"/>
+    <path d="M510 616 L538 616 L548 690 L500 690 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Che Sweet Soup" data-vi="Chè" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="470 120 494 112 452 420 428 424"/>
+    <rect x="430" y="96" width="86" height="34" rx="12" transform="rotate(-8 473 113)"/>
+    <path d="M240 200 L560 200 L520 640 L280 640 Z"/>
+    <path d="M256 300 Q330 280 400 300 Q470 320 550 300" fill="none"/>
+    <path d="M266 420 Q330 400 400 420 Q470 440 539 420" fill="none"/>
+    <path d="M275 530 Q340 510 400 530 Q460 550 529 530" fill="none"/>
+    <rect x="290" y="220" width="64" height="58" rx="12" transform="rotate(-8 322 249)"/>
+    <rect x="380" y="226" width="62" height="56" rx="12" transform="rotate(10 411 254)"/>
+    <rect x="460" y="218" width="60" height="56" rx="12" transform="rotate(-6 490 246)"/>
+    <circle cx="320" cy="580" r="16"/>
+    <circle cx="380" cy="594" r="16"/>
+    <circle cx="440" cy="580" r="16"/>
+    <circle cx="480" cy="600" r="14"/>
+    <rect x="300" y="340" width="52" height="52" rx="8"/>
+    <rect x="420" y="350" width="52" height="52" rx="8"/>
+    <path d="M300 640 L500 640 L470 690 L330 690 Z"/>
+    <rect x="250" y="690" width="300" height="34" rx="14"/>
+  </g>
+</svg>

@@ -6,8 +6,8 @@
     <path d="M268 268 L302 240 L338 270 L376 236 L414 268 L454 234 L492 264 L528 244 C512 160 462 110 396 110 C326 112 276 170 268 268 Z"/>
     <circle cx="345" cy="350" r="27" fill="#222"/>
     <circle cx="455" cy="350" r="27" fill="#222"/>
-    <circle cx="355" cy="339" r="9" stroke="none"/>
-    <circle cx="465" cy="339" r="9" stroke="none"/>
+    <circle cx="355" cy="339" r="7" stroke="none"/>
+    <circle cx="465" cy="339" r="7" stroke="none"/>
     <path d="M364 396 Q400 380 436 396 L400 438 Z"/>
     <path d="M186 452 L238 420 L290 462 L340 418 L400 458 L460 418 L510 462 L562 420 L614 452 C628 604 540 712 400 712 C260 712 172 604 186 452 Z"/>
     <path d="M260 560 L300 590 L280 630 M560 540 L520 580 L548 612" fill="none" stroke-width="9"/>

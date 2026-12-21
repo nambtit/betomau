@@ -1,25 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Fire Truck" data-vi="Xe cứu hỏa" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <g transform="translate(0,-44)">
-      <rect x="150" y="300" width="30" height="62"/>
-      <rect x="450" y="300" width="30" height="62"/>
-      <path d="M615 322 C615 285 657 285 657 322 Z"/>
-      <rect x="75" y="360" width="455" height="205" rx="20"/>
-      <path d="M520 320 L615 320 C645 320 660 335 675 365 L712 430 C720 445 725 455 725 472 L725 540 C725 555 715 565 700 565 L520 565 Z"/>
-      <path d="M548 346 L610 346 C628 346 638 356 648 374 L678 430 L548 430 Z"/>
-      <path d="M560 465 L600 465" fill="none" stroke-width="10"/>
-      <rect x="95" y="255" width="510" height="50" rx="10"/>
-      <path d="M155 255 L155 305 M215 255 L215 305 M275 255 L275 305 M335 255 L335 305 M395 255 L395 305 M455 255 L455 305 M515 255 L515 305 M575 255 L575 305" fill="none" stroke-width="8"/>
-      <rect x="100" y="390" width="125" height="105" rx="10"/>
-      <rect x="240" y="390" width="125" height="105" rx="10"/>
-      <rect x="380" y="390" width="125" height="105" rx="10"/>
-      <path d="M725 455 L705 455 C695 455 691 462 691 470 L691 482 C691 492 697 496 707 496 L725 496 Z" stroke-width="10"/>
-      <circle cx="175" cy="565" r="68"/>
-      <circle cx="175" cy="565" r="26"/>
-      <circle cx="345" cy="565" r="68"/>
-      <circle cx="345" cy="565" r="26"/>
-      <circle cx="620" cy="565" r="68"/>
-      <circle cx="620" cy="565" r="26"/>
+    <g transform="translate(0,-40)">
+      <path d="M582 292 C582 245 642 245 642 292 Z"/>
+      <rect x="58" y="355" width="480" height="245" rx="22"/>
+      <path d="M522 290 L625 290 C655 290 672 305 688 338 L726 425 C736 440 742 455 742 475 L742 575 C742 590 732 600 717 600 L522 600 Z"/>
+      <path d="M555 322 L620 322 C640 322 650 332 660 352 L690 428 L555 428 Z"/>
+      <path d="M565 470 L605 470" fill="none" stroke-width="10"/>
+      <circle cx="710" cy="510" r="24"/>
+      <rect x="90" y="388" width="195" height="100" rx="14"/>
+      <rect x="310" y="388" width="195" height="100" rx="14"/>
+      <rect x="80" y="300" width="460" height="58" rx="12"/>
+      <path d="M172 300 L172 358 M264 300 L264 358 M356 300 L356 358 M448 300 L448 358" fill="none" stroke-width="10"/>
+      <circle cx="190" cy="600" r="90"/>
+      <circle cx="190" cy="600" r="34"/>
+      <circle cx="610" cy="600" r="90"/>
+      <circle cx="610" cy="600" r="34"/>
     </g>
   </g>
 </svg>

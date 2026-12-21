@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Mushroom" data-vi="Cây nấm" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+  <g transform="translate(0 -50)">
     <path d="M60 700 L740 700" fill="none"/>
     <path d="M270 450 C256 540 250 620 260 700 L460 700 C470 620 464 540 450 450 Z"/>
     <path d="M100 430 C100 200 620 200 620 430 C620 476 560 488 360 488 C160 488 100 476 100 430 Z"/>
@@ -26,7 +27,6 @@
     <circle cx="132" cy="563" r="27"/>
     <circle cx="170" cy="575" r="24"/>
     <path d="M90 700 C96 670 104 656 116 646 M116 700 C118 676 128 660 142 652 M150 700 C150 680 156 668 166 660 M520 700 C524 676 534 662 548 654 M700 700 C704 680 712 668 724 660" fill="none" stroke-width="9"/>
-    <circle cx="650" cy="140" r="46"/>
-    <path d="M716 140 L740 140 M697 187 L714 204 M650 206 L650 230 M603 187 L586 204 M584 140 L560 140 M603 93 L586 76 M650 74 L650 50 M697 93 L714 76" fill="none" stroke-width="10"/>
+    </g>
   </g>
 </svg>

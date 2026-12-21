@@ -7,7 +7,7 @@
     <path d="M490 285 C450 340 450 460 490 515" fill="none" stroke-width="10"/>
     <circle cx="565" cy="350" r="46"/>
     <circle cx="575" cy="355" r="28" fill="#222"/>
-    <circle cx="584.8" cy="345.2" r="10.1" stroke="none"/>
+    <circle cx="584.8" cy="345.2" r="7.5" stroke="none"/>
     <path d="M585 452 Q612 475 640 452" fill="none" stroke-width="10"/>
     <circle cx="715" cy="240" r="28"/>
     <circle cx="690" cy="150" r="24"/>

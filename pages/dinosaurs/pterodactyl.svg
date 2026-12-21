@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Pterodactyl" data-vi="Thằn lằn bay" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M375 390 C300 310 180 260 60 280 C100 330 120 400 110 470 C160 440 220 440 260 475 C295 450 340 450 380 480 Z"/>
-    <path d="M425 390 C500 310 620 260 740 280 C700 330 680 400 690 470 C640 440 580 440 540 475 C505 450 460 450 420 480 Z"/>
-    <path d="M370 550 L345 640 L310 660 M345 640 L360 665 M430 550 L455 640 L490 660 M455 640 L440 665" fill="none" stroke-width="12"/>
-    <ellipse cx="400" cy="470" rx="72" ry="115"/>
-    <ellipse cx="400" cy="495" rx="40" ry="70"/>
-    <path d="M360 260 L250 170 L405 215 Z"/>
-    <path d="M445 262 L655 302 C664 308 662 318 650 320 L445 348 Z"/>
-    <circle cx="400" cy="290" r="82"/>
-    <circle cx="420" cy="270" r="22" fill="#222"/>
-    <circle cx="427" cy="262" r="7" stroke="none"/>
-    <path d="M395 325 Q430 345 470 318" fill="none" stroke-width="9"/>
+    <path d="M372 410 C290 340 170 290 60 300 Q120 370 160 450 Q220 440 270 500 Q320 490 372 540 Z"/>
+    <path d="M428 410 C510 340 630 290 740 300 Q680 370 640 450 Q580 440 530 500 Q480 490 428 540 Z"/>
+    <path d="M382 530 L372 590 L350 610 M372 590 L382 616 M418 530 L428 590 L450 610 M428 590 L418 616" fill="none" stroke-width="10"/>
+    <ellipse cx="400" cy="460" rx="62" ry="100"/>
+    <ellipse cx="400" cy="480" rx="34" ry="62"/>
+    <path d="M362 258 C320 236 280 222 232 214 C218 212 214 230 226 236 C272 256 312 280 346 306 Z"/>
+    <path d="M444 272 C510 282 570 298 622 322 C632 327 628 342 616 341 C560 338 500 336 448 332 Z"/>
+    <circle cx="400" cy="290" r="64"/>
+    <circle cx="410" cy="278" r="24" fill="#222"/>
+    <circle cx="418" cy="270" r="8" stroke="none"/>
+    <path d="M378 322 Q396 334 418 326" fill="none" stroke-width="8"/>
   </g>
 </svg>

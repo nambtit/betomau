@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Floating Market Boat" data-vi="Chợ nổi" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="182" y="210" width="20" height="280" rx="6"/>
+    <path d="M168 150 L180 120 M192 146 L192 112 M216 150 L204 120" fill="none" stroke-width="10"/>
+    <ellipse cx="192" cy="196" rx="36" ry="48"/>
+    <path d="M176 176 L186 186 M200 186 L210 176 M176 208 L186 218 M200 218 L210 208" fill="none" stroke-width="8"/>
+    <path d="M484 474 L484 404 Q584 316 684 404 L684 474 Z"/>
+    <path d="M524 474 L524 424 Q584 376 644 424 L644 474 Z"/>
+    <path d="M500 380 Q584 330 668 380" fill="none" stroke-width="8"/>
+    <ellipse cx="420" cy="410" rx="34" ry="52"/>
+    <path d="M404 362 L392 318 L414 344 L420 306 L428 344 L450 318 L436 362 Z"/>
+    <path d="M410 396 L420 406 L430 396 M410 432 L420 442 L430 432" fill="none" stroke-width="8"/>
+    <path d="M318 352 Q316 330 330 318" fill="none" stroke-width="10"/>
+    <path d="M290 420 C266 380 290 344 324 354 C340 344 360 344 374 354 C406 344 428 380 404 420 Z"/>
+    <path d="M326 370 Q316 390 326 410 M372 370 Q382 390 372 410" fill="none" stroke-width="8"/>
+    <ellipse cx="270" cy="438" rx="60" ry="42"/>
+    <path d="M240 404 Q226 438 240 472 M300 404 Q314 438 300 472" fill="none" stroke-width="8"/>
+    <ellipse cx="372" cy="444" rx="52" ry="36"/>
+    <path d="M346 414 Q334 444 346 474 M398 414 Q410 444 398 474" fill="none" stroke-width="8"/>
+    <path d="M66 420 Q120 470 200 474 L640 474 Q700 470 734 436 C726 548 664 632 560 634 L240 634 C146 632 84 540 66 420 Z"/>
+    <path d="M78 494 Q140 518 220 520 L640 520 Q700 518 728 494" fill="none" stroke-width="10"/>
+    <path d="M116 566 Q166 526 216 566 Q166 604 116 566 Z"/>
+    <circle cx="172" cy="566" r="17" fill="#222"/>
+    <circle cx="178" cy="560" r="6" stroke="none"/>
+    <path d="M50 612 Q100 592 150 612 Q200 632 250 612 Q300 592 350 612 Q400 632 450 612 Q500 592 550 612 Q600 632 650 612 Q700 592 750 612 L750 740 L50 740 Z"/>
+    <path d="M130 690 Q160 676 190 690 M400 700 Q430 686 460 700 M600 680 Q630 666 660 680" fill="none" stroke-width="9"/>
+  </g>
+</svg>

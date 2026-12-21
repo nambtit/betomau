@@ -8,7 +8,7 @@
     <path d="M195 272 C150 262 108 276 104 298 C110 322 160 328 200 316 Z"/>
     <path d="M118 298 C140 296 165 296 188 294" fill="none" stroke-width="8"/>
     <circle cx="268" cy="262" r="24" fill="#222"/>
-    <circle cx="276" cy="254" r="8" stroke="none"/>
+    <circle cx="276" cy="254" r="7" stroke="none"/>
     <path d="M380 470 C440 440 540 440 590 470 C570 540 480 570 420 550 C390 540 375 505 380 470 Z"/>
     <path d="M430 500 C470 490 510 490 550 486" fill="none" stroke-width="8"/>
   </g>

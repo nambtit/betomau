@@ -2,10 +2,7 @@
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
     <ellipse cx="205" cy="620" rx="95" ry="80"/>
     <ellipse cx="595" cy="620" rx="95" ry="80"/>
-    <path d="M110 700 C100 670 150 650 200 668 C240 680 250 710 230 720 L130 720 C115 720 110 712 110 700 Z"/>
-    <path d="M690 700 C700 670 650 650 600 668 C560 680 550 710 570 720 L670 720 C685 720 690 712 690 700 Z"/>
     <ellipse cx="400" cy="585" rx="175" ry="145"/>
-    <ellipse cx="400" cy="615" rx="105" ry="95"/>
     <path d="M265 728 C265 690 292 680 325 680 C358 680 385 690 385 728 Z"/>
     <path d="M415 728 C415 690 442 680 475 680 C508 680 535 690 535 728 Z"/>
     <path d="M305 728 L308 708 M345 728 L342 708 M455 728 L458 708 M495 728 L492 708" fill="none" stroke-width="8"/>
@@ -14,12 +11,10 @@
     <circle cx="515" cy="245" r="80"/>
     <circle cx="292" cy="252" r="38" fill="#222"/>
     <circle cx="508" cy="252" r="38" fill="#222"/>
-    <circle cx="305" cy="238" r="13" stroke="none"/>
-    <circle cx="521" cy="238" r="13" stroke="none"/>
+    <circle cx="305" cy="238" r="7" stroke="none"/>
+    <circle cx="521" cy="238" r="7" stroke="none"/>
     <circle cx="380" cy="345" r="7" fill="#222" stroke="none"/>
     <circle cx="420" cy="345" r="7" fill="#222" stroke="none"/>
     <path d="M265 405 Q400 495 535 405" fill="none" stroke-width="10"/>
-    <circle cx="225" cy="420" r="28" stroke-width="8"/>
-    <circle cx="575" cy="420" r="28" stroke-width="8"/>
   </g>
 </svg>

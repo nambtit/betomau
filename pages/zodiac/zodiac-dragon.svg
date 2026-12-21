@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Year of the Dragon" data-vi="Tuổi Thìn - Con rồng" data-level="3">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M500 664 C620 704 704 650 694 548 C690 520 680 504 666 496 C650 506 650 524 652 546 C660 606 616 650 500 622 Z"/>
+    <path d="M666 500 C630 500 612 470 616 430 C630 446 640 450 648 444 C640 420 646 396 664 380 C668 404 680 416 692 420 C704 446 694 486 666 500 Z"/>
+    <path d="M700 600 L726 610 L700 628 Z" stroke-width="10"/>
+    <path d="M650 664 L668 690 L636 684 Z" stroke-width="10"/>
+    <path d="M324 430 C252 490 232 640 296 692 L504 692 C568 640 548 490 476 430 Z"/>
+    <ellipse cx="400" cy="594" rx="86" ry="78"/>
+    <path d="M326 640 Q400 656 474 640" fill="none" stroke-width="9"/>
+    <ellipse cx="318" cy="560" rx="34" ry="56" transform="rotate(-24 318 560)"/>
+    <ellipse cx="482" cy="560" rx="34" ry="56" transform="rotate(24 482 560)"/>
+    <path d="M378 552 C374 522 392 510 400 488 C408 510 426 522 422 552 Z"/>
+    <circle cx="400" cy="588" r="48"/>
+    <path d="M376 570 Q384 558 398 556" fill="none" stroke-width="8"/>
+    <ellipse cx="326" cy="696" rx="64" ry="34"/>
+    <ellipse cx="474" cy="696" rx="64" ry="34"/>
+    <path d="M296 664 L296 684 M326 662 L326 684 M356 664 L356 684 M444 664 L444 684 M474 662 L474 684 M504 664 L504 684" fill="none" stroke-width="8"/>
+    <path d="M262 380 C196 380 160 320 180 262 C190 290 210 300 228 296 C206 260 214 214 254 194 C250 224 262 246 282 250 Z"/>
+    <path d="M538 380 C604 380 640 320 620 262 C610 290 590 300 572 296 C594 260 586 214 546 194 C550 224 538 246 518 250 Z"/>
+    <path d="M346 190 L330 120 L300 96 L314 82 L338 104 L346 68 L366 72 L356 124 L372 186 Z"/>
+    <path d="M454 190 L470 120 L500 96 L486 82 L462 104 L454 68 L434 72 L444 124 L428 186 Z"/>
+    <path d="M372 176 C366 150 386 136 400 120 C414 136 434 150 428 176 Z"/>
+    <ellipse cx="400" cy="296" rx="156" ry="126"/>
+    <path d="M300 396 C250 404 212 424 192 456 C182 474 198 490 212 480" fill="none" stroke-width="9"/>
+    <path d="M500 396 C550 404 588 424 608 456 C618 474 602 490 588 480" fill="none" stroke-width="9"/>
+    <ellipse cx="400" cy="374" rx="114" ry="62"/>
+    <ellipse cx="370" cy="356" rx="12" ry="9" fill="#222"/>
+    <ellipse cx="430" cy="356" rx="12" ry="9" fill="#222"/>
+    <path d="M348 392 Q400 424 452 392" fill="none" stroke-width="9"/>
+    <path d="M306 248 Q336 226 368 244 M494 248 Q464 226 432 244" fill="none" stroke-width="9"/>
+    <circle cx="338" cy="286" r="25" fill="#222"/>
+    <circle cx="462" cy="286" r="25" fill="#222"/>
+    <circle cx="346" cy="277" r="8.5" stroke="none"/>
+    <circle cx="470" cy="277" r="8.5" stroke="none"/>
+  </g>
+</svg>

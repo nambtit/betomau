@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Banh Tet Rice Cake" data-vi="Bánh tét" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="140" cy="370" rx="52" ry="110"/>
+    <rect x="140" y="260" width="380" height="220"/>
+    <path d="M170 300 Q300 290 420 300 M190 440 Q300 450 400 440" fill="none" stroke-width="8"/>
+    <path d="M214 262 Q200 370 214 478 L238 478 Q224 370 238 262 Z"/>
+    <path d="M318 262 Q304 370 318 478 L342 478 Q328 370 342 262 Z"/>
+    <path d="M422 262 Q408 370 422 478 L446 478 Q432 370 446 262 Z"/>
+    <ellipse cx="520" cy="370" rx="52" ry="110"/>
+    <path d="M520 300 L530 330 M520 440 L510 410" fill="none" stroke-width="8"/>
+    <circle cx="580" cy="560" r="124"/>
+    <circle cx="580" cy="560" r="102"/>
+    <circle cx="580" cy="560" r="60"/>
+    <circle cx="580" cy="560" r="28"/>
+    <path d="M100 690 L700 690" fill="none"/>
+  </g>
+</svg>

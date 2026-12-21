@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Year of the Cat" data-vi="Tuổi Mão - Con mèo" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M500 664 C610 690 690 640 676 540 C670 490 640 460 616 470 C596 480 610 500 622 520 C640 570 620 640 500 620 Z"/>
+    <path d="M324 430 C252 490 232 640 296 692 L504 692 C568 640 548 490 476 430 Z"/>
+    <ellipse cx="400" cy="594" rx="86" ry="78"/>
+    <ellipse cx="318" cy="560" rx="34" ry="56" transform="rotate(-24 318 560)"/>
+    <ellipse cx="482" cy="560" rx="34" ry="56" transform="rotate(24 482 560)"/>
+    <ellipse cx="326" cy="696" rx="64" ry="34"/>
+    <ellipse cx="474" cy="696" rx="64" ry="34"/>
+    <path d="M262 260 L252 116 L360 196 Z"/>
+    <path d="M538 260 L548 116 L440 196 Z"/>
+    <path d="M276 226 L272 158 L326 198 Z" stroke-width="10"/>
+    <path d="M524 226 L528 158 L474 198 Z" stroke-width="10"/>
+    <ellipse cx="400" cy="332" rx="166" ry="140"/>
+    <path d="M380 204 L384 236 M400 200 L400 236 M420 204 L416 236" fill="none" stroke-width="9"/>
+    <circle cx="338" cy="318" r="25" fill="#222"/>
+    <circle cx="462" cy="318" r="25" fill="#222"/>
+    <circle cx="346" cy="309" r="8.5" stroke="none"/>
+    <circle cx="470" cy="309" r="8.5" stroke="none"/>
+    <path d="M386 362 L414 362 L400 378 Z" fill="#222" stroke-width="8"/>
+    <path d="M400 378 L400 392 M376 392 Q388 406 400 392 Q412 406 424 392" fill="none" stroke-width="9"/>
+    <path d="M320 370 L244 356 M320 388 L248 400 M480 370 L556 356 M480 388 L552 400" fill="none" stroke-width="8"/>
+  </g>
+</svg>

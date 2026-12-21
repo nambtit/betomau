@@ -1,18 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Bulldozer" data-vi="Xe ủi" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <g transform="translate(-20,-37)">
-      <rect x="440" y="315" width="28" height="75" rx="6"/>
-      <rect x="510" y="470" width="110" height="34" rx="8"/>
-      <path d="M140 515 L140 270 C140 255 150 245 165 245 L300 245 C315 245 325 255 325 270 L325 515 Z"/>
-      <rect x="170" y="275" width="125" height="115" rx="10"/>
-      <rect x="300" y="385" width="230" height="130" rx="14"/>
-      <path d="M340 420 L490 420 M340 455 L490 455" fill="none" stroke-width="9"/>
-      <rect x="120" y="510" width="440" height="120" rx="60"/>
-      <circle cx="180" cy="570" r="36"/>
-      <circle cx="287" cy="570" r="36"/>
-      <circle cx="393" cy="570" r="36"/>
-      <circle cx="500" cy="570" r="36"/>
-      <path d="M612 360 L685 338 C712 420 718 540 698 630 L620 630 C638 540 636 440 612 360 Z"/>
+    <g transform="translate(-22,-26)">
+      <rect x="470" y="282" width="32" height="110" rx="12"/>
+      <path d="M130 480 L130 232 C130 214 142 202 160 202 L320 202 C338 202 350 214 350 232 L350 480 Z"/>
+      <rect x="166" y="238" width="148" height="128" rx="12"/>
+      <rect x="330" y="372" width="270" height="140" rx="18"/>
+      <path d="M385 415 L545 415 M385 455 L545 455" fill="none" stroke-width="10"/>
+      <rect x="560" y="450" width="110" height="42" rx="12"/>
+      <rect x="80" y="500" width="540" height="160" rx="80"/>
+      <circle cx="170" cy="580" r="50"/>
+      <circle cx="350" cy="580" r="50"/>
+      <circle cx="530" cy="580" r="50"/>
+      <path d="M632 330 L740 304 C765 410 767 532 746 656 L632 656 C654 548 654 432 632 330 Z"/>
     </g>
   </g>
 </svg>

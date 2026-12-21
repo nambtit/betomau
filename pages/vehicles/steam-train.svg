@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Steam Train" data-vi="Tàu hơi nước" data-level="2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Steam Train" data-vi="Tàu hơi nước" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+  <g transform="translate(0,-30)">
     <path d="M60 662 L740 662" fill="none" stroke-width="10"/>
     <path d="M597.5 236.2 C580.5 210.8 610.2 185.2 631.5 198.0 C640.0 172.5 682.5 176.8 682.5 202.2 C708.0 202.2 708.0 236.2 686.8 236.2 Z"/>
     <path d="M470.0 175.0 C450.0 145.0 485.0 115.0 510.0 130.0 C520.0 100.0 570.0 105.0 570.0 135.0 C600.0 135.0 600.0 175.0 575.0 175.0 Z"/>
-    <path d="M312.5 128.8 C289.5 94.2 329.8 59.8 358.5 77.0 C370.0 42.5 427.5 48.3 427.5 82.8 C462.0 82.8 462.0 128.8 433.2 128.8 Z"/>
     <rect x="300" y="420" width="40" height="22" rx="6"/>
     <rect x="70" y="300" width="240" height="250" rx="18"/>
     <rect x="55" y="276" width="270" height="36" rx="16"/>
@@ -19,15 +19,16 @@
     <path d="M700 520 L752 586 L700 586 Z"/>
     <rect x="345" y="540" width="390" height="26" rx="10"/>
     <circle cx="140" cy="590" r="58"/>
-    <circle cx="140" cy="590" r="20"/>
+    <circle cx="140" cy="590" r="20" fill="#222"/>
     <circle cx="260" cy="590" r="58"/>
-    <circle cx="260" cy="590" r="20"/>
+    <circle cx="260" cy="590" r="20" fill="#222"/>
     <circle cx="430" cy="590" r="62"/>
-    <circle cx="430" cy="590" r="22"/>
+    <circle cx="430" cy="590" r="22" fill="#222"/>
     <circle cx="580" cy="590" r="62"/>
-    <circle cx="580" cy="590" r="22"/>
+    <circle cx="580" cy="590" r="22" fill="#222"/>
     <circle cx="690" cy="612" r="40"/>
-    <circle cx="690" cy="612" r="14"/>
+    <circle cx="690" cy="612" r="14" fill="#222"/>
     <rect x="420" y="578" width="170" height="24" rx="12"/>
+  </g>
   </g>
 </svg>

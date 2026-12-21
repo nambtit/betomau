@@ -1,32 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Crane Truck" data-vi="Xe cần cẩu" data-level="3">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="650" cy="140" r="48"/>
-    <path d="M650 70 L650 50 M650 210 L650 230 M580 140 L560 140 M720 140 L740 140 M600 90 L586 76 M700 90 L714 76 M600 190 L586 204 M700 190 L714 204" fill="none" stroke-width="9"/>
-    <path d="M390 190 C358 190 356 152 388 148 C394 118 438 112 450 138 C466 118 506 128 500 158 C526 162 524 190 498 190 Z"/>
-    <path d="M60 615 L740 615" fill="none" stroke-width="9"/>
-    <rect x="90" y="500" width="480" height="45"/>
-    <rect x="70" y="440" width="500" height="70" rx="12"/>
-    <rect x="340" y="370" width="150" height="75" rx="14"/>
-    <g transform="rotate(-141.6 420 400)">
-      <rect x="680" y="383" width="120" height="34" rx="12"/>
-      <rect x="420" y="372" width="280" height="56" rx="22"/>
-      <path d="M470 400 L670 400" fill="none" stroke-width="8"/>
+    <g transform="translate(0,10)">
+      <path d="M60 615 L740 615" fill="none" stroke-width="9"/>
+      <rect x="90" y="500" width="480" height="45"/>
+      <rect x="70" y="440" width="500" height="70" rx="12"/>
+      <rect x="340" y="370" width="150" height="75" rx="14"/>
+      <g transform="rotate(-141.6 420 400)">
+        <rect x="680" y="383" width="120" height="34" rx="12"/>
+        <rect x="420" y="372" width="280" height="56" rx="22"/>
+        <path d="M470 400 L670 400" fill="none" stroke-width="8"/>
+      </g>
+      <circle cx="420" cy="400" r="22"/>
+      <path d="M122 182 L122 300" fill="none" stroke-width="9"/>
+      <circle cx="122" cy="164" r="20"/>
+      <path d="M122 300 L90 330 M122 300 L154 330" fill="none" stroke-width="9"/>
+      <rect x="72" y="328" width="100" height="80" rx="6"/>
+      <path d="M82 338 L162 398 M162 338 L82 398" fill="none" stroke-width="8"/>
+      <path d="M560 330 L650 330 C675 330 690 345 700 370 L725 440 C730 455 732 465 732 480 L732 530 C732 545 722 555 707 555 L560 555 Z"/>
+      <path d="M585 355 L645 355 C660 355 668 365 674 380 L695 440 L585 440 Z"/>
+      <path d="M595 480 L635 480" fill="none" stroke-width="10"/>
+      <path d="M732 462 L712 462 C702 462 698 469 698 477 L698 489 C698 499 704 503 714 503 L732 503 Z" stroke-width="10"/>
+      <circle cx="165" cy="555" r="60"/>
+      <circle cx="165" cy="555" r="23"/>
+      <circle cx="305" cy="555" r="60"/>
+      <circle cx="305" cy="555" r="23"/>
+      <circle cx="640" cy="555" r="60"/>
+      <circle cx="640" cy="555" r="23"/>
     </g>
-    <circle cx="420" cy="400" r="22"/>
-    <path d="M122 182 L122 300" fill="none" stroke-width="9"/>
-    <circle cx="122" cy="164" r="20"/>
-    <path d="M122 300 L90 330 M122 300 L154 330" fill="none" stroke-width="9"/>
-    <rect x="72" y="328" width="100" height="80" rx="6"/>
-    <path d="M82 338 L162 398 M162 338 L82 398" fill="none" stroke-width="8"/>
-    <path d="M560 330 L650 330 C675 330 690 345 700 370 L725 440 C730 455 732 465 732 480 L732 530 C732 545 722 555 707 555 L560 555 Z"/>
-    <path d="M585 355 L645 355 C660 355 668 365 674 380 L695 440 L585 440 Z"/>
-    <path d="M595 480 L635 480" fill="none" stroke-width="10"/>
-    <path d="M732 462 L712 462 C702 462 698 469 698 477 L698 489 C698 499 704 503 714 503 L732 503 Z" stroke-width="10"/>
-    <circle cx="165" cy="555" r="60"/>
-    <circle cx="165" cy="555" r="23"/>
-    <circle cx="305" cy="555" r="60"/>
-    <circle cx="305" cy="555" r="23"/>
-    <circle cx="640" cy="555" r="60"/>
-    <circle cx="640" cy="555" r="23"/>
   </g>
 </svg>

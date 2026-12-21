@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="School Bag" data-vi="Cặp sách" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M330 250 L330 190 Q330 150 370 150 L430 150 Q470 150 470 190 L470 250 L436 250 L436 196 Q436 186 426 186 L374 186 Q364 186 364 196 L364 250 Z"/>
+    <rect x="140" y="240" width="520" height="440" rx="50"/>
+    <path d="M140 300 Q140 240 200 240 L600 240 Q660 240 660 300 L660 480 Q660 520 620 520 L180 520 Q140 520 140 480 Z"/>
+    <rect x="350" y="480" width="100" height="90" rx="16"/>
+    <polygon points="400,300 418.5,344.5 466.6,348.4 430,379.7 441.1,426.6 400,401.5 358.9,426.6 370,379.7 333.4,348.4 381.5,344.5" stroke-width="12"/>
+  </g>
+</svg>

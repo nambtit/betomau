@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Chef" data-vi="Đầu bếp" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="346.6" cy="742.9" rx="38.6" ry="20.2"/>
+    <ellipse cx="453.4" cy="742.9" rx="38.6" ry="20.2"/>
+    <path d="M308 546 L492 546 L497.5 724.5 Q497.5 733.7 488.3 733.7 L311.7 733.7 Q302.5 733.7 302.5 724.5 Z"/>
+    <path d="M400 638 L400 707.9" fill="none" stroke-width="10"/>
+    <path d="M344.8 349.1 C317.2 351 306.2 367.5 304.3 391.4 L298.8 564.4 Q298.8 573.6 308 573.6 L492 573.6 Q501.2 573.6 501.2 564.4 L495.7 391.4 C493.8 367.5 482.8 351 455.2 349.1 Z"/>
+    <circle cx="372.4" cy="426.4" r="7.4" fill="#222"/>
+    <circle cx="427.6" cy="426.4" r="7.4" fill="#222"/>
+    <circle cx="372.4" cy="536.8" r="7.4" fill="#222"/>
+    <circle cx="427.6" cy="536.8" r="7.4" fill="#222"/>
+    <path d="M319 378.6 L262 500 L298.8 490.8" fill="none" stroke-width="58"/>
+    <path d="M319 378.6 L262 500 L298.8 490.8" fill="none" stroke="#fff" stroke-width="34"/>
+    <circle cx="311.7" cy="487.1" r="25.8"/>
+    <path d="M481 378.6 L538 500 L501.2 490.8" fill="none" stroke-width="58"/>
+    <path d="M481 378.6 L538 500 L501.2 490.8" fill="none" stroke="#fff" stroke-width="34"/>
+    <circle cx="488.3" cy="487.1" r="25.8"/>
+    <path d="M361.4 354.6 L400 408 L438.6 354.6 Z"/>
+    <circle cx="400" cy="270" r="92"/>
+    <path d="M334.3 334.4 A92 92 0 0 1 312.2 242.4 Q341.1 264.5 370.6 236.9 Q400 262.6 429.4 236.9 Q458.9 264.5 487.8 242.4 A92 92 0 0 1 465.7 334.4 Q488.3 349.1 510.4 330.7 C528.8 242.4 492 154.1 400 154.1 C308 154.1 271.2 242.4 289.6 330.7 Q311.7 349.1 334.3 334.4 Z"/>
+    <circle cx="366.9" cy="281" r="12.9" fill="#222"/>
+    <circle cx="433.1" cy="281" r="12.9" fill="#222"/>
+    <circle cx="370.6" cy="276.4" r="4.6" stroke="none"/>
+    <circle cx="436.8" cy="276.4" r="4.6" stroke="none"/>
+    <path d="M381.6 312.3 Q400 328.9 418.4 312.3" fill="none" stroke-width="8"/>
+    <path d="M322.7 167 C262 167 262 76.8 326.4 80.5 C335.6 23.4 464.4 23.4 473.6 80.5 C538 76.8 538 167 477.3 167 Z"/>
+    <rect x="317.2" y="155.9" width="165.6" height="42.3" rx="11"/>
+    <path d="M280.4 454 L519.6 454 Q510.4 546 400 546 Q289.6 546 280.4 454 Z"/>
+    <path d="M436.8 466.9 L538 380.4 M460.7 474.2 L556.4 398.8" fill="none" stroke-width="10"/>
+    <circle cx="311.7" cy="487.1" r="25.8"/>
+    <circle cx="488.3" cy="487.1" r="25.8"/>
+  </g>
+</svg>

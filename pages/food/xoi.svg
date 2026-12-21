@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Sticky Rice" data-vi="Xôi" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M140 470 L100 360 L230 440 Z"/>
+    <path d="M660 470 L700 360 L570 440 Z"/>
+    <path d="M180 480 C170 380 220 330 260 336 C270 290 330 270 370 296 C400 260 460 266 480 300 C530 280 590 320 580 370 C630 390 640 450 620 480 Z"/>
+    <path d="M280 380 Q290 372 300 380 M380 340 Q390 332 400 340 M460 380 Q470 372 480 380 M340 430 Q350 422 360 430 M520 430 Q530 422 540 430 M240 440 Q250 432 260 440 M430 440 Q440 432 450 440" fill="none" stroke-width="8"/>
+    <path d="M120 470 L680 470 C670 600 560 680 400 680 C240 680 130 600 120 470 Z"/>
+    <rect x="320" y="670" width="160" height="40" rx="12"/>
+  </g>
+</svg>

@@ -1,20 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Garbage Truck" data-vi="Xe chở rác" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <g transform="translate(0,-35)">
-      <rect x="100" y="505" width="460" height="40"/>
-      <path d="M140 245 L140 535 L84 535 C66 535 58 525 58 508 L58 320 C58 272 92 245 140 245 Z"/>
-      <path d="M58 440 L110 440" fill="none" stroke-width="9"/>
-      <rect x="110" y="260" width="440" height="260" rx="24"/>
-      <rect x="150" y="300" width="360" height="170" rx="16"/>
-      <path d="M230 300 L230 470 M310 300 L310 470 M390 300 L390 470" fill="none" stroke-width="9"/>
-      <path d="M550 300 L640 300 C665 300 680 315 692 340 L720 420 C726 435 730 450 730 470 L730 520 C730 535 720 545 705 545 L550 545 Z"/>
-      <path d="M575 325 L635 325 C650 325 660 335 667 350 L690 420 L575 420 Z"/>
-      <path d="M585 460 L625 460" fill="none" stroke-width="10"/>
-      <path d="M730 455 L710 455 C700 455 696 462 696 470 L696 482 C696 492 702 496 712 496 L730 496 Z" stroke-width="10"/>
-      <circle cx="220" cy="545" r="72"/>
-      <circle cx="220" cy="545" r="28"/>
-      <circle cx="630" cy="545" r="72"/>
-      <circle cx="630" cy="545" r="28"/>
+    <g transform="translate(0,-10)">
+      <path d="M150 240 L150 560 L86 560 C68 560 58 550 58 530 L58 320 C58 268 96 240 150 240 Z"/>
+      <path d="M58 450 L110 450" fill="none" stroke-width="10"/>
+      <rect x="120" y="200" width="410" height="360" rx="26"/>
+      <rect x="165" y="245" width="320" height="180" rx="16"/>
+      <path d="M272 245 L272 425 M378 245 L378 425" fill="none" stroke-width="10"/>
+      <path d="M510 280 L620 280 C652 280 670 298 686 332 L726 420 C736 434 742 452 742 478 L742 565 C742 585 728 595 708 595 L510 595 Z"/>
+      <path d="M545 315 L614 315 C632 315 643 327 654 350 L686 420 L545 420 Z"/>
+      <path d="M555 460 L600 460" fill="none" stroke-width="10"/>
+      <circle cx="712" cy="508" r="24"/>
+      <circle cx="250" cy="595" r="90"/>
+      <circle cx="250" cy="595" r="35"/>
+      <circle cx="620" cy="595" r="88"/>
+      <circle cx="620" cy="595" r="34"/>
     </g>
   </g>
 </svg>

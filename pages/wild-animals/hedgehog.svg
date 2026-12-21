@@ -7,7 +7,7 @@
     <ellipse cx="335" cy="338" rx="34" ry="28"/>
     <circle cx="128" cy="486" r="22" fill="#222"/>
     <circle cx="268" cy="430" r="23" fill="#222"/>
-    <circle cx="276" cy="422" r="8" stroke="none"/>
+    <circle cx="276" cy="422" r="7" stroke="none"/>
     <path d="M205 528 Q235 548 262 530" fill="none" stroke-width="9"/>
   </g>
 </svg>

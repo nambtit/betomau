@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Year of the Snake" data-vi="Tuổi Tỵ - Con rắn" data-level="2">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M630 640 C680 640 716 610 724 566 C704 592 676 604 640 606 Z"/>
+    <ellipse cx="400" cy="616" rx="256" ry="100"/>
+    <ellipse cx="400" cy="600" rx="140" ry="40"/>
+    <path d="M330 340 C316 440 350 520 334 640 L466 640 C450 520 484 440 470 340 Z"/>
+    <path d="M340 510 Q400 530 460 510 M338 576 Q400 596 462 576" fill="none" stroke-width="9"/>
+    <path d="M144 616 A256 100 0 0 0 656 616 L540 604 A140 40 0 0 1 260 604 Z"/>
+    <path d="M279 620 L178 666 M330 635 L272 703 M400 640 L400 716 M470 635 L528 703 M521 620 L622 666" fill="none" stroke-width="9"/>
+    <ellipse cx="400" cy="300" rx="182" ry="132"/>
+    <circle cx="328" cy="280" r="25" fill="#222"/>
+    <circle cx="472" cy="280" r="25" fill="#222"/>
+    <circle cx="336" cy="271" r="8.5" stroke="none"/>
+    <circle cx="480" cy="271" r="8.5" stroke="none"/>
+    <circle cx="382" cy="344" r="7" fill="#222"/>
+    <circle cx="418" cy="344" r="7" fill="#222"/>
+    <path d="M326 372 Q400 410 474 372" fill="none" stroke-width="9"/>
+    <path d="M400 390 L400 456 M400 456 L382 478 M400 456 L418 478" fill="none" stroke-width="10"/>
+  </g>
+</svg>

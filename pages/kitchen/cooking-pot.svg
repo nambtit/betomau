@@ -1,27 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cooking Pot" data-vi="Nồi nấu" data-level="3">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Cooking Pot" data-vi="Nồi nấu" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="90" y="680" width="620" height="64" rx="16"/>
-    <circle cx="160" cy="712" r="22"/>
-    <circle cx="640" cy="712" r="22"/>
-    <rect x="250" y="662" width="300" height="28" rx="12"/>
-    <path d="M290 680 C258 680 258 630 290 588 C322 630 322 680 290 680 Z"/>
-    <path d="M510 680 C478 680 478 630 510 588 C542 630 542 680 510 680 Z"/>
-    <path d="M345 680 C313 680 313 625 345 580 C377 625 377 680 345 680 Z"/>
-    <path d="M455 680 C423 680 423 625 455 580 C487 625 487 680 455 680 Z"/>
-    <path d="M400 680 C368 680 368 620 400 572 C432 620 432 680 400 680 Z"/>
-    <g transform="translate(0 -45)">
-    <path d="M195 420 L140 420 C118 420 108 435 108 452 C108 469 118 484 140 484 L195 484 Z"/>
-    <path d="M605 420 L660 420 C682 420 692 435 692 452 C692 469 682 484 660 484 L605 484 Z"/>
-    <path d="M190 370 L610 370 L610 580 C610 608 592 622 565 622 L235 622 C208 622 190 608 190 580 Z"/>
-    <path d="M200 365 C200 250 600 250 600 365 Z"/>
-    <rect x="178" y="352" width="444" height="40" rx="18"/>
-    <rect x="355" y="242" width="90" height="42" rx="20"/>
-    <circle cx="340" cy="485" r="24" fill="#222"/>
-    <circle cx="460" cy="485" r="24" fill="#222"/>
-    <circle cx="348" cy="476" r="8" stroke="none"/>
-    <circle cx="468" cy="476" r="8" stroke="none"/>
-    <path d="M370 530 C385 553 415 553 430 530" fill="none" stroke-width="9"/>
-    <path d="M300 210 C275 180 325 160 300 125 M400 200 C375 165 425 145 400 105 M500 210 C475 180 525 160 500 125" fill="none" stroke-width="9"/>
-    </g>
+    <path d="M300 690 C256 690 252 630 300 570 C348 630 344 690 300 690 Z"/>
+    <path d="M500 690 C456 690 452 630 500 570 C548 630 544 690 500 690 Z"/>
+    <path d="M400 690 C350 690 346 620 400 550 C454 620 450 690 400 690 Z"/>
+    <rect x="160" y="680" width="480" height="56" rx="28"/>
+    <path d="M195 400 L140 400 C118 400 108 415 108 432 C108 449 118 464 140 464 L195 464 Z"/>
+    <path d="M605 400 L660 400 C682 400 692 415 692 432 C692 449 682 464 660 464 L605 464 Z"/>
+    <path d="M190 350 L610 350 L610 560 C610 588 592 602 565 602 L235 602 C208 602 190 588 190 560 Z"/>
+    <path d="M200 345 C200 230 600 230 600 345 Z"/>
+    <rect x="178" y="332" width="444" height="40" rx="18"/>
+    <rect x="345" y="214" width="110" height="46" rx="22"/>
+    <circle cx="335" cy="460" r="24" fill="#222"/>
+    <circle cx="465" cy="460" r="24" fill="#222"/>
+    <circle cx="343" cy="452" r="7.5" stroke="none"/>
+    <circle cx="473" cy="452" r="7.5" stroke="none"/>
+    <path d="M370 510 C385 533 415 533 430 510" fill="none" stroke-width="9"/>
+    <path d="M290 175 C265 145 315 125 290 90 M400 165 C375 130 425 110 400 70 M510 175 C485 145 535 125 510 90" fill="none" stroke-width="9"/>
   </g>
 </svg>

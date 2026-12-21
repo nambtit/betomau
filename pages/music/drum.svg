@@ -1,17 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Drum" data-vi="Cái trống" data-level="1">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M180 340 V610 A220 70 0 0 0 620 610 V340 Z"/>
-    <path d="M200 401 L260 610 L330 438 L400 626 L470 438 L540 610 L600 401" fill="none" stroke-width="10"/>
-    <path d="M180 340 A220 70 0 0 0 620 340 V380 A220 70 0 0 1 180 380 Z"/>
-    <path d="M180 570 A220 70 0 0 0 620 570 V610 A220 70 0 0 1 180 610 Z"/>
-    <ellipse cx="400" cy="340" rx="220" ry="70"/>
-    <g transform="rotate(-38 330 250)">
-      <rect x="318" y="90" width="24" height="270" rx="12"/>
-      <circle cx="330" cy="88" r="24"/>
+    <path d="M170 350 V630 A230 72 0 0 0 630 630 V350 Z"/>
+    <path d="M170 350 A230 72 0 0 0 630 350 V392 A230 72 0 0 1 170 392 Z"/>
+    <path d="M170 588 A230 72 0 0 0 630 588 V630 A230 72 0 0 1 170 630 Z"/>
+    <ellipse cx="400" cy="350" rx="230" ry="72"/>
+    <path d="M400 474 L421 522 L473 527 L434 562 L445 613 L400 587 L355 613 L366 562 L327 527 L379 522 Z" stroke-width="10"/>
+    <g transform="rotate(-38 300 260)">
+      <path d="M288 372 V116 A26 26 0 1 1 312 116 V372 A12 12 0 0 1 288 372 Z"/>
     </g>
-    <g transform="rotate(38 470 250)">
-      <rect x="458" y="90" width="24" height="270" rx="12"/>
-      <circle cx="470" cy="88" r="24"/>
+    <g transform="rotate(38 500 260)">
+      <path d="M488 372 V116 A26 26 0 1 1 512 116 V372 A12 12 0 0 1 488 372 Z"/>
     </g>
   </g>
 </svg>

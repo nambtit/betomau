@@ -1,30 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Rice Cooker" data-vi="Nồi cơm điện" data-level="3">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Rice Cooker" data-vi="Nồi cơm điện" data-level="2">
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M585 290 C565 260 605 240 585 205 M630 300 C610 270 650 250 630 215" fill="none" stroke-width="9"/>
-    <rect x="230" y="670" width="64" height="36" rx="10"/>
-    <rect x="506" y="670" width="64" height="36" rx="10"/>
-    <path d="M182 440 L140 440 C125 440 118 450 118 462 C118 474 125 484 140 484 L184 484 Z"/>
-    <path d="M618 440 L660 440 C675 440 682 450 682 462 C682 474 675 484 660 484 L616 484 Z"/>
-    <path d="M175 400 L625 400 L615 640 C613 668 595 682 565 682 L235 682 C205 682 187 668 185 640 Z"/>
-    <path d="M165 405 C165 270 635 270 635 405 Z"/>
-    <rect x="148" y="385" width="504" height="40" rx="20"/>
-    <rect x="330" y="275" width="140" height="46" rx="23"/>
-    <circle cx="560" cy="350" r="20"/>
-    <rect x="295" y="470" width="210" height="150" rx="26"/>
-    <circle cx="360" cy="515" r="20"/>
-    <circle cx="440" cy="515" r="20"/>
-    <rect x="335" y="558" width="130" height="40" rx="20"/>
-    <circle cx="236" cy="515" r="19"/>
-    <circle cx="260" cy="532" r="19"/>
-    <circle cx="251" cy="560" r="19"/>
-    <circle cx="221" cy="560" r="19"/>
-    <circle cx="212" cy="532" r="19"/>
-    <circle cx="236" cy="540" r="15"/>
-    <circle cx="564" cy="515" r="19"/>
-    <circle cx="588" cy="532" r="19"/>
-    <circle cx="579" cy="560" r="19"/>
-    <circle cx="549" cy="560" r="19"/>
-    <circle cx="540" cy="532" r="19"/>
-    <circle cx="564" cy="540" r="15"/>
+    <path d="M570 250 C550 220 590 200 570 165 M620 260 C600 230 640 210 620 175" fill="none" stroke-width="9"/>
+    <rect x="220" y="672" width="80" height="40" rx="14"/>
+    <rect x="500" y="672" width="80" height="40" rx="14"/>
+    <path d="M172 440 L126 440 C110 440 102 452 102 466 C102 480 110 492 126 492 L174 492 Z"/>
+    <path d="M628 440 L674 440 C690 440 698 452 698 466 C698 480 690 492 674 492 L626 492 Z"/>
+    <path d="M165 400 L635 400 L624 640 C622 670 602 686 570 686 L230 686 C198 686 178 670 176 640 Z"/>
+    <path d="M160 404 C160 250 640 250 640 404 Z"/>
+    <rect x="140" y="382" width="520" height="44" rx="22"/>
+    <rect x="320" y="250" width="160" height="50" rx="25"/>
+    <circle cx="555" cy="340" r="22"/>
+    <rect x="270" y="470" width="260" height="170" rx="34"/>
+    <circle cx="350" cy="530" r="18" fill="#222"/>
+    <circle cx="450" cy="530" r="18" fill="#222"/>
+    <circle cx="356" cy="524" r="6" fill="#fff" stroke="none"/>
+    <circle cx="456" cy="524" r="6" fill="#fff" stroke="none"/>
+    <path d="M370 584 Q400 610 430 584" fill="none" stroke-width="9"/>
   </g>
 </svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-en="Sapodilla" data-vi="Quả hồng xiêm" data-level="1">
+  <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M290 190 L296 140" fill="none" stroke-width="12"/>
+    <path d="M296 160 C320 110 390 104 424 126 C396 170 340 180 296 160 Z"/>
+    <ellipse cx="290" cy="360" rx="150" ry="170"/>
+    <path d="M220 280 Q206 320 210 360" fill="none" stroke-width="9"/>
+    <ellipse cx="530" cy="540" rx="150" ry="170"/>
+    <ellipse cx="530" cy="540" rx="124" ry="144"/>
+    <ellipse cx="530" cy="476" rx="22" ry="11" fill="#222" transform="rotate(-90 530 476)"/>
+    <ellipse cx="583" cy="520" rx="22" ry="11" fill="#222" transform="rotate(-18 583 520)"/>
+    <ellipse cx="563" cy="592" rx="22" ry="11" fill="#222" transform="rotate(54 563 592)"/>
+    <ellipse cx="497" cy="592" rx="22" ry="11" fill="#222" transform="rotate(126 497 592)"/>
+    <ellipse cx="477" cy="520" rx="22" ry="11" fill="#222" transform="rotate(198 477 520)"/>
+  </g>
+</svg>

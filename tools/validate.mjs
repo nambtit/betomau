@@ -39,10 +39,19 @@ for (const file of files) {
     if (new RegExp(`<${tag}\\b`).test(text)) problems.push(`forbidden element <${tag}>`);
   }
   if (/href=/.test(text)) problems.push('no href / external references');
-  for (const m of text.matchAll(/\b(fill|stroke)="([^"]+)"/g)) {
+  // Tracing guide lines (elements with data-guide) may be light grey and thin; they are checked here and then
+  // left out of the ink color and line weight checks below.
+  const guides = [...text.matchAll(/<(path|line)\b[^>]*\bdata-guide="[^"]*"[^>]*\/>/g)].map(m => m[0]);
+  for (const guide of guides) {
+    if (!/\bfill="none"/.test(guide) || !/\bstroke="#bbb"/.test(guide)) problems.push('a data-guide line must have fill="none" stroke="#bbb"');
+    const width = Number(guide.match(/stroke-width="([\d.]+)"/)?.[1] ?? 0);
+    if (width < 3 || width > 6) problems.push(`a data-guide line has stroke-width ${width}, use 3 to 6`);
+  }
+  const ink = guides.reduce((rest, guide) => rest.replace(guide, ''), text);
+  for (const m of ink.matchAll(/\b(fill|stroke)="([^"]+)"/g)) {
     if (!allowedColors.has(m[2])) problems.push(`color ${m[1]}="${m[2]}" not allowed`);
   }
-  for (const m of text.matchAll(/stroke-width="([\d.]+)"/g)) {
+  for (const m of ink.matchAll(/stroke-width="([\d.]+)"/g)) {
     if (Number(m[1]) < 7 && Number(m[1]) !== 0) problems.push(`stroke-width ${m[1]} is thinner than 7`);
   }
   if (!/fill="#fff"/.test(text)) problems.push('no colorable (#fff) region');
