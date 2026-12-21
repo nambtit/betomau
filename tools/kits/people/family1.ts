@@ -1,0 +1,11 @@
+import { tf, page } from './kit.ts';
+import * as C from './chars.ts';
+import { fileURLToPath } from 'node:url';
+const D = fileURLToPath(new URL('../../../pages/family', import.meta.url));
+page(D, 'boy', 'Boy', 'Bé trai', 2, tf(C.boy({ cheeks: 21, handR: [178, -8] }), 400, 225, 1.22));
+page(D, 'girl', 'Girl', 'Bé gái', 2, tf(C.girl({ cheeks: 21 }), 400, 220, 1.22));
+page(D, 'baby', 'Baby', 'Em bé', 2, tf(C.baby({ cheeks: 21 }), 400, 300, 1.45));
+page(D, 'dad', 'Dad', 'Bố', 2, tf(C.dad({ handR: [176, 40] }), 400, 186, 1.04));
+page(D, 'mom', 'Mom', 'Mẹ', 2, tf(C.mom(), 400, 186, 1.04));
+page(D, 'grandpa', 'Grandpa', 'Ông', 2, tf(C.grandpa(), 390, 186, 1.04));
+page(D, 'grandma', 'Grandma', 'Bà', 2, tf(C.grandma(), 400, 200, 1.04));

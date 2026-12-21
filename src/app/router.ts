@@ -1,0 +1,38 @@
+// ---------- routing ----------
+// Shows the view of the location hash: #/, #/c/<topic>, #/p/<topic>/<slug>, #/b/<booklet>, #/booklets,
+// #/print, #/photo, #/about, #/settings.
+import { renderAbout } from './about.ts';
+import { renderBooklet } from './booklets.ts';
+import { find } from './dom.ts';
+import { renderPage } from './editor.ts';
+import { galleryState, PAGE_SIZE, renderHome } from './gallery.ts';
+import { t } from './i18n.ts';
+import { renderPhoto } from './photo-page.ts';
+import { renderPrintList } from './print-list-view.ts';
+import { renderSettings } from './settings-page.ts';
+
+let lastRoute = '';
+export function route(): void {
+  const hash = location.hash || '#/';
+  const [, view, ...rest] = hash.slice(1).split('/');
+  const sameGallery = lastRoute.startsWith('#/c/') || lastRoute === '#/' || lastRoute === '';
+  if (!(sameGallery && (view === 'c' || !view))) galleryState.limit = PAGE_SIZE;
+  const sameView = lastRoute === hash;
+  lastRoute = hash;
+  document.body.classList.toggle('editor-open', view === 'p');
+  if (view !== 'p') document.title = `${t('brand')} - ${t('tagline')}`;
+  if (view === 'p') renderPage(rest.join('/'));
+  else if (view === 'c') renderHome(rest[0]);
+  else if (view === 'b') renderBooklet(rest[0]);
+  else if (view === 'print') renderPrintList();
+  else if (view === 'photo') renderPhoto();
+  else if (view === 'about') renderAbout();
+  else if (view === 'settings') renderSettings();
+  else renderHome(null);
+  if (view === 'booklets') {
+    document.getElementById('booklets')?.scrollIntoView({ block: 'start' });
+    find(document, '[data-booklet-add]', HTMLElement)?.focus({ preventScroll: true });
+  } else if (!sameView) {
+    window.scrollTo(0, 0);
+  }
+}

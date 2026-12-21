@@ -39,12 +39,12 @@ cannot recognise is worse than no page.
 | Eye highlight              | `fill="#fff" stroke="none"` inside a solid pupil |
 
 The website lets a child tap an area on screen to fill it with color. Areas are what the child sees: every
-white space enclosed by dark lines, whichever SVG shapes those lines belong to (`assets/regions.js` finds
+white space enclosed by dark lines, whichever SVG shapes those lines belong to (`src/regions.ts` finds
 them on a rendering of the page). A decorative line that runs from outline to outline (pumpkin ribs, a
 belt) therefore splits a shape into separately colored areas; a line that ends inside a shape (a smile, a
 fur mark) is only decoration. Every enclosed space fills on its own, like a paint bucket, with no exceptions:
 an object drawn in front of another (rails across a picket) also splits it into separately colored pieces.
-Draw with that in mind: if a part should be colored in one go, keep it one closed space. `tools/tests/regions.spec.mjs` checks on every page that each area fills on
+Draw with that in mind: if a part should be colored in one go, keep it one closed space. `tools/tests/regions.spec.ts` checks on every page that each area fills on
 its own and that the lines stay visible. For printing and the drawing to look right:
 
 - Every area a child would color must be its own **closed** shape (`circle`, `ellipse`, `rect`, `polygon`,
@@ -99,7 +99,7 @@ Learned from the design and UX reviews; every new or redrawn page follows them.
 - **Legs and feet.** Legs attach to the body without a gap, taper slightly and end in a simple rounded
   paw, hoof or foot. No detached "table legs" or "pill legs". Age-2 pages prefer sitting or front-facing
   poses, which need fewer legs.
-- **Area budget per level** (checked by `node tools/areas.mjs`): level 1 at most 8 colorable areas,
+- **Area budget per level** (checked by `node tools/areas.ts`): level 1 at most 8 colorable areas,
   level 2 at most 20, level 3 at most 35. Areas under about 40 units across are reported as small; keep
   them rare. Simplify before raising the level; raise it only when the detail is the point of the page.
 - **Fill the page.** The subject uses most of the 800 x 800 canvas in both directions. Wide subjects
@@ -118,8 +118,8 @@ Learned from the design and UX reviews; every new or redrawn page follows them.
 Render your pages and look at them before you call them done:
 
 ```sh
-node tools/sheet.mjs pages/<category> /tmp/sheet-<category>     # writes PNG contact sheets, 12 per sheet
-node tools/validate.mjs pages/<category>                          # checks the rules above
+node tools/sheet.ts pages/<category> /tmp/sheet-<category>     # writes PNG contact sheets, 12 per sheet
+node tools/validate.ts pages/<category>                          # checks the rules above
 ```
 
 Open every sheet PNG and judge each drawing honestly as a parent would:
@@ -159,4 +159,4 @@ weights (outlines stay 12, details 8 to 10).
   with emblems; badges are plain stars, hearts or wings.
 - **Scenes**: figures in a scene drop cheeks and sleeve lines and use bigger hands so no area gets tiny.
   Hide parts that would leave slivers (shoes under a table, a dress hem below a desk) instead of letting
-  them peek out. Check every page with `node tools/areas.mjs`; scenes with two or more people are level 3.
+  them peek out. Check every page with `node tools/areas.ts`; scenes with two or more people are level 3.

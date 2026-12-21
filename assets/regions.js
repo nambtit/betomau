@@ -1,34 +1,28 @@
-// Finds the areas a child can color in a drawing, following what the eye sees:
-// - every white space enclosed by dark lines is an area, whichever SVG shapes drew those lines, so a line
-//   drawn across an object (pumpkin ribs) splits it into separately colored parts;
-// - every enclosed space fills on its own, like a paint bucket, so what a child taps is exactly what
-//   fills; pieces of one object separated by another object (a fence picket behind the rails) are
-//   separate areas;
-// - the open background around the drawing (white space reaching the drawing's edge) is not an area.
-// Lines come from a normal rendering; whether a space belongs to a drawn shape or to the background comes
-// from a second rendering with every shape filled in its own flat color and no strokes.
-// Defines window.BCB_REGIONS = { mapDrawing(inner) -> Promise<AreaMap> }.
+// Generated from src/entries/regions.ts by tools/build-assets.ts. Edit the source, not this file.
+"use strict";
 (() => {
-  'use strict';
-
-  const UNITS = 800; // drawings use viewBox="0 0 800 800"
-  const SIZE = 1200; // raster pixels across the drawing; lines (>= 7 units) are >= 10 pixels wide
-  const SCALE = SIZE / UNITS;
-  const WALL_LEVEL = 170; // average RGB below this counts as ink, so anti-aliased line edges stay walls
-  const SNAP_RADIUS = 6; // pixels searched around a tap that lands on a line
-
-  function renderPixels(inner, rootAttributes = '') {
+  // src/regions.ts
+  var UNITS = 800;
+  var SIZE = 1200;
+  var SCALE = SIZE / UNITS;
+  var WALL_LEVEL = 170;
+  var SNAP_RADIUS = 6;
+  function renderPixels(inner, rootAttributes = "") {
     return new Promise((resolve, reject) => {
-      const svgText = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${UNITS} ${UNITS}" width="${SIZE}" height="${SIZE}" ${rootAttributes}>`
-        + `<rect width="${UNITS}" height="${UNITS}" fill="#fff"/>${inner}</svg>`;
-      const url = URL.createObjectURL(new Blob([svgText], { type: 'image/svg+xml' }));
+      const svgText = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${UNITS} ${UNITS}" width="${SIZE}" height="${SIZE}" ${rootAttributes}><rect width="${UNITS}" height="${UNITS}" fill="#fff"/>${inner}</svg>`;
+      const url = URL.createObjectURL(new Blob([svgText], { type: "image/svg+xml" }));
       const image = new Image();
       image.onload = () => {
-        const canvas = document.createElement('canvas');
+        const canvas = document.createElement("canvas");
         canvas.width = SIZE;
         canvas.height = SIZE;
-        const context = canvas.getContext('2d', { willReadFrequently: true });
-        context.fillStyle = '#fff';
+        const context = canvas.getContext("2d", { willReadFrequently: true });
+        if (!context) {
+          URL.revokeObjectURL(url);
+          reject(new Error("drawing could not be rendered"));
+          return;
+        }
+        context.fillStyle = "#fff";
         context.fillRect(0, 0, SIZE, SIZE);
         context.drawImage(image, 0, 0, SIZE, SIZE);
         URL.revokeObjectURL(url);
@@ -36,41 +30,33 @@
       };
       image.onerror = () => {
         URL.revokeObjectURL(url);
-        reject(new Error('drawing could not be rendered'));
+        reject(new Error("drawing could not be rendered"));
       };
       image.src = url;
     });
   }
-
-  const SHAPE_SELECTOR = 'path, circle, ellipse, rect, polygon, polyline';
-
-  // The value of a presentation property on an element: its style, its attribute, else inherited.
+  var SHAPE_SELECTOR = "path, circle, ellipse, rect, polygon, polyline";
   function inherited(element, name) {
-    for (let node = element; node && node.nodeType === 1; node = node.parentNode) {
-      const style = node.getAttribute('style');
+    for (let node = element; node instanceof Element; node = node.parentNode) {
+      const style = node.getAttribute("style");
       const match = style && style.match(new RegExp(`(?:^|;)\\s*${name}\\s*:\\s*([^;]+)`));
-      if (match) return match[1].trim();
+      if (match?.[1] !== void 0) return match[1].trim();
       const value = node.getAttribute(name);
       if (value !== null) return value;
     }
-    return name === 'fill' ? 'black' : 'none';
+    return name === "fill" ? "black" : "none";
   }
-
-  // Rewrites a drawing so each filled shape is drawn in a flat color encoding its index (1-based: red is
-  // the low byte, green the high byte, blue 1) without strokes. Shapes with no fill disappear.
   function ownerMarkup(inner) {
-    const doc = new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg">${inner}</svg>`, 'image/svg+xml');
+    const doc = new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg">${inner}</svg>`, "image/svg+xml");
     [...doc.documentElement.querySelectorAll(SHAPE_SELECTOR)].forEach((shape, i) => {
-      const filled = inherited(shape, 'fill') !== 'none';
-      shape.removeAttribute('style');
+      const filled = inherited(shape, "fill") !== "none";
+      shape.removeAttribute("style");
       const owner = i + 1;
-      shape.setAttribute('fill', filled ? `rgb(${owner & 255},${(owner >> 8) & 255},1)` : 'none');
-      shape.setAttribute('stroke', 'none');
+      shape.setAttribute("fill", filled ? `rgb(${owner & 255},${owner >> 8 & 255},1)` : "none");
+      shape.setAttribute("stroke", "none");
     });
-    return [...doc.documentElement.childNodes].map(node => new XMLSerializer().serializeToString(node)).join('');
+    return [...doc.documentElement.childNodes].map((node) => new XMLSerializer().serializeToString(node)).join("");
   }
-
-  // Owner shape index of every pixel from an owner rendering; 0 where no shape is drawn.
   function readOwners(pixels) {
     const owners = new Int32Array(SIZE * SIZE);
     for (let i = 0, p = 0; i < owners.length; i++, p += 4) {
@@ -78,17 +64,16 @@
     }
     return owners;
   }
-
-  // The most common value of `values` over each region's pixels (index 0 unused).
   function majorityPerRegion(labels, values, regionCount) {
-    const counts = Array.from({ length: regionCount }, () => new Map());
+    const counts = Array.from({ length: regionCount }, () => /* @__PURE__ */ new Map());
     for (let i = 0; i < labels.length; i++) {
       const id = labels[i];
       if (!id) continue;
       const map = counts[id];
-      map.set(values[i], (map.get(values[i]) ?? 0) + 1);
+      const value = values[i];
+      map.set(value, (map.get(value) ?? 0) + 1);
     }
-    return counts.map(map => {
+    return counts.map((map) => {
       let best = 0;
       let bestCount = -1;
       for (const [value, count] of map) {
@@ -100,9 +85,6 @@
       return best;
     });
   }
-
-  // Areas per region: a region with no owner that reaches the drawing's edge is open background and has
-  // no area (0); every other region is an area of its own, keyed by its region id.
   function groupRegions(regions, regionOwners) {
     const groups = new Int32Array(regions.length);
     for (let id = 1; id < regions.length; id++) {
@@ -112,8 +94,6 @@
     }
     return groups;
   }
-
-  // Labels every 4-connected group of open (non-ink) pixels. Label 0 is ink; regions are 1..count.
   function labelRegions(pixels) {
     const walls = new Uint8Array(SIZE * SIZE);
     for (let i = 0, p = 0; i < walls.length; i++, p += 4) {
@@ -140,17 +120,27 @@
         if (x > region.maxX) region.maxX = x;
         if (y < region.minY) region.minY = y;
         if (y > region.maxY) region.maxY = y;
-        if (x > 0 && !walls[index - 1] && !labels[index - 1]) { labels[index - 1] = id; stack[top++] = index - 1; }
-        if (x < SIZE - 1 && !walls[index + 1] && !labels[index + 1]) { labels[index + 1] = id; stack[top++] = index + 1; }
-        if (y > 0 && !walls[index - SIZE] && !labels[index - SIZE]) { labels[index - SIZE] = id; stack[top++] = index - SIZE; }
-        if (y < SIZE - 1 && !walls[index + SIZE] && !labels[index + SIZE]) { labels[index + SIZE] = id; stack[top++] = index + SIZE; }
+        if (x > 0 && !walls[index - 1] && !labels[index - 1]) {
+          labels[index - 1] = id;
+          stack[top++] = index - 1;
+        }
+        if (x < SIZE - 1 && !walls[index + 1] && !labels[index + 1]) {
+          labels[index + 1] = id;
+          stack[top++] = index + 1;
+        }
+        if (y > 0 && !walls[index - SIZE] && !labels[index - SIZE]) {
+          labels[index - SIZE] = id;
+          stack[top++] = index - SIZE;
+        }
+        if (y < SIZE - 1 && !walls[index + SIZE] && !labels[index + SIZE]) {
+          labels[index + SIZE] = id;
+          stack[top++] = index + SIZE;
+        }
       }
       regions.push(region);
     }
     return { labels, regions };
   }
-
-  // Simplifies an open polyline (flat [x0, y0, x1, y1, ...]) with Ramer-Douglas-Peucker.
   function simplify(points, tolerance) {
     const count = points.length / 2;
     if (count < 3) return points;
@@ -158,8 +148,8 @@
     keep[0] = 1;
     keep[count - 1] = 1;
     const ranges = [[0, count - 1]];
-    while (ranges.length) {
-      const [first, last] = ranges.pop();
+    for (let range = ranges.pop(); range; range = ranges.pop()) {
+      const [first, last] = range;
       const ax = points[first * 2];
       const ay = points[first * 2 + 1];
       const dx = points[last * 2] - ax;
@@ -183,10 +173,6 @@
     for (let i = 0; i < count; i++) if (keep[i]) result.push(points[i * 2], points[i * 2 + 1]);
     return result;
   }
-
-  // Traces the outline loops of a region grown by one pixel into the surrounding ink, so the colored
-  // shape tucks under the lines without a white seam. Returns SVG path data in drawing units; holes are
-  // separate loops, so the path is meant for fill-rule="evenodd".
   function tracePath(labels, region) {
     const x0 = Math.max(0, region.minX - 1);
     const y0 = Math.max(0, region.minY - 1);
@@ -199,16 +185,13 @@
     for (let y = y0; y <= y1; y++) {
       for (let x = x0; x <= x1; x++) {
         const index = y * SIZE + x;
-        const inside = labels[index] === region.id
-          || (labels[index] === 0 && (own(x - 1, y) || own(x + 1, y) || own(x, y - 1) || own(x, y + 1)));
+        const inside = labels[index] === region.id || labels[index] === 0 && (own(x - 1, y) || own(x + 1, y) || own(x, y - 1) || own(x, y + 1));
         mask[(y - y0) * width + (x - x0)] = inside ? 1 : 0;
       }
     }
     const filled = (x, y) => x >= 0 && y >= 0 && x < width && y < height && mask[y * width + x] === 1;
-
-    // Pixel-edge segments with the region on their right, keyed by start corner.
     const cornerWidth = width + 1;
-    const next = new Map();
+    const next = /* @__PURE__ */ new Map();
     const addEdge = (ax, ay, bx, by) => {
       const key = ay * cornerWidth + ax;
       const target = by * cornerWidth + bx;
@@ -225,8 +208,7 @@
         if (!filled(x - 1, y)) addEdge(x, y + 1, x, y);
       }
     }
-
-    let d = '';
+    let d = "";
     for (const startKey of next.keys()) {
       while (next.get(startKey)?.length) {
         const loop = [];
@@ -239,7 +221,6 @@
           key = target;
         } while (key !== startKey && next.has(key));
         if (loop.length < 6) continue;
-        // A closed loop is simplified as two open halves split at the point farthest from its start.
         let split = 0;
         let splitDistance = -1;
         for (let i = 2; i < loop.length; i += 2) {
@@ -255,16 +236,13 @@
         for (let i = 0; i < points.length - 2; i += 2) {
           const x = ((points[i] + x0) / SCALE).toFixed(1);
           const y = ((points[i + 1] + y0) / SCALE).toFixed(1);
-          d += `${i ? 'L' : 'M'}${x} ${y}`;
+          d += `${i ? "L" : "M"}${x} ${y}`;
         }
-        d += 'Z';
+        d += "Z";
       }
     }
     return d;
   }
-
-  // An interior point of a region: the region pixel closest to its centroid that sits at least `margin`
-  // pixels from any other label, falling back to any region pixel.
   function interiorPoint(labels, region) {
     const cx = region.sumX / region.area;
     const cy = region.sumY / region.area;
@@ -272,17 +250,17 @@
     let best = null;
     let bestDistance = Infinity;
     let fallback = null;
-    for (let y = region.minY; y <= region.maxY; y++) {
-      for (let x = region.minX; x <= region.maxX; x++) {
-        if (labels[y * SIZE + x] !== region.id) continue;
-        fallback ??= [x, y];
-        const distance = (x - cx) ** 2 + (y - cy) ** 2;
+    for (let y2 = region.minY; y2 <= region.maxY; y2++) {
+      for (let x2 = region.minX; x2 <= region.maxX; x2++) {
+        if (labels[y2 * SIZE + x2] !== region.id) continue;
+        fallback ?? (fallback = [x2, y2]);
+        const distance = (x2 - cx) ** 2 + (y2 - cy) ** 2;
         if (distance >= bestDistance) continue;
         let clear = true;
         for (let dy = -margin; dy <= margin && clear; dy++) {
           for (let dx = -margin; dx <= margin; dx++) {
-            const nx = x + dx;
-            const ny = y + dy;
+            const nx = x2 + dx;
+            const ny = y2 + dy;
             if (nx < 0 || ny < 0 || nx >= SIZE || ny >= SIZE || labels[ny * SIZE + nx] !== region.id) {
               clear = false;
               break;
@@ -290,7 +268,7 @@
           }
         }
         if (clear) {
-          best = [x, y];
+          best = [x2, y2];
           bestDistance = distance;
         }
       }
@@ -298,26 +276,23 @@
     const [x, y] = best ?? fallback;
     return { x: (x + 0.5) / SCALE, y: (y + 0.5) / SCALE };
   }
-
   async function mapDrawing(inner) {
     const [pixels, ownerPixels] = await Promise.all([
       renderPixels(inner),
-      renderPixels(ownerMarkup(inner), 'shape-rendering="crispEdges"'),
+      renderPixels(ownerMarkup(inner), 'shape-rendering="crispEdges"')
     ]);
     const { labels, regions } = labelRegions(pixels);
     const owners = readOwners(ownerPixels);
     const regionOwners = majorityPerRegion(labels, owners, regions.length);
     const groups = groupRegions(regions, regionOwners);
-    const members = new Map();
+    const members = /* @__PURE__ */ new Map();
     for (let id = 1; id < regions.length; id++) {
-      if (!groups[id]) continue;
-      if (!members.has(groups[id])) members.set(groups[id], []);
-      members.get(groups[id]).push(regions[id]);
+      const group = groups[id];
+      if (!group) continue;
+      if (!members.has(group)) members.set(group, []);
+      members.get(group).push(regions[id]);
     }
-    const paths = new Map();
-
-    // The area under a point in drawing units, as its key; a point on a line snaps to the nearest area
-    // within a few pixels. Returns 0 when there is no area there (open background or far from any area).
+    const paths = /* @__PURE__ */ new Map();
     const areaAt = (x, y) => {
       const px = Math.floor(x * SCALE);
       const py = Math.floor(y * SCALE);
@@ -335,28 +310,33 @@
       }
       return 0;
     };
-
     return {
       areaAt,
       // SVG path data (drawing units, fill-rule evenodd) covering every piece of the area and half a unit
       // of the lines around them.
       path(key) {
-        if (!members.has(key)) return '';
-        if (!paths.has(key)) paths.set(key, members.get(key).map(region => tracePath(labels, region)).join(''));
-        return paths.get(key);
+        const pieces = members.get(key);
+        if (!pieces) return "";
+        let path = paths.get(key);
+        if (path === void 0) {
+          path = pieces.map((region) => tracePath(labels, region)).join("");
+          paths.set(key, path);
+        }
+        return path;
       },
       // Every area with its size in square units, a point well inside its largest piece, and a point well
       // inside each of its pieces.
       areas() {
         return [...members].map(([key, pieces]) => {
-          const points = pieces.map(region => interiorPoint(labels, region));
-          const largest = pieces.reduce((best, region, i) => (region.area > pieces[best].area ? i : best), 0);
+          const points = pieces.map((region) => interiorPoint(labels, region));
+          const largest = pieces.reduce((best, region, i) => region.area > pieces[best].area ? i : best, 0);
           const area = pieces.reduce((sum, region) => sum + region.area, 0) / (SCALE * SCALE);
           return { id: key, area, ...points[largest], pieces: points };
         });
-      },
+      }
     };
   }
 
+  // src/entries/regions.ts
   window.BCB_REGIONS = { mapDrawing };
 })();

@@ -693,6 +693,7 @@ details[open] > summary::before { transform: rotate(45deg); }
 .file-button input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
 
 .site-footer { padding: 20px; text-align: center; color: var(--muted); font-size: 14px; border-top: 2px solid var(--line); }
+.site-version { margin: 6px 0 0; font-size: 12px; }
 
 /* ---------- responsive ---------- */
 

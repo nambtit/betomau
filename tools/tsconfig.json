@@ -1,0 +1,15 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "target": "ES2024",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    // "preserve" checks every file as an ES module. NodeNext would decide by the nearest package.json, and
+    // src/ has none, so it would read the shared src/*.ts modules as CommonJS and reject their exports.
+    // Node itself loads them as ES modules by detecting their import/export syntax.
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "types": ["node"]
+  },
+  "include": ["**/*.ts", "../src/types/globals.d.ts"],
+  "exclude": ["node_modules", "photo/**", "test-results/**"]
+}

@@ -1,10 +1,13 @@
 #!/usr/bin/env bash
-# Publishes the site to GitHub Pages: checks the working tree, rebuilds and validates the generated files,
-# runs the browser tests (Chromium, Firefox and WebKit, desktop and mobile), makes the repository public if
-# it is private (after asking), pushes the branch, turns Pages on for the repository root and waits until
-# the live site answers. Any failed check stops the script before anything is pushed.
+# Publishes the site to GitHub Pages: checks the working tree, validates the pages, type-checks the
+# TypeScript sources and tools, rebuilds assets/*.js and the generated files and fails unless they match
+# what is committed, runs the browser tests (Chromium, Firefox and WebKit, desktop and mobile), makes the
+# repository public if it is private (after asking), stamps the release version (assets/version.js, local
+# time yyyymmddHHMM, 24-hour), rebuilds the service worker for it and commits both as "Release <version>",
+# pushes the branch, turns Pages on for the repository root and waits until the live site serves that
+# version. Any failed check stops the script before anything is pushed.
 # Usage: ./publish.sh            (run from anywhere; it works on the repository the script lives in)
-# Needs: git, gh (logged in), curl, node, and the tools installed once:
+# Needs: git, gh (logged in), curl, node 26 or newer (.nvmrc), and the tools installed once:
 #   npm --prefix tools install && npm --prefix tools run test:install
 set -euo pipefail
 
@@ -21,6 +24,9 @@ command -v git >/dev/null || fail "git is not installed"
 command -v gh >/dev/null || fail "GitHub CLI (gh) is not installed"
 command -v curl >/dev/null || fail "curl is not installed"
 command -v node >/dev/null || fail "node is not installed"
+node_major="$(node -p 'process.versions.node.split(".")[0]')"
+[ "$node_major" -ge 26 ] \
+  || fail "node $(node --version) is too old; the tools need Node 26 or newer ($(cat "$ROOT/.nvmrc") in .nvmrc; run: nvm use)"
 [ -d "$ROOT/tools/node_modules/@playwright/test" ] \
   || fail "tools are not installed; run: npm --prefix tools install && npm --prefix tools run test:install"
 gh auth status >/dev/null 2>&1 || fail "gh is not logged in; run: gh auth login"
@@ -35,11 +41,12 @@ case "$remote_url" in
   *) fail "origin is '$remote_url', expected $REPO" ;;
 esac
 
-step "Validating pages and rebuilding generated files"
-node "$ROOT/tools/validate.mjs" | tail -1
+step "Validating pages, type-checking and rebuilding assets and generated files"
+node "$ROOT/tools/validate.ts" | tail -1
+npm --prefix "$ROOT/tools" run --silent typecheck || fail "type errors in src/ or tools/; fix them first"
 npm --prefix "$ROOT/tools" run --silent build
 [ -z "$(git -C "$ROOT" status --porcelain)" ] \
-  || fail "the build changed generated files; review and commit them, then run again"
+  || fail "the build changed assets/*.js or generated files; review and commit them, then run again"
 
 step "Running browser tests (Chrome, Firefox, Safari engines; desktop and mobile)"
 npm --prefix "$ROOT/tools" test \
@@ -53,6 +60,19 @@ if [ "$visibility" != "PUBLIC" ]; then
   [ "$answer" = "y" ] || [ "$answer" = "Y" ] || fail "repository left $visibility; nothing was published"
   gh repo edit "$REPO" --visibility public --accept-visibility-change-consequences
 fi
+
+step "Stamping the release version"
+version="$(node "$ROOT/tools/stamp-version.ts")"
+node "$ROOT/tools/build-site.ts" >/dev/null
+git -C "$ROOT" add assets/version.js sw.js
+if git -C "$ROOT" diff --cached --quiet; then
+  echo "version $version is already committed"
+else
+  git -C "$ROOT" commit --quiet -m "Release $version"
+fi
+[ -z "$(git -C "$ROOT" status --porcelain)" ] \
+  || fail "stamping the version changed files other than assets/version.js and sw.js; nothing was pushed"
+echo "version $version"
 
 step "Pushing $BRANCH"
 git -C "$ROOT" push -u origin "$BRANCH"
@@ -78,10 +98,11 @@ done
 step "Checking the live site"
 for _ in $(seq 1 24); do
   page="$(curl -fsS "$SITE_URL" 2>/dev/null || true)"
-  if grep -q "Bé Tô Màu" <<<"$page"; then
-    printf '\nPublished: %s\n' "$SITE_URL"
+  deployed="$(curl -fsS "${SITE_URL}assets/version.js?v=$version" 2>/dev/null || true)"
+  if grep -q "Bé Tô Màu" <<<"$page" && grep -qF "'$version'" <<<"$deployed"; then
+    printf '\nPublished version %s: %s\n' "$version" "$SITE_URL"
     exit 0
   fi
   sleep 5
 done
-fail "the build finished but $SITE_URL is not answering yet; try it again in a minute"
+fail "the build finished but $SITE_URL is not serving version $version yet; try it again in a minute"

@@ -25,7 +25,7 @@ Every page is a hand-drawn SVG with bold outlines and big areas that a toddler c
 - Print-ready A4 or US Letter sheets with optional:
   - header title (bubble letters to color) and a "Name / Date" line, or the child's name pre-filled;
   - picture name under the drawing as outline letters to color, single-stroke dotted letters to trace
-    (grey dots with darker start dots, from `assets/stroke-font.js`), or solid, in Vietnamese, English or
+    (grey dots with darker start dots, from `src/stroke-font.ts`), or solid, in Vietnamese, English or
     both, optionally uppercase;
   - praise footer ("Bé giỏi lắm!") with reward stars;
   - border: rounded, double, dashed, or stars in the corners.
@@ -47,7 +47,7 @@ Every page is a hand-drawn SVG with bold outlines and big areas that a toddler c
   as PNG or SVG.
 - Color on screen: pick a color and tap an area to fill it, with undo and redo (clearing all colors can be
   undone too). Areas are what the eye sees: a line across a shape (pumpkin ribs) splits it into separately
-  colored parts. Colors are kept per page and printed. Kid mode shows just the drawing full screen with 11
+  colored parts. Colors are kept per page and printed. Kid mode shows just the drawing full screen with 23
   big colors and an eraser (pinch to zoom). A toddler cannot leave it by accident: the exit control is a
   small, faint button in the top corner, a tap on it only shows "Grown-ups: hold 2 seconds to exit", and
   leaving takes a 2 second hold (or Escape) followed by a grown-up check ("tap the number 3" among three
@@ -55,6 +55,8 @@ Every page is a hand-drawn SVG with bold outlines and big areas that a toddler c
   Print, PDF and Save image shortcuts.
 - Settings & data page (`#/settings`, linked in the footer): review and delete everything the site keeps on
   the device, see the storage used, refresh or delete the offline copy, and export or import a backup file.
+- Site version in the footer ("Phiên bản 202612211418": the publish time as `yyyymmddHHMM`), so visitors
+  can tell when the site was last updated.
 - Read aloud: the picture name is spoken in Vietnamese and/or English with the device's own voices.
 - Photo to coloring page (beta): a photo of one toy or pet on a plain background is redrawn as a bold,
   simple coloring page by a WebAssembly engine on the device (the photo is never uploaded). A box drawn
@@ -87,7 +89,8 @@ personal data, print list and pages made from photos as JSON.
 
 Everything runs on the visitor's own device: page layout, text outlines, tap-to-color, PNG export and
 printing are plain JavaScript in the browser. The host only serves static files, so the site costs almost
-nothing to run and needs no backend. There is no heavy computation that WebAssembly would speed up.
+nothing to run and needs no backend. The one heavy job, turning a photo into a coloring page, runs as
+WebAssembly on the device.
 
 Three ways to use it without internet:
 
@@ -103,6 +106,9 @@ Three ways to use it without internet:
 ## Run locally
 
 No build is needed to run the site: open `index.html`, or serve the folder with any static file server.
+The compiled scripts in `assets/` are committed. After changing the TypeScript in `src/`, run
+`npm --prefix tools run build` (Node 26, see `.nvmrc`); `npm --prefix tools run typecheck` checks all code
+with strict TypeScript.
 
 ## Testing
 
@@ -137,7 +143,7 @@ Firefox and WebKit (Safari), on desktop and on Pixel 7 / iPhone 14 screens. They
 - the data files (catalog with ink bounding boxes and keywords, drawing bundles, booklets, offline cache
   list, drawing rules);
 - visual regression: every drawing and a few full sheets compared with approved reference images
-  (`tools/tests/visual.spec.mjs-snapshots/`, desktop Chromium on macOS).
+  (`tools/tests/visual.spec.ts-snapshots/`, desktop Chromium on macOS).
 
 Any JavaScript error fails a test.
 
@@ -161,8 +167,9 @@ branch: there is no build step on GitHub. Commit your changes, then run:
 ./publish.sh
 ```
 
-The script checks the branch and working tree, rebuilds and validates the generated files, runs the browser
-tests, asks before making the repository public (Pages on a free account needs a public repository),
+The script checks the branch and working tree, type-checks, rebuilds and validates the generated files,
+runs the browser tests, stamps the release version (publish time as `yyyymmddHHMM`, shown in the site
+footer so visitors can tell which update they have) and commits it as "Release <version>", asks before making the repository public (Pages on a free account needs a public repository),
 pushes `main`, turns Pages on for the repository root and waits until https://nambtit.github.io/betomau/
 answers. All paths are relative, so the site also works under another repository name or a custom domain.
 
@@ -170,31 +177,33 @@ answers. All paths are relative, so the site also works under another repository
 
 | Path | What it is |
 |------|------------|
-| `index.html`, `assets/` | The website: app, styles, font, opentype.js, vector PDF writer (`pdf-vector.js`), photo engine (`photo.js`, `photo-wasm.js`) |
+| `src/` | TypeScript source of the website's scripts: the app (`src/app/`), area detection, vector PDF writer, tracing font, photo engine |
+| `index.html`, `assets/` | The website: compiled scripts (`assets/*.js`, built from `src/`), styles, font, opentype.js, photo WebAssembly, site version |
 | `catalog.js` | Generated list of all pages, built from the SVG files |
 | `data/<topic>.js` | Generated drawing bundles, loaded per topic by the editor |
 | `sw.js`, `manifest.webmanifest` | Offline cache (generated) and app manifest |
 | `pages/<topic>/<slug>.svg` | One coloring page per file |
 | `docs/drawing-guide.md` | Rules every drawing follows (size, colors, line weights, review) |
-| `tools/` | Node scripts to generate, validate, review and serve pages; `booklets.mjs` lists the themed books |
+| `tools/` | TypeScript Node scripts (Node 26, run directly) to build, generate, validate, review and serve pages; `booklets.ts` lists the themed books |
 | `tools/photo/` | Photo engine source (AssemblyScript, compiled to WebAssembly by `npm --prefix tools run build:photo`) |
-| `tools/tests/` | Playwright browser tests (`tools/playwright.config.mjs`) |
+| `tools/tests/` | Playwright browser tests (`tools/playwright.config.ts`) |
 | `publish.sh` | Pushes and publishes the site to GitHub Pages |
 
 ## Adding or changing pages
 
 1. Draw a page following `docs/drawing-guide.md` and save it under `pages/<topic>/`.
-2. Install the tools once: `npm --prefix tools install`.
+2. Install the tools once with Node 26 (`nvm use` reads `.nvmrc`): `npm --prefix tools install`.
 3. Check and preview:
    ```sh
-   node tools/validate.mjs
-   node tools/sheet.mjs pages/<topic> /tmp/review     # contact sheets as PNG, needs rsvg-convert
+   node tools/validate.ts
+   node tools/sheet.ts pages/<topic> /tmp/review     # contact sheets as PNG, needs rsvg-convert
    ```
-4. Rebuild the generated files (learning pages, `catalog.js`, `data/`, `assets/font-data.js`, `sw.js`):
+4. Rebuild the generated files (compiled `assets/*.js`, learning pages, `catalog.js`, `data/`,
+   `assets/font-data.js`, `sw.js`):
    `npm --prefix tools run build`. Commit the generated files too; the host serves them as they are.
 
-The alphabet, number and shape pages are generated by `tools/generate-learning-pages.mjs` and the tracing
-worksheets by `tools/generate-tracing-pages.mjs`; letter pages reuse a drawn picture ("A is for Apple")
+The alphabet, number and shape pages are generated by `tools/generate-learning-pages.ts` and the tracing
+worksheets by `tools/generate-tracing-pages.ts`; letter pages reuse a drawn picture ("A is for Apple")
 when one exists.
 
 ## Licenses
