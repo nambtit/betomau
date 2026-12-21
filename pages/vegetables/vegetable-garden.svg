@@ -2,7 +2,6 @@
   <g fill="#fff" stroke="#222" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
   <g transform="translate(0 -60)">
     <rect x="56" y="300" width="688" height="32" rx="10"/>
-    <rect x="56" y="390" width="688" height="32" rx="10"/>
     <path d="M56 470 L56 270 L80 242 L104 270 L104 470 Z"/>
     <path d="M166 470 L166 270 L190 242 L214 270 L214 470 Z"/>
     <path d="M276 470 L276 270 L300 242 L324 270 L324 470 Z"/>

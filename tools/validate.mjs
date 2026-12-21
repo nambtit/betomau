@@ -48,13 +48,14 @@ for (const file of files) {
     if (width < 3 || width > 6) problems.push(`a data-guide line has stroke-width ${width}, use 3 to 6`);
   }
   const ink = guides.reduce((rest, guide) => rest.replace(guide, ''), text);
-  for (const m of ink.matchAll(/\b(fill|stroke)="([^"]+)"/g)) {
+  for (const m of ink.matchAll(/(?<![\w-])(fill|stroke)="([^"]+)"/g)) {
     if (!allowedColors.has(m[2])) problems.push(`color ${m[1]}="${m[2]}" not allowed`);
   }
   for (const m of ink.matchAll(/stroke-width="([\d.]+)"/g)) {
     if (Number(m[1]) < 7 && Number(m[1]) !== 0) problems.push(`stroke-width ${m[1]} is thinner than 7`);
   }
   if (!/fill="#fff"/.test(text)) problems.push('no colorable (#fff) region');
+  if (/\bdata-fill=/.test(text)) problems.push('data-fill is not supported: every enclosed area fills on its own');
   if (text.length > 30000) problems.push(`file is ${text.length} bytes, keep under 30000`);
   try {
     execFileSync('xmllint', ['--noout', file], { stdio: 'pipe' });

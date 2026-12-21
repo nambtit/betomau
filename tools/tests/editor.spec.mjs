@@ -47,6 +47,7 @@ test.describe('page editor', () => {
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
     const before = await sheet(page).evaluate(svg => svg.querySelectorAll('path').length);
+    await openOptions(page);
     await page.locator('[data-text="childName"]').fill('Su Su');
     await expect.poll(() => sheet(page).evaluate(svg => svg.querySelectorAll('path').length)).toBe(before + 1);
   });
@@ -65,7 +66,7 @@ test.describe('page editor', () => {
   test('tap to color fills an area, undo clears it, colors survive a reload', async ({ page }) => {
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
-    await page.locator('#coloring-toggle').check();
+    await page.locator('#tab-color').click();
     await page.locator('[data-color="#3a86ff"]').click();
     const fills = page.locator('#sheet [data-fill-layer] path');
 
@@ -101,11 +102,11 @@ test.describe('page editor', () => {
     await seed(page, { lang: 'vi' });
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
-    await expect(page.locator('#coloring-toggle')).not.toBeChecked();
+    await expect(page.locator('#tab-color')).toHaveAttribute('aria-selected', 'false');
     const point = await areaTarget(page, DRAWING);
     await page.mouse.click(point.x, point.y);
-    await expect(page.locator('#coloring-toggle')).toBeChecked();
-    await expect(page.locator('#coloring-tools')).toBeVisible();
+    await expect(page.locator('#tab-color')).toHaveAttribute('aria-selected', 'true');
+    await expect(page.locator('#tabpanel-color')).toBeVisible();
     await expect(page.locator('.toast')).toContainText('Đã bật tô màu');
     await expect(page.locator('#sheet [data-fill-layer] path')).toHaveCount(0);
     await page.mouse.click(point.x, point.y);
@@ -116,7 +117,7 @@ test.describe('page editor', () => {
     await seed(page, { lang: 'vi' });
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
-    await page.locator('#coloring-toggle').check();
+    await page.locator('#tab-color').click();
     await page.locator('[data-color="#ff7eb6"]').click();
     const fills = page.locator('#sheet [data-fill-layer] path');
     for (const rank of [0, 1]) {
@@ -155,8 +156,10 @@ test.describe('page editor', () => {
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
     const outline = await page.locator('#sheet [data-colorable="label0"]').evaluate(group => {
-      const [outer, inner] = group.querySelectorAll('path');
-      const box = outer.getBBox();
+      // One dark ring and one white body per letter piece; the whole word is measured from the group.
+      const outer = group.querySelector('path[fill="#222"]');
+      const inner = group.querySelector('path[fill="#fff"]');
+      const box = group.getBBox();
       return { outer: Number(outer.getAttribute('stroke-width')), inner: Number(inner.getAttribute('stroke-width')), height: box.height, width: box.width };
     });
     // About 0.068 em: under a tenth of the drawn letters' height (the earlier 0.12 em was about 0.16).
@@ -230,7 +233,7 @@ test.describe('page editor', () => {
     await expect(error).toContainText('Không tải được tranh này');
     await expect(page.locator('[data-action="print"]')).toBeDisabled();
     await expect(page.locator('[data-action="kid-mode"]')).toBeDisabled();
-    await expect(page.locator('#coloring-toggle')).toBeDisabled();
+    await expect(page.locator('#tab-color')).toBeDisabled();
     await page.unroute('**/data/pets.js');
     await error.locator('[data-action="retry"]').click();
     await expect(sheet(page)).toBeVisible();
@@ -281,21 +284,38 @@ test.describe('sheet design', () => {
     expect(await sheet(page).evaluate(svg => [...svg.querySelectorAll(':scope > path[fill="#222"]')].length)).toBeGreaterThan(0);
   });
 
-  test('every sheet has a small grey brand line that cannot be colored', async ({ page }) => {
+  test('sheets carry no brand line', async ({ page }) => {
     await seed(page, { lang: 'vi' });
     await page.goto('./#/p/vehicles/car');
     await expect(sheet(page)).toBeVisible();
-    const brand = page.locator('#sheet path[data-brand]');
-    await expect(brand).toHaveCount(1);
-    const info = await brand.evaluate(path => {
-      const { y, height } = path.getBBox();
-      return { fill: path.getAttribute('fill'), box: { y, height }, colorable: Boolean(path.closest('[data-colorable]')) };
+    await expect(page.locator('#sheet path[data-brand]')).toHaveCount(0);
+    expect(await sheet(page).evaluate(svg => svg.outerHTML.includes('#9a9a9a'))).toBe(false);
+  });
+
+  test('tapping one letter of the bubble title colors only that letter', async ({ page }) => {
+    await seed(page, { lang: 'vi' });
+    await page.goto('./#/p/dinosaurs/dino-volcano');
+    await expect(sheet(page)).toBeVisible();
+    await page.locator('#tab-color').click();
+    const label = page.locator('#sheet [data-colorable="label0"]');
+    const whitePieces = label.locator('path[fill="#fff"]');
+    expect(await whitePieces.count()).toBeGreaterThan(10);
+    // Tap the middle of the first letter body that is not covered by anything else.
+    const point = await label.evaluate(group => {
+      for (const piece of group.querySelectorAll('path[fill="#fff"]')) {
+        piece.scrollIntoView({ block: 'center' });
+        const r = piece.getBoundingClientRect();
+        for (const [fx, fy] of [[0.5, 0.5], [0.3, 0.5], [0.5, 0.7], [0.2, 0.3]]) {
+          const x = r.x + r.width * fx;
+          const y = r.y + r.height * fy;
+          if (document.elementFromPoint(x, y) === piece) return { x, y };
+        }
+      }
+      return null;
     });
-    expect(info.fill).toBe('#9a9a9a');
-    expect(info.colorable).toBe(false);
-    // Sheet units are tenths of a millimetre: under 3 mm tall, inside the bottom margin.
-    expect(info.box.height).toBeLessThan(30);
-    expect(info.box.y).toBeGreaterThan(2970 - 90);
+    expect(point).not.toBeNull();
+    await page.mouse.click(point.x, point.y);
+    await expect.poll(() => whitePieces.evaluateAll(paths => paths.filter(path => path.style.fill).length)).toBe(1);
   });
 
   test('drawings are sized to their ink, so wide pictures use the whole width', async ({ page }) => {
@@ -338,13 +358,13 @@ test.describe('phone editor', () => {
     await expect(bar.locator('[data-action="print"]')).toHaveAttribute('aria-label', 'In tranh này');
     await expect(bar.locator('[data-action="toggle-list"] .label-short')).toBeVisible();
 
-    const options = page.locator('#more-options');
-    await expect(options.locator('summary')).toHaveText('Tùy chọn thêm');
-    expect(await options.evaluate(details => details.open)).toBe(false);
+    await expect(page.locator('#tab-custom')).toHaveText('Tùy chỉnh');
     await expect(page.locator('[data-toggle="header"]')).toBeHidden();
-    await options.locator('summary').click();
+    await page.locator('#tab-custom').click();
     await expect(page.locator('[data-toggle="header"]')).toBeAttached();
     await expect(page.locator('[data-setting="paper"]')).toBeVisible();
+    // The print bar stays on screen whichever tab is open.
+    for (const action of ['print', 'pdf', 'toggle-list']) await expect(bar.locator(`[data-action="${action}"]`)).toBeInViewport();
   });
 
   test('entering the name brings the sheet back into view, with the name drawn on it', async ({ page }) => {
@@ -366,8 +386,8 @@ test.describe('phone editor', () => {
     await page.setViewportSize({ width: 1200, height: 900 });
     await expect(page.locator('#name-slot [data-text="childName"]')).toHaveCount(1);
     await expect(page.locator('#quick-name')).toBeHidden();
-    await expect(page.locator('#more-options summary')).toHaveText('Tùy chọn trang in');
     expect(await page.locator('.action-bar').evaluate(element => getComputedStyle(element).position)).not.toBe('fixed');
+    await expect(page.locator('#tabpanel-print .action-bar')).toHaveCount(1);
   });
 });
 
@@ -421,16 +441,59 @@ test.describe('print guidance in desktop Safari', () => {
 test.describe('print guidance elsewhere', () => {
   test.use({ userAgent: CHROME_UA });
 
-  test('no tip, print first, and other formats folded away with PNG named "Save image"', async ({ page }) => {
+  test('no tip, print first, and other formats as small links with PNG named "Save image"', async ({ page }) => {
     await seed(page, { lang: 'vi' });
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
     await expect(page.locator('.ios-tip, .safari-hint')).toHaveCount(0);
     await expect(page.locator('.action-bar [data-action]').first()).toHaveAttribute('data-action', 'print');
-    await expect(page.locator('[data-action="png"]')).toBeHidden();
-    await page.locator('.other-formats summary').click();
-    await expect(page.locator('.other-formats summary')).toHaveText('Định dạng khác');
+    await expect(page.locator('.format-links')).toContainText('Định dạng khác');
     await expect(page.locator('[data-action="png"]')).toHaveText('Lưu ảnh');
     await expect(page.locator('[data-action="svg"]')).toBeVisible();
+  });
+});
+
+test.describe('editor panel tabs', () => {
+  test('print, color and customize are tabs; only the color tab colors the sheet', async ({ page }) => {
+    await seed(page, { lang: 'vi' });
+    await page.setViewportSize({ width: 1300, height: 900 });
+    await page.goto('./#/p/pets/kitten');
+    await expect(sheet(page)).toBeVisible();
+    const tabs = page.locator('.tabs [role="tab"]');
+    await expect(tabs).toHaveText(['In', 'Tô màu', 'Tùy chỉnh']);
+    await expect(page.locator('#tab-print')).toHaveAttribute('aria-selected', 'true');
+    await expect(page.locator('#tabpanel-print [data-action="print"]')).toBeVisible();
+    await expect(page.locator('#tabpanel-color')).toBeHidden();
+    await expect(page.locator('#tabpanel-custom')).toBeHidden();
+    // One primary action (print, or the PDF on iPhone and iPad); the rest are quiet outline buttons.
+    await expect(page.locator('#tabpanel-print .btn-big')).toHaveCount(1);
+    await expect(page.locator('#tabpanel-print [data-action="toggle-list"]')).toHaveClass(/btn-ghost/);
+
+    await page.locator('#tab-custom').click();
+    await expect(page.locator('#tabpanel-custom [data-setting="frame"]')).toBeVisible();
+    await expect(page.locator('#tabpanel-print')).toBeHidden();
+    await expect(sheet(page)).not.toHaveClass(/coloring/);
+
+    await page.locator('#tab-color').click();
+    await expect(page.locator('#tabpanel-color .palette')).toBeVisible();
+    await expect(page.locator('#sheet')).toHaveClass(/coloring/);
+
+    // The open tab lasts for this visit.
+    await page.locator('#tab-custom').click();
+    await page.reload();
+    await expect(sheet(page)).toBeVisible();
+    await expect(page.locator('#tab-custom')).toHaveAttribute('aria-selected', 'true');
+  });
+
+  test('arrow keys move between tabs', async ({ page }) => {
+    await page.goto('./#/p/pets/kitten');
+    await expect(sheet(page)).toBeVisible();
+    await page.locator('#tab-print').focus();
+    await page.keyboard.press('ArrowLeft');
+    await expect(page.locator('#tab-custom')).toBeFocused();
+    await page.keyboard.press('Home');
+    await expect(page.locator('#tab-print')).toHaveAttribute('aria-selected', 'true');
+    // The editor's own arrow-key shortcut (previous / next picture) must not fire from the tab bar.
+    await expect(page).toHaveURL(/#\/p\/pets\/kitten$/);
   });
 });

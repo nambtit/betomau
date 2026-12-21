@@ -69,7 +69,7 @@ test.describe('settings and data', () => {
     for (const id of ['pets/kitten', 'farm-animals/cow']) {
       await page.goto(`./#/p/${id}`);
       await expect(page.locator('#sheet > svg')).toBeVisible();
-      if (!(await page.locator('#coloring-toggle').isChecked())) await page.locator('#coloring-toggle').check();
+      await page.locator('#tab-color').click();
       await page.locator('[data-color="#3a86ff"]').click();
       const point = await areaTarget(page, DRAWING);
       await page.mouse.click(point.x, point.y);

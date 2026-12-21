@@ -131,12 +131,36 @@ the drawing is rendered once with its lines (walls) and once with each shape in 
 object owns each pixel). The rules:
 
 1. Open background touching the drawing's edge is never filled (no colored squares).
-2. Any space enclosed by lines can be filled.
-3. A line drawn on an object from outline to outline splits it (pumpkin ribs color separately).
-4. Pieces of one object hidden behind another object fill together (a picket behind the rails).
+2. Every space enclosed by lines fills on its own, like a paint bucket: what a child taps is exactly what
+   fills, nothing more. A line drawn on an object splits it (pumpkin ribs color separately), and so does
+   an object in front of another (fence rails split a picket into pieces that each fill on their own).
+   There are no exceptions or hints: joining pieces "because they belong to one object" was tried twice
+   and surprised the owner both times (lamp diamonds filling together, pickets filling as one board).
 
 Fills are saved as tap points per drawing and recomputed on load. When a drawing should behave
 differently, change the drawing (close or open a line) rather than special-casing code.
+
+## Reported issues and the tests that guard them
+
+Every issue found by the owner or a reviewer gets a test before it is closed, named after the expected
+behaviour. A test only protects what it asserts, so the expectation itself must match what the owner
+asked for; when the owner corrects an expectation, change the test first. Keep this list current.
+
+| Issue (as reported) | Expected behaviour | Test (`tools/tests/`) |
+|---------------------|--------------------|-----------------------|
+| Safari print shifted and shrank the sheet | Print uses an isolated page; the sheet fits one page even with forced margins | `print.spec.mjs`: "Print sends only the sheet to an isolated A4 page with no margin", "a printed sheet still fits on one page when the browser forces margins" |
+| Safari prints smaller and adds headers | Safari users get a tip and an exact-size PDF | `print.spec.mjs`: "PDF of one page is an exact A4 vector page", Safari tip tests |
+| PNG export one pixel short | A4 at 300 dpi is exactly 2480 x 3508 | `print.spec.mjs`: "PNG download is A4 at 300 dpi" |
+| Tapping a pumpkin filled all its segments | Lines across an object split it | `regions.spec.mjs`: "a pumpkin rib line splits the pumpkin into separately colored segments" |
+| The background flooded as a colored square | Open background is never colored; enclosed gaps are | `regions.spec.mjs`: "the open background is not colored, an enclosed gap is", rule 2 on every page |
+| Lamp: coloring one diamond colored all three | Every enclosed space fills on its own | `regions.spec.mjs`: "one of three diamonds drawn in a single path colors on its own", rule 1 on every page |
+| Fence: one picket piece colored the whole picket | Pieces split by another object fill separately | `regions.spec.mjs`: "each piece of a fence picket between the rails colors on its own", rule 1 |
+| Pages too busy for their age | Area budget per level | `regions.spec.mjs` rule 4 on every page, `tools/areas.mjs` |
+| Vietnamese accents fused into bubble letters | Accents stay separate and readable | `editor.spec.mjs` lettering tests, `visual.spec.mjs` sheets |
+| Kid mode: easy accidental exit, palette off screen on phones | Hold plus grown-up check; all colors visible | `features.spec.mjs` kid mode tests |
+| Editor panel: arrow keys in the tabs jumped to another picture | Arrow keys only move between tabs | `editor.spec.mjs`: "arrow keys move between tabs" |
+| Tapping one letter of the bubble title colored the whole title | Each letter body and accent is its own piece | `editor.spec.mjs`: "tapping one letter of the bubble title colors only that letter" |
+| Brand line "Bé Tô Màu" at the bottom of sheets was not wanted | No brand line on any sheet | `editor.spec.mjs`: "sheets carry no brand line", A5 and cover tests in `print.spec.mjs` |
 
 ## Printing and export
 

@@ -194,6 +194,10 @@
       allCleared: 'Đã xóa tất cả dữ liệu',
       moreOptions: 'Tùy chọn thêm',
       otherFormats: 'Định dạng khác',
+      tabPrint: 'In',
+      tabColor: 'Tô màu',
+      tabCustom: 'Tùy chỉnh',
+      panelTabs: 'Công cụ cho trang',
       iosTip: 'Mở PDF > Chia sẻ > In',
       safariSmall: 'Tranh in bị nhỏ?',
       addToListShort: 'Danh sách in',
@@ -415,6 +419,10 @@
       allCleared: 'All data deleted',
       moreOptions: 'More options',
       otherFormats: 'Other formats',
+      tabPrint: 'Print',
+      tabColor: 'Color',
+      tabCustom: 'Customize',
+      panelTabs: 'Page tools',
       iosTip: 'Open the PDF > Share > Print',
       safariSmall: 'Printed picture too small?',
       addToListShort: 'Print list',
@@ -459,21 +467,37 @@
   // Names of the coloring palette colors, Vietnamese then English.
   const COLOR_NAMES = {
     '#ff4d4d': ['Đỏ', 'Red'],
+    '#a3202a': ['Đỏ đô', 'Dark red'],
+    '#ff7f6e': ['Đỏ san hô', 'Coral'],
+    '#ffc078': ['Cam nhạt', 'Apricot'],
     '#ff9f1c': ['Cam', 'Orange'],
+    '#fff27a': ['Vàng chanh', 'Lemon yellow'],
     '#ffd93d': ['Vàng', 'Yellow'],
+    '#e8b100': ['Vàng nghệ', 'Gold'],
+    '#c6e94a': ['Xanh nõn chuối', 'Lime'],
     '#8bd346': ['Xanh lá non', 'Light green'],
+    '#a8e6cf': ['Xanh bạc hà', 'Mint'],
     '#2fbf71': ['Xanh lá', 'Green'],
+    '#8a9a2b': ['Xanh ô liu', 'Olive'],
+    '#1d7f48': ['Xanh lá đậm', 'Dark green'],
     '#2ec4b6': ['Xanh ngọc', 'Teal'],
+    '#b3e0ff': ['Xanh nhạt', 'Light blue'],
     '#5ecbff': ['Xanh da trời', 'Sky blue'],
     '#3a86ff': ['Xanh dương', 'Blue'],
+    '#22408f': ['Xanh tím than', 'Navy'],
+    '#c3a6ff': ['Tím nhạt', 'Lavender'],
     '#8e5cf7': ['Tím', 'Purple'],
-    '#ff7eb6': ['Hồng', 'Pink'],
+    '#5b2a86': ['Tím đậm', 'Dark purple'],
     '#ffc4dd': ['Hồng nhạt', 'Light pink'],
+    '#ff7eb6': ['Hồng', 'Pink'],
+    '#e64fb0': ['Hồng sen', 'Hot pink'],
     '#ffd3b0': ['Màu da', 'Peach'],
     '#e0a96d': ['Nâu nhạt', 'Tan'],
     '#a0522d': ['Nâu', 'Brown'],
+    '#5c3a21': ['Nâu đậm', 'Dark brown'],
+    '#d3d3d3': ['Xám nhạt', 'Light gray'],
     '#9e9e9e': ['Xám', 'Gray'],
-    '#4a4a4a': ['Xám đậm', 'Dark gray'],
+    '#1f1f1f': ['Đen', 'Black'],
   };
 
   // ---------- storage ----------
@@ -490,7 +514,7 @@
   // - Colors per drawing are { t: last change in ms, f: [{ x, y, c }] }; at most FILLS_LIMIT drawings keep
   //   their colors, and the least recently changed ones are dropped first.
   // - This visit only (sessionStorage, gone when the tab closes): search text, age filter, coloring on/off,
-  //   the active color, the last random page.
+  //   the open tab of the page editor's panel, the active color, the last random page.
   // - At start, keys from earlier versions (bcb:colors:*), keys holding null, colors of pages that no longer
   //   exist and any other unknown bcb:* key are removed, and personal fields found in bcb:settings move to
   //   bcb:personal.
@@ -990,6 +1014,7 @@
     undo: '<svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/></svg>',
     trash: '<svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>',
     eraser: '<svg viewBox="0 0 24 24"><path d="M3 17l8-8 7 7-4 4H7zM14 6l3-3 4 4-3 3"/></svg>',
+    sliders: '<svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>',
     brush: '<svg viewBox="0 0 24 24"><path d="M18 3l3 3-9 9-3-3zM9 12c-3 0-5 2-5 5 0 1-1 2-2 2 2 2 7 2 8-1 1-2 1-4-1-6z"/></svg>',
     redo: '<svg viewBox="0 0 24 24"><path d="M15 14l5-5-5-5M20 9H10a6 6 0 0 0 0 12h3"/></svg>',
     speaker: '<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>',
@@ -1026,13 +1051,63 @@
     const bb = path.getBoundingBox();
     const x = box.x + (box.w - (bb.x2 - bb.x1)) / 2 - bb.x1;
     const y = box.y + (box.h + size * capRatio) / 2;
-    return { d: font.getPath(text, x, y, size, options).toPathData(1), size };
+    const placed = font.getPath(text, x, y, size, options);
+    return { d: placed.toPathData(1), path: placed, size };
+  }
+
+  // Splits text outlines into the pieces a child sees as separate shapes: every outer contour together
+  // with the holes inside it (the counter of "o"), so each letter body and each accent is a piece of its
+  // own. Containment is tested on contour points (end and control points), which is exact enough for
+  // glyph outlines. Returns path data per piece, in reading order.
+  function textPieces(path) {
+    const contours = [];
+    for (const command of path.commands) {
+      if (command.type === 'M') contours.push({ commands: [], points: [], holes: [] });
+      const contour = contours[contours.length - 1];
+      if (!contour) continue;
+      contour.commands.push(command);
+      for (const [kx, ky] of [['x', 'y'], ['x1', 'y1'], ['x2', 'y2']]) {
+        if (kx in command) contour.points.push([command[kx], command[ky]]);
+      }
+    }
+    const contains = (points, [x, y]) => {
+      let inside = false;
+      for (let i = 0, j = points.length - 1; i < points.length; j = i++) {
+        const [xi, yi] = points[i];
+        const [xj, yj] = points[j];
+        if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+      }
+      return inside;
+    };
+    for (const contour of contours) {
+      let area = 0;
+      contour.points.forEach(([x, y], i) => {
+        const [nx, ny] = contour.points[(i + 1) % contour.points.length];
+        area += x * ny - nx * y;
+      });
+      contour.area = Math.abs(area / 2);
+    }
+    for (const contour of contours) {
+      contour.parents = contours.filter(other => other !== contour && other.area > contour.area && contains(other.points, contour.points[0]));
+    }
+    const outers = contours.filter(contour => contour.parents.length % 2 === 0);
+    for (const contour of contours) {
+      if (contour.parents.length % 2 === 0) continue;
+      const owner = contour.parents.filter(parent => parent.parents.length % 2 === 0).sort((p, q) => p.area - q.area)[0];
+      if (owner) owner.holes.push(contour);
+    }
+    return outers.map(outer => {
+      const piece = new window.opentype.Path();
+      piece.commands = [outer, ...outer.holes].flatMap(contour => contour.commands);
+      return piece.toPathData(1);
+    });
   }
 
   // Text in one of the label styles: "solid" ink, "dotted" single-stroke letters to trace (traceMarkup;
   // solid when the stroke font is not loaded or cannot draw a character), or "outline" bubble letters to
   // color (a white glyph inside a dark ring that lies outside the glyph, about 0.03 em wide, so accents
-  // stay apart from their letters and small counters stay open). Bubble letters are colorable as `group`.
+  // stay apart from their letters and small counters stay open). Bubble letters are colorable as `group`,
+  // one piece (letter body or accent) at a time.
   function textMarkup(font, text, box, capHeight, style, group) {
     if (style === 'dotted') {
       const trace = traceMarkup(text, box, capHeight, group);
@@ -1042,11 +1117,17 @@
     const outline = style !== 'solid';
     const result = textPath(font, text, box, capHeight, outline ? BUBBLE_SPACING : 0);
     if (!result) return '';
-    const { d, size } = result;
+    const { d, path, size } = result;
     if (style === 'solid') return `<path d="${d}" fill="${INK}"/>`;
     const ring = Math.max(4.5, size * 0.032);
     const outer = Math.max(2 * ring + 1, size * 0.068);
-    return `<g data-colorable="${group}" stroke-linejoin="round"><path d="${d}" fill="${INK}" stroke="${INK}" stroke-width="${outer.toFixed(1)}"/><path d="${d}" fill="#fff" stroke="#fff" stroke-width="${(outer - 2 * ring).toFixed(1)}"/></g>`;
+    // Every visible piece (letter body, accent) is its own white shape, so a tap colors just that piece;
+    // all dark rings come first so no ring covers a neighbouring piece.
+    const pieces = textPieces(path);
+    return `<g data-colorable="${group}" stroke-linejoin="round">`
+      + pieces.map(piece => `<path d="${piece}" fill="${INK}" stroke="${INK}" stroke-width="${outer.toFixed(1)}"/>`).join('')
+      + pieces.map(piece => `<path d="${piece}" fill="#fff" stroke="#fff" stroke-width="${(outer - 2 * ring).toFixed(1)}"/>`).join('')
+      + '</g>';
   }
 
   // Tracing dots are medium grey, so a child's own pencil line shows on top of them; start dots are darker.
@@ -1097,20 +1178,11 @@
     }
   }
 
-  // The brand name printed small and grey in the bottom margin of every sheet.
-  const BRAND = 'Bé Tô Màu';
-  const BRAND_GREY = '#9a9a9a';
+  // Grey of the dashed cut line and scissors between A5 halves.
+  const CUT_GREY = '#9a9a9a';
 
   // The font's cap height as a share of its em.
   const capRatio = font => (font.tables.os2?.sCapHeight || font.unitsPerEm * 0.7) / font.unitsPerEm;
-
-  // The brand name centered on `baseline` with the given cap height (sheet units are 0.1 mm; the default
-  // keeps the whole line, accents included, under 3 mm). Not colorable.
-  function brandMarkup(font, W, baseline, capHeight = 15) {
-    const size = capHeight / capRatio(font);
-    const width = font.getAdvanceWidth(BRAND, size);
-    return `<path data-brand="" d="${font.getPath(BRAND, (W - width) / 2, baseline, size).toPathData(1)}" fill="${BRAND_GREY}"/>`;
-  }
 
   // Most sheet units per drawing unit: a small drawing grows to fill its area, but its lines never get
   // much thicker than those of a drawing filling the width of an A4 sheet (2.15).
@@ -1228,8 +1300,8 @@
   // Opens a sheet SVG of the paper size with a white background; `pageIdText` names its first picture.
   const sheetOpen = (W, H, pageIdText) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}"${pageIdText ? ` data-page="${esc(pageIdText)}"` : ''}><rect width="${W}" height="${H}" fill="#fff"/>`;
 
-  // Builds one printable sheet as an SVG string: optional frame, header, the drawing, its name, a footer
-  // and the brand line, laid out top to bottom with the drawing sized to all remaining space.
+  // Builds one printable sheet as an SVG string: optional frame, header, the drawing, its name and a
+  // footer, laid out top to bottom with the drawing sized to all remaining space.
   function buildSheet(font, page, drawingInner) {
     const { w: W, h: H } = paperSize();
     const inner = 170;
@@ -1257,7 +1329,6 @@
       + drawingMarkup(page, drawingInner, area)
       + labelMarkup
       + footer.markup
-      + brandMarkup(font, W, H - 50)
       + '</svg>';
   }
 
@@ -1301,16 +1372,15 @@
       + header.markup
       + cells
       + footer.markup
-      + brandMarkup(font, W, H - 50)
       + '</svg>';
   }
 
   // A pair of scissors at (x, y) pointing right, about 80 units long, in grey lines.
-  const scissorsMarkup = (x, y) => `<g fill="#fff" stroke="${BRAND_GREY}" stroke-width="6" stroke-linecap="round"><path d="M${x + 22} ${y - 14} L${x + 80} ${y + 10} M${x + 22} ${y + 14} L${x + 80} ${y - 10}"/><circle cx="${x + 10}" cy="${y - 18}" r="12"/><circle cx="${x + 10}" cy="${y + 18}" r="12"/></g>`;
+  const scissorsMarkup = (x, y) => `<g fill="#fff" stroke="${CUT_GREY}" stroke-width="6" stroke-linecap="round"><path d="M${x + 22} ${y - 14} L${x + 80} ${y + 10} M${x + 22} ${y + 14} L${x + 80} ${y - 10}"/><circle cx="${x + 10}" cy="${y - 18}" r="12"/><circle cx="${x + 10}" cy="${y + 18}" r="12"/></g>`;
 
   // Builds one sheet cut into two landscape A5 halves (top and bottom) with a dashed cut line between
   // them. Each half is a small sheet of its own: border, name line, the drawing and its name, and the
-  // brand line. A missing second picture leaves the bottom half empty.
+  // A missing second picture leaves the bottom half empty.
   function buildHalvesSheet(font, cellPages, drawings) {
     const { w: W, h: H } = paperSize();
     const half = H / 2;
@@ -1326,10 +1396,9 @@
       const bottom = half - 150;
       if (labelHeight) content += cellLabelMarkup(font, page, { x: 220, y: bottom - labelHeight, w: W - 440, h: labelHeight }, 84, `label${i}`);
       content += drawingMarkup(page, drawings[i], { x: 190, y: top + 20, w: W - 380, h: bottom - labelHeight - top - 30 });
-      content += brandMarkup(font, W, half - 50);
       out += `<g transform="translate(0 ${(i * half).toFixed(1)})">${content}</g>`;
     });
-    out += `<path data-cut="" d="M150 ${half} H${W - 40}" stroke="${BRAND_GREY}" stroke-width="5" stroke-dasharray="28 20" fill="none"/>`;
+    out += `<path data-cut="" d="M150 ${half} H${W - 40}" stroke="${CUT_GREY}" stroke-width="5" stroke-dasharray="28 20" fill="none"/>`;
     out += scissorsMarkup(40, half);
     return out + '</svg>';
   }
@@ -1357,7 +1426,7 @@
   }
 
   // The cover of a booklet: the theme title in bubble letters, one large drawing (coverPages[hero]), the
-  // child's name on a ribbon (or a dotted line to write it), a few reward stars and the brand line.
+  // child's name on a ribbon (or a dotted line to write it) and a few reward stars.
   function buildCover(font, coverPages, drawings, title, hero) {
     const { w: W, h: H } = paperSize();
     let out = sheetOpen(W, H, '');
@@ -1379,7 +1448,6 @@
       out += `<path d="M${left + width + 24} ${baseline + 6} H${W - 500}" stroke="#666" stroke-width="10" stroke-dasharray="0.1 26" stroke-linecap="round" fill="none"/>`;
     }
     out += `<g data-colorable="footer">${[-1, 0, 1].map(i => star(W / 2 + i * 190, H - 270, i ? 52 : 66)).join('')}</g>`;
-    out += brandMarkup(font, W, H - 50, 22);
     return out + '</svg>';
   }
 
@@ -1507,7 +1575,7 @@
   function printButtonsMarkup(printAction, pdfAction, printLabel, pdfLabel, names = null) {
     const name = i => (names ? ` aria-label="${esc(names[i])}"` : '');
     const print = `<button type="button" class="btn ${isIOS ? 'btn-ghost' : 'btn-big'}" data-action="${printAction}"${name(0)}>${ICONS.print}${printLabel}</button>`;
-    const pdf = `<button type="button" class="btn ${isIOS ? 'btn-big' : 'btn-blue'}" data-action="${pdfAction}"${name(1)}>${ICONS.download}${pdfLabel}</button>`;
+    const pdf = `<button type="button" class="btn ${isIOS ? 'btn-big' : 'btn-ghost'}" data-action="${pdfAction}"${name(1)}>${ICONS.download}${pdfLabel}</button>`;
     return isIOS ? pdf + print : print + pdf;
   }
 
@@ -1972,11 +2040,13 @@
   // ----- page editor -----
 
   const ERASER = '#ffffff';
-  const PALETTE = ['#ff4d4d', '#ff9f1c', '#ffd93d', '#8bd346', '#2fbf71', '#2ec4b6', '#5ecbff', '#3a86ff',
-    '#8e5cf7', '#ff7eb6', '#ffc4dd', '#ffd3b0', '#e0a96d', '#a0522d', '#9e9e9e', '#4a4a4a', ERASER];
-  // Kid mode offers 11 colors and the eraser, so every swatch fits in two rows on a phone.
-  const KID_PALETTE = ['#ff4d4d', '#ff9f1c', '#ffd93d', '#8bd346', '#2fbf71', '#5ecbff', '#3a86ff', '#8e5cf7',
-    '#ff7eb6', '#ffd3b0', '#a0522d', ERASER];
+  // The editor offers all 32 named colors and the eraser, ordered by color family.
+  const PALETTE = [...Object.keys(COLOR_NAMES), ERASER];
+  // Kid mode offers the 23 colors toddlers reach for most and the eraser, so every swatch fits in four
+  // rows of big swatches on a phone and still leaves most of the screen to the drawing.
+  const KID_PALETTE = ['#ff4d4d', '#ff7f6e', '#ff9f1c', '#ffd93d', '#c6e94a', '#8bd346', '#2fbf71', '#1d7f48',
+    '#2ec4b6', '#b3e0ff', '#5ecbff', '#3a86ff', '#22408f', '#c3a6ff', '#8e5cf7', '#ffc4dd', '#ff7eb6', '#e64fb0',
+    '#ffd3b0', '#e0a96d', '#a0522d', '#9e9e9e', '#1f1f1f', ERASER];
   // The active color and whether tapping the sheet colors it last for this visit only (sessionStorage).
   let activeColor = PALETTE.includes(session.get('color', '')) ? session.get('color', '') : PALETTE[0];
   let coloring = session.get('coloring', false) === true;
@@ -2400,14 +2470,17 @@
     })));
   }
 
-  // Places the editor's child-name field under the sheet on narrow screens and among the options
-  // elsewhere, and names the options box to match ("More options" when the name is outside it).
+  // Places the editor's parts for the screen width: on narrow screens the child-name field sits under the
+  // sheet and the print bar outside the tabs (it is fixed to the bottom of the screen, so it must not be
+  // hidden with the print tab); elsewhere both sit in their tabs.
   function placeEditorParts() {
+    const narrow = narrowQuery.matches;
     const field = app.querySelector('.editor .name-field');
-    const slot = app.querySelector(narrowQuery.matches ? '#quick-name' : '#name-slot');
-    if (field && slot && field.parentElement !== slot) slot.append(field);
-    const title = app.querySelector('#more-options .summary-title');
-    if (title) title.textContent = t(narrowQuery.matches ? 'moreOptions' : 'pageOptions');
+    const nameSlot = app.querySelector(narrow ? '#quick-name' : '#name-slot');
+    if (field && nameSlot && field.parentElement !== nameSlot) nameSlot.append(field);
+    const bar = app.querySelector('.editor .action-bar');
+    const barSlot = app.querySelector(narrow ? '#sticky-slot' : '#print-slot');
+    if (bar && barSlot && bar.parentElement !== barSlot) barSlot.append(bar);
   }
   narrowQuery.addEventListener?.('change', placeEditorParts);
 
@@ -2444,41 +2517,42 @@
           <div class="quick-name box" id="quick-name"></div>
         </div>
         <aside class="panel">
-          <div class="box actions">
-            <div class="action-bar">
-              ${printButtonsMarkup('print', 'pdf', twoLabels(t('print'), t('printShort')), twoLabels(t('downloadPdf'), t('pdfShort')), [t('print'), t('downloadPdf')])}
-              <button type="button" class="btn ${inList ? 'btn-green' : 'btn-ghost'}" data-action="toggle-list" aria-pressed="${inList}" aria-label="${esc(t(inList ? 'inList' : 'addToList'))}">${listButtonInner(inList)}</button>
+          <div id="sticky-slot"></div>
+          <div class="box panel-box">
+            <div class="tabs" role="tablist" aria-label="${esc(t('panelTabs'))}">
+              ${[['print', ICONS.print, 'tabPrint'], ['color', ICONS.brush, 'tabColor'], ['custom', ICONS.sliders, 'tabCustom']].map(([tab, icon, key]) =>
+                `<button type="button" role="tab" id="tab-${tab}" data-tab="${tab}" aria-controls="tabpanel-${tab}" aria-selected="false" tabindex="-1">${icon}<span>${esc(t(key))}</span></button>`).join('')}
             </div>
-            ${printTipMarkup()}
-            <details class="other-formats">
-              <summary>${esc(t('otherFormats'))}</summary>
-              <div class="row">
-                <button type="button" class="btn btn-ghost" data-action="png">${ICONS.image}${esc(t('savePicture'))}</button>
-                <button type="button" class="btn btn-ghost" data-action="svg">${ICONS.download}${esc(t('downloadSvg'))}</button>
+            <div class="tabpanel actions" role="tabpanel" id="tabpanel-print" aria-labelledby="tab-print" data-panel="print">
+              <div id="print-slot">
+                <div class="action-bar">
+                  ${printButtonsMarkup('print', 'pdf', twoLabels(t('print'), t('printShort')), twoLabels(t('downloadPdf'), t('pdfShort')), [t('print'), t('downloadPdf')])}
+                  <button type="button" class="btn ${inList ? 'btn-green' : 'btn-ghost'}" data-action="toggle-list" aria-pressed="${inList}" aria-label="${esc(t(inList ? 'inList' : 'addToList'))}">${listButtonInner(inList)}</button>
+                </div>
               </div>
-            </details>
-            ${isMine ? `<div class="row"><button type="button" class="btn btn-ghost" data-action="delete-mine">${ICONS.trash}${esc(t('deletePage'))}</button></div>` : ''}
-          </div>
-          <div class="box">
-            ${switchMarkup('id="coloring-toggle"', t('colorOnScreen'), coloring, true)}
-            <div class="row"><button type="button" class="btn btn-green" data-action="kid-mode">${ICONS.expand}${esc(t('kidMode'))}</button></div>
-            <div id="coloring-tools"${coloring ? '' : ' hidden'}>
+              ${printTipMarkup()}
+              <div class="format-links">
+                <span>${esc(t('otherFormats'))}:</span>
+                <button type="button" class="btn btn-link" data-action="png">${ICONS.image}${esc(t('savePicture'))}</button>
+                <button type="button" class="btn btn-link" data-action="svg">${ICONS.download}SVG</button>
+              </div>
+              ${isMine ? `<div class="row"><button type="button" class="btn btn-ghost" data-action="delete-mine">${ICONS.trash}${esc(t('deletePage'))}</button></div>` : ''}
+            </div>
+            <div class="tabpanel" role="tabpanel" id="tabpanel-color" aria-labelledby="tab-color" data-panel="color" hidden>
+              <div class="row"><button type="button" class="btn btn-green btn-big" data-action="kid-mode">${ICONS.expand}${esc(t('kidMode'))}</button></div>
               <p class="hint">${esc(t('colorHint'))}</p>
               <div class="palette" role="group" aria-label="${esc(t('colorOnScreen'))}">${paletteMarkup(PALETTE)}</div>
-              <div class="row">
+              <div class="row color-steps">
                 <button type="button" class="btn btn-ghost" data-action="undo">${ICONS.undo}${esc(t('undo'))}</button>
                 <button type="button" class="btn btn-ghost" data-action="redo">${ICONS.redo}${esc(t('redo'))}</button>
-              </div>
-              <div class="row">
                 <button type="button" class="btn btn-ghost" data-action="clear">${ICONS.trash}${esc(t('clearColors'))}</button>
               </div>
             </div>
+            <div class="tabpanel" role="tabpanel" id="tabpanel-custom" aria-labelledby="tab-custom" data-panel="custom" hidden>
+              ${optionsMarkup(['title', 'name', 'label', 'praise', 'frame', 'paper'], [page])}
+              <div class="opt"><button type="button" class="btn btn-ghost" data-action="reset">${esc(t('resetOptions'))}</button></div>
+            </div>
           </div>
-          <details class="box more-options" id="more-options"${narrow ? '' : ' open'}>
-            <summary><span class="summary-title">${esc(t(narrow ? 'moreOptions' : 'pageOptions'))}</span></summary>
-            ${optionsMarkup(['title', 'name', 'label', 'praise', 'frame', 'paper'], [page])}
-            <div class="opt"><button type="button" class="btn btn-ghost" data-action="reset">${esc(t('resetOptions'))}</button></div>
-          </details>
         </aside>
       </div>`;
     placeEditorParts();
@@ -2515,23 +2589,40 @@
     };
     drawNow();
 
-    const coloringToggle = document.getElementById('coloring-toggle');
-    const showColoring = on => {
-      setColoring(on);
-      coloringToggle.checked = on;
-      document.getElementById('coloring-tools').hidden = !on;
-      sheet.classList.toggle('coloring', on);
+    // The panel's tabs (print, color, customize); tapping the sheet colors only while the color tab is
+    // open. The open tab lasts for this visit.
+    const tabButtons = [...app.querySelectorAll('.tabs [role="tab"]')];
+    const selectTab = (tab, focus = false) => {
+      for (const button of tabButtons) {
+        const selected = button.dataset.tab === tab;
+        button.setAttribute('aria-selected', String(selected));
+        button.tabIndex = selected ? 0 : -1;
+        if (selected && focus) button.focus();
+      }
+      app.querySelectorAll('.tabpanel').forEach(panel => { panel.hidden = panel.dataset.panel !== tab; });
+      session.set('panelTab', tab);
+      setColoring(tab === 'color');
+      sheet.classList.toggle('coloring', tab === 'color');
     };
-    // A tap on the sheet while coloring is off turns coloring on and says how to use it.
+    tabButtons.forEach((button, i) => {
+      button.addEventListener('click', () => selectTab(button.dataset.tab));
+      button.addEventListener('keydown', event => {
+        const moves = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabButtons.length - 1 };
+        if (!(event.key in moves)) return;
+        event.preventDefault();
+        selectTab(tabButtons[(moves[event.key] + tabButtons.length) % tabButtons.length].dataset.tab, true);
+      });
+    });
+    selectTab(coloring ? 'color' : session.get('panelTab', 'print') === 'custom' ? 'custom' : 'print');
+    // A tap on the sheet outside the color tab opens it and says how to color.
     sheet.addEventListener('click', event => {
       if (coloring) {
         colorAt(event, painter, editorSteps);
         return;
       }
-      showColoring(true);
+      selectTab('color');
       toast(t('coloringOn'));
     });
-    coloringToggle.addEventListener('change', () => showColoring(coloringToggle.checked));
     bindPalette(app.querySelector('.palette'));
 
     // A card above the sheet after kid mode: the colors are saved, with print and download shortcuts.
@@ -2552,7 +2643,7 @@
       panel.querySelectorAll('[data-done]').forEach(button => button.addEventListener('click', () => {
         if (button.dataset.done === 'close') {
           panel.remove();
-          app.querySelector('[data-action="kid-mode"]').focus();
+          app.querySelector('#tab-color').focus();
         } else {
           actions[button.dataset.done]();
         }
@@ -3564,7 +3655,7 @@
   }));
 
   document.addEventListener('keydown', event => {
-    if (event.target.closest('input, textarea') || document.body.classList.contains('kid-open')) return;
+    if (event.target.closest('input, textarea, [role="tablist"]') || document.body.classList.contains('kid-open')) return;
     const hash = location.hash;
     if (!hash.startsWith('#/p/')) return;
     if (event.key === 'ArrowLeft') app.querySelector('.editor-head a[href^="#/p/"]')?.click();

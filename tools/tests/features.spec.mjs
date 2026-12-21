@@ -80,7 +80,7 @@ test.describe('coloring', () => {
   test('redo brings back an undone fill', async ({ page }) => {
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
-    await page.locator('#coloring-toggle').check();
+    await page.locator('#tab-color').click();
     await page.locator('[data-color="#2fbf71"]').click();
     const point = await areaTarget(page, DRAWING);
     await page.mouse.click(point.x, point.y);
@@ -97,6 +97,7 @@ test.describe('coloring', () => {
     await seed(page, { lang: 'vi', kidTip: true });
     await page.goto('./#/p/farm-animals/cow');
     await expect(sheet(page)).toBeVisible();
+    await page.locator('#tab-color').click();
     await page.locator('[data-action="kid-mode"]').click();
     const overlay = page.locator('.kid-mode');
     await expect(overlay).toBeVisible();
@@ -117,9 +118,10 @@ test.describe('coloring', () => {
     await seed(page, { lang: 'vi', kidTip: true });
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
+    await page.locator('#tab-color').click();
     await page.locator('[data-action="kid-mode"]').click();
     const swatches = page.locator('.kid-palette .swatch');
-    await expect(swatches).toHaveCount(12);
+    await expect(swatches).toHaveCount(24);
     for (const swatch of await swatches.all()) await expect(swatch).toBeInViewport({ ratio: 0.95 });
     await expect(page.locator('.kid-palette .eraser')).toHaveAttribute('aria-label', 'Tẩy');
     await expect(page.locator('.kid-palette [data-color="#ff4d4d"]')).toHaveAttribute('aria-label', 'Đỏ');
@@ -130,6 +132,7 @@ test.describe('coloring', () => {
     await seed(page, { lang: 'vi', kidTip: true });
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
+    await page.locator('#tab-color').click();
     await page.locator('[data-action="kid-mode"]').click();
     const exit = page.locator('.kid-exit');
     const exitBox = await exit.boundingBox();
@@ -167,6 +170,7 @@ test.describe('coloring', () => {
     await page.goto('./#/c/pets');
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
+    await page.locator('#tab-color').click();
     await page.locator('[data-action="kid-mode"]').click();
     await expect(page.locator('.kid-mode')).toBeVisible();
     await page.evaluate(() => history.back());
@@ -190,6 +194,7 @@ test.describe('coloring', () => {
     await seed(page, { lang: 'vi', kidTip: true });
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
+    await page.locator('#tab-color').click();
     await page.locator('[data-action="kid-mode"]').click();
     await leaveKidMode(page);
     const done = page.locator('.kid-done');
@@ -210,6 +215,7 @@ test.describe('coloring', () => {
     await seed(page, { lang: 'en' });
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
+    await page.locator('#tab-color').click();
     await page.locator('[data-action="kid-mode"]').click();
     const tip = page.locator('.kid-tip');
     await expect(tip).toContainText('Guided Access');
@@ -219,6 +225,7 @@ test.describe('coloring', () => {
     await leaveKidMode(page);
     await page.reload();
     await expect(sheet(page)).toBeVisible();
+    await page.locator('#tab-color').click();
     await page.locator('[data-action="kid-mode"]').click();
     await expect(page.locator('.kid-mode')).toBeVisible();
     await expect(tip).toHaveCount(0);

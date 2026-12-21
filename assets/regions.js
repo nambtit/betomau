@@ -1,11 +1,12 @@
 // Finds the areas a child can color in a drawing, following what the eye sees:
 // - every white space enclosed by dark lines is an area, whichever SVG shapes drew those lines, so a line
 //   drawn across an object (pumpkin ribs) splits it into separately colored parts;
-// - the pieces of one object that another object hides parts of (a fence picket behind the rails) form
-//   one area and fill together;
+// - every enclosed space fills on its own, like a paint bucket, so what a child taps is exactly what
+//   fills; pieces of one object separated by another object (a fence picket behind the rails) are
+//   separate areas;
 // - the open background around the drawing (white space reaching the drawing's edge) is not an area.
-// Lines come from a normal rendering; which object owns each pixel comes from a second rendering with
-// every shape filled in its own flat color and no strokes.
+// Lines come from a normal rendering; whether a space belongs to a drawn shape or to the background comes
+// from a second rendering with every shape filled in its own flat color and no strokes.
 // Defines window.BCB_REGIONS = { mapDrawing(inner) -> Promise<AreaMap> }.
 (() => {
   'use strict';
@@ -78,31 +79,6 @@
     return owners;
   }
 
-  // Labels every 4-connected group of pixels with the same owner, so one object hidden in places by
-  // another object falls into several pieces. Returns a piece number per pixel.
-  function labelPieces(owners) {
-    const pieces = new Int32Array(SIZE * SIZE);
-    const stack = new Int32Array(SIZE * SIZE);
-    let count = 0;
-    for (let start = 0; start < pieces.length; start++) {
-      if (pieces[start]) continue;
-      const owner = owners[start];
-      const piece = ++count;
-      let top = 0;
-      stack[top++] = start;
-      pieces[start] = piece;
-      while (top) {
-        const index = stack[--top];
-        const x = index % SIZE;
-        if (x > 0 && !pieces[index - 1] && owners[index - 1] === owner) { pieces[index - 1] = piece; stack[top++] = index - 1; }
-        if (x < SIZE - 1 && !pieces[index + 1] && owners[index + 1] === owner) { pieces[index + 1] = piece; stack[top++] = index + 1; }
-        if (index >= SIZE && !pieces[index - SIZE] && owners[index - SIZE] === owner) { pieces[index - SIZE] = piece; stack[top++] = index - SIZE; }
-        if (index < SIZE * (SIZE - 1) && !pieces[index + SIZE] && owners[index + SIZE] === owner) { pieces[index + SIZE] = piece; stack[top++] = index + SIZE; }
-      }
-    }
-    return pieces;
-  }
-
   // The most common value of `values` over each region's pixels (index 0 unused).
   function majorityPerRegion(labels, values, regionCount) {
     const counts = Array.from({ length: regionCount }, () => new Map());
@@ -125,30 +101,14 @@
     });
   }
 
-  // Groups regions into areas. Regions with no owner touching the drawing's edge are open background and
-  // belong to no area (group 0). An object's pieces that each hold a single region form one area; every
-  // other region is an area on its own. Returns the area key (lowest region id in the area) per region.
-  function groupRegions(regions, regionOwners, regionPieces) {
+  // Areas per region: a region with no owner that reaches the drawing's edge is open background and has
+  // no area (0); every other region is an area of its own, keyed by its region id.
+  function groupRegions(regions, regionOwners) {
     const groups = new Int32Array(regions.length);
-    const regionsPerPiece = new Map();
-    for (let id = 1; id < regions.length; id++) {
-      regionsPerPiece.set(regionPieces[id], (regionsPerPiece.get(regionPieces[id]) ?? 0) + 1);
-    }
-    const keyPerOwner = new Map();
     for (let id = 1; id < regions.length; id++) {
       const region = regions[id];
-      const owner = regionOwners[id];
-      if (!owner) {
-        const open = region.minX === 0 || region.minY === 0 || region.maxX === SIZE - 1 || region.maxY === SIZE - 1;
-        groups[id] = open ? 0 : id;
-        continue;
-      }
-      if (regionsPerPiece.get(regionPieces[id]) === 1) {
-        if (!keyPerOwner.has(owner)) keyPerOwner.set(owner, id);
-        groups[id] = keyPerOwner.get(owner);
-      } else {
-        groups[id] = id;
-      }
+      const open = region.minX === 0 || region.minY === 0 || region.maxX === SIZE - 1 || region.maxY === SIZE - 1;
+      groups[id] = !regionOwners[id] && open ? 0 : id;
     }
     return groups;
   }
@@ -347,8 +307,7 @@
     const { labels, regions } = labelRegions(pixels);
     const owners = readOwners(ownerPixels);
     const regionOwners = majorityPerRegion(labels, owners, regions.length);
-    const regionPieces = majorityPerRegion(labels, labelPieces(owners), regions.length);
-    const groups = groupRegions(regions, regionOwners, regionPieces);
+    const groups = groupRegions(regions, regionOwners);
     const members = new Map();
     for (let id = 1; id < regions.length; id++) {
       if (!groups[id]) continue;

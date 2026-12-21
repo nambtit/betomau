@@ -42,7 +42,9 @@ The website lets a child tap an area on screen to fill it with color. Areas are 
 white space enclosed by dark lines, whichever SVG shapes those lines belong to (`assets/regions.js` finds
 them on a rendering of the page). A decorative line that runs from outline to outline (pumpkin ribs, a
 belt) therefore splits a shape into separately colored areas; a line that ends inside a shape (a smile, a
-fur mark) is only decoration. `tools/tests/regions.spec.mjs` checks on every page that each area fills on
+fur mark) is only decoration. Every enclosed space fills on its own, like a paint bucket, with no exceptions:
+an object drawn in front of another (rails across a picket) also splits it into separately colored pieces.
+Draw with that in mind: if a part should be colored in one go, keep it one closed space. `tools/tests/regions.spec.mjs` checks on every page that each area fills on
 its own and that the lines stay visible. For printing and the drawing to look right:
 
 - Every area a child would color must be its own **closed** shape (`circle`, `ellipse`, `rect`, `polygon`,

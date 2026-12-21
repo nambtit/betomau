@@ -75,7 +75,7 @@ Nothing is ever sent anywhere. The site keeps a few things in the browser, every
 | Preferences | localStorage | `bcb:lang` (site language), `bcb:settings` (paper size, picture-name style, language and uppercase, border, header / name line / footer / stars toggles, pictures per sheet and A5 halves, cover page), `bcb:kidTip` (kid-mode tip read) | Across visits; reset on the Settings page |
 | Personal data | localStorage | `bcb:personal` (child's name, custom title, praise text and cover title), `bcb:printList` and `bcb:printBooklets` (print list and the themed books added to it), `bcb:myPages` (pages made from photos, at most 30) | Until cleared; each is listed on the Settings page |
 | Colors per drawing | localStorage | `bcb:fills:<topic>/<slug>` = `{ t: last change, f: [tap points with colors] }` | The 60 most recently colored drawings; the least recently changed are dropped first |
-| This visit only | sessionStorage | search text, age filter, coloring on/off, chosen color, last random page | Until the tab closes |
+| This visit only | sessionStorage | search text, age filter, coloring on/off, open editor tab, chosen color, last random page | Until the tab closes |
 | Offline copy | Cache Storage | one `be-to-mau-<version>` cache with every file of the site (service worker `sw.js`) | Until a new version replaces it, or deleted on the Settings page |
 
 At start the site removes what does not fit this policy: keys of earlier versions (`bcb:colors:*`), keys
@@ -116,7 +116,7 @@ Firefox and WebKit (Safari), on desktop and on Pixel 7 / iPhone 14 screens. They
 - area coloring rules on every page: each area enclosed by lines fills on its own, nothing leaks into a
   neighbouring area, and the lines stay visible;
 - the page editor: options, child name, lettering (two-line names, thin bubble outlines, single-stroke
-  tracing letters with a solid fallback), drawings sized to their ink, the brand line, the phone layout
+  tracing letters with a solid fallback), drawings sized to their ink, the phone layout
   (name under the sheet, bottom action bar, folded options) and the tablet side-by-side layout, print tips
   by device (iPhone / iPad, desktop Safari, others), tracing titles,
   navigation, tap-to-color with undo/redo and saved colors, undoable clearing, drawing load errors, kid mode

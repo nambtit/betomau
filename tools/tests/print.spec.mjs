@@ -326,9 +326,9 @@ test.describe('printing and downloads', () => {
     const sheet = frame.locator('.sheet').nth(1);
     await expect(sheet.locator('[data-colorable="drawing"]')).toHaveCount(2);
     await expect(sheet.locator('path[data-cut]')).toHaveCount(1);
-    // Two name lines (name and date dots), one per half, and a brand line under each half.
+    // Two name lines (name and date dots), one per half, and no brand line.
     await expect(sheet.locator('path[stroke-dasharray="0.1 22"]')).toHaveCount(4);
-    await expect(sheet.locator('path[data-brand]')).toHaveCount(2);
+    await expect(sheet.locator('path[data-brand]')).toHaveCount(0);
     // A wide drawing in a landscape half is much wider than the half's free height (about 850 units).
     const last = frame.locator('.sheet').nth(3);
     const width = Number(await last.locator('[data-colorable="drawing"] > svg').first().getAttribute('width'));
@@ -362,6 +362,6 @@ test.describe('printing and downloads', () => {
     expect(Number(await drawing.getAttribute('height'))).toBeGreaterThan(1200);
     await expect(cover.locator('[data-colorable="ribbon"]')).toHaveCount(1);
     await expect(cover.locator('[data-colorable="label0"]')).toHaveCount(1);
-    await expect(cover.locator('path[data-brand]')).toHaveCount(1);
+    await expect(cover.locator('path[data-brand]')).toHaveCount(0);
   });
 });

@@ -90,11 +90,14 @@ async function openDetails(page, selector) {
   if (!(await details.evaluate(element => element.open))) await details.locator('> summary').click();
 }
 
-// Opens the editor's page options (closed by default on phones).
-export const openOptions = page => openDetails(page, '#more-options');
+// Opens the given tab of the page editor's panel ('print', 'color' or 'custom').
+export const openTab = (page, tab) => page.locator(`#tab-${tab}`).click();
 
-// Opens the editor's "Other formats" section with the PNG and SVG downloads.
-export const openOtherFormats = page => openDetails(page, '.other-formats');
+// Opens the editor's page options (the "Customize" tab).
+export const openOptions = page => openTab(page, 'custom');
+
+// Opens the editor's print tab, which holds the PNG and SVG downloads.
+export const openOtherFormats = page => openTab(page, 'print');
 
 // Opens the print list's page options.
 export const openPrintOptions = page => openDetails(page, '#print-options');

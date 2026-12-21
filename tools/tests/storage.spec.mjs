@@ -32,7 +32,7 @@ test.describe('storage policy', () => {
     const before = Date.now();
     await page.goto('./#/p/pets/kitten');
     await expect(page.locator('#sheet > svg')).toBeVisible();
-    await page.locator('#coloring-toggle').check();
+    await page.locator('#tab-color').click();
     const point = await areaTarget(page, DRAWING);
     await page.mouse.click(point.x, point.y);
     await expect(page.locator('#sheet [data-fill-layer] path')).toHaveCount(1);
@@ -101,12 +101,12 @@ test.describe('storage policy', () => {
     await expect(page.locator('[data-level="1"]')).toHaveAttribute('aria-pressed', 'true');
     await page.goto('./#/p/pets/kitten');
     await expect(page.locator('#sheet > svg')).toBeVisible();
-    await page.locator('#coloring-toggle').check();
+    await page.locator('#tab-color').click();
     await page.locator('[data-color="#8e5cf7"]').click();
 
     await page.reload();
     await expect(page.locator('#sheet > svg')).toBeVisible();
-    await expect(page.locator('#coloring-toggle')).toBeChecked();
+    await expect(page.locator('#tab-color')).toHaveAttribute('aria-selected', 'true');
     await expect(page.locator('[data-color="#8e5cf7"]')).toHaveAttribute('aria-pressed', 'true');
     await page.goto('./');
     await expect(page.locator('#search')).toHaveValue('meo');
@@ -121,7 +121,7 @@ test.describe('storage policy', () => {
     await expect(tab.locator('[data-level="0"]')).toHaveAttribute('aria-pressed', 'true');
     await tab.goto('./#/p/pets/kitten');
     await expect(tab.locator('#sheet > svg')).toBeVisible();
-    await expect(tab.locator('#coloring-toggle')).not.toBeChecked();
+    await expect(tab.locator('#tab-color')).toHaveAttribute('aria-selected', 'false');
     await tab.close();
   });
 });

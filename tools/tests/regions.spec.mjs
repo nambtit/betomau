@@ -1,7 +1,7 @@
 // Area coloring rules, checked on the drawings themselves rather than on fixed images:
-// 1. Filling an area colors every piece of it and nothing inside any other area: a line drawn across an
-//    object (pumpkin ribs) separates what gets colored, while the pieces of an object partly hidden by
-//    another object (a fence picket behind the rails) color together.
+// 1. Every enclosed space is its own area, like a paint bucket: filling it colors that space and nothing
+//    inside any other area. A line drawn across an object (pumpkin ribs) and an object in front of another
+//    (fence rails across a picket) both separate what gets colored.
 // 2. The open background around a drawing is never colored.
 // 3. Coloring every area keeps the drawing's lines visible.
 // 4. A page has no more colorable areas than its age level allows (level 1: 8, level 2: 20, level 3: 35;
@@ -82,6 +82,7 @@ async function checkDrawings(drawings) {
     const linesAfter = darkCount(colored);
     if (linesAfter < linesBefore * 0.6) problems.push(`${id}: only ${linesAfter} of ${linesBefore} line pixels remain visible`);
     if (!areas.length) problems.push(`${id}: no colorable area found`);
+    if (areas.some(area => area.pieces.length > 1)) problems.push(`${id}: an area fills several separate pieces at once`);
   }
   return problems;
 }
@@ -104,7 +105,7 @@ test.describe('area coloring in the editor', () => {
   test('a pumpkin rib line splits the pumpkin into separately colored segments', async ({ page }) => {
     await page.goto('./#/p/farm-animals/scarecrow');
     await expect(page.locator('#sheet > svg')).toBeVisible();
-    await page.locator('#coloring-toggle').check();
+    await page.locator('#tab-color').click();
     await page.locator('[data-color="#ff9f1c"]').click();
     // The left pumpkin is an ellipse centered at (140, 680), 160 units wide, with rib lines near x = 100,
     // 140 and 180; (160, 680) lies in the segment right of the middle rib.
@@ -121,24 +122,27 @@ test.describe('area coloring in the editor', () => {
     await expect(fills).toHaveCount(2);
   });
 
-  test('a fence picket behind the rails colors as one board', async ({ page }) => {
+  test('each piece of a fence picket between the rails colors on its own', async ({ page }) => {
     await page.goto('./#/p/farm-animals/fence-and-chick');
     await expect(page.locator('#sheet > svg')).toBeVisible();
-    await page.locator('#coloring-toggle').check();
-    // Picket 1 spans x 60-120, y 360-700; the rails cover y 450-504 and 590-644.
+    await page.locator('#tab-color').click();
+    // Picket 1 spans x 60-120, y 360-700; the rails cover y 450-504 and 590-644, so the picket shows as
+    // three pieces: the top (y < 450), the middle and the bottom (y > 644). Tapping the top fills only it.
     const pickTop = await drawingPoint(page, DRAWING, 90, 420);
     await page.mouse.click(pickTop.x, pickTop.y);
     const fills = page.locator('#sheet [data-fill-layer] path');
     await expect(fills).toHaveCount(1);
-    const box = await fills.first().evaluate(path => { const { y, height, width } = path.getBBox(); return { y, height, width }; });
-    expect(box.height).toBeGreaterThan(300);
-    expect(box.width).toBeLessThan(80);
+    const box = await fills.first().evaluate(path => { const { y, height } = path.getBBox(); return { y, height }; });
+    expect(box.y + box.height).toBeLessThan(460);
+    const pickMiddle = await drawingPoint(page, DRAWING, 90, 547);
+    await page.mouse.click(pickMiddle.x, pickMiddle.y);
+    await expect(fills).toHaveCount(2);
   });
 
   test('the open background is not colored, an enclosed gap is', async ({ page }) => {
     await page.goto('./#/p/farm-animals/fence-and-chick');
     await expect(page.locator('#sheet > svg')).toBeVisible();
-    await page.locator('#coloring-toggle').check();
+    await page.locator('#tab-color').click();
     const fills = page.locator('#sheet [data-fill-layer] path');
     const sky = await drawingPoint(page, DRAWING, 170, 250);
     await page.mouse.click(sky.x, sky.y);
@@ -150,10 +154,24 @@ test.describe('area coloring in the editor', () => {
     await expect(fills).toHaveCount(1);
   });
 
+  test('one of three diamonds drawn in a single path colors on its own', async ({ page }) => {
+    await page.goto('./#/p/fantasy/magic-lamp');
+    await expect(page.locator('#sheet > svg')).toBeVisible();
+    await page.locator('#tab-color').click();
+    // The lamp body carries three diamonds centred at (300, 535), (400, 550) and (500, 535), all in one <path>.
+    const middle = await drawingPoint(page, DRAWING, 400, 550);
+    await page.mouse.click(middle.x, middle.y);
+    const fills = page.locator('#sheet [data-fill-layer] path');
+    await expect(fills).toHaveCount(1);
+    const box = await fills.first().evaluate(path => { const { x, width } = path.getBBox(); return { x, width }; });
+    expect(box.width).toBeLessThan(70);
+    expect(box.x).toBeGreaterThan(360);
+  });
+
   test('a tap right on a line colors the area next to it', async ({ page }) => {
     await page.goto('./#/p/farm-animals/scarecrow');
     await expect(page.locator('#sheet > svg')).toBeVisible();
-    await page.locator('#coloring-toggle').check();
+    await page.locator('#tab-color').click();
     const onRib = await drawingPoint(page, DRAWING, 140, 690);
     await page.mouse.click(onRib.x, onRib.y);
     await expect(page.locator('#sheet [data-fill-layer] path')).toHaveCount(1);

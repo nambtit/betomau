@@ -56,17 +56,18 @@ test.describe('accessibility', () => {
     await page.goto('./#/p/pets/kitten');
     await expect(page.locator('#sheet > svg')).toBeVisible();
     test.skip(browserName === 'webkit', 'WebKit only shows keyboard focus on controls reached with the Tab key');
-    await page.locator('.other-formats > summary').focus();
-    await page.keyboard.press('Tab');
-    await expect(page.locator('#coloring-toggle')).toBeFocused();
-    await expect.poll(() => page.locator('#coloring-toggle + span').evaluate(el => getComputedStyle(el).outlineStyle)).toBe('solid');
+    await page.locator('#tab-print').focus();
+    await page.keyboard.press('ArrowRight');
+    await expect(page.locator('#tab-color')).toBeFocused();
+    await expect(page.locator('#tab-color')).toHaveAttribute('aria-selected', 'true');
+    await expect.poll(() => page.locator('#tab-color').evaluate(el => getComputedStyle(el).outlineStyle)).toBe('solid');
   });
 
   test('colors and the eraser are named in the site language', async ({ page }) => {
     await seed(page, { lang: 'vi' });
     await page.goto('./#/p/pets/kitten');
     await expect(page.locator('#sheet > svg')).toBeVisible();
-    await page.locator('#coloring-toggle').check();
+    await page.locator('#tab-color').click();
     await expect(page.getByRole('button', { name: 'Đỏ', exact: true })).toHaveAttribute('data-color', '#ff4d4d');
     await expect(page.getByRole('button', { name: 'Tẩy', exact: true })).toHaveAttribute('data-color', '#ffffff');
     await page.locator('[data-lang="en"]').click();
@@ -97,8 +98,11 @@ test.describe('accessibility', () => {
     await checkSizes(['[data-booklet-add]', '[data-booklet-pdf]', '.beta-link', '.footer-links a']);
     await page.goto('./#/p/pets/kitten');
     await expect(page.locator('#sheet > svg')).toBeVisible();
+    await checkSizes(['.tabs [role="tab"]', '.action-bar .btn', '.format-links .btn-link']);
     await openOptions(page);
-    await checkSizes(['.seg button', '.switch-row', '.check', '.action-bar .btn', 'details > summary']);
+    await checkSizes(['.seg button', '.switch-row', '.check']);
+    await page.locator('#tab-color').click();
+    await checkSizes(['.palette .swatch', '.color-steps .btn']);
     await page.goto('./#/print');
     await checkSizes(['#per-sheet button', '.print-item button', '.drag-handle', '#print-options > summary']);
     await page.goto('./#/b/tet');

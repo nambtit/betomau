@@ -29,7 +29,7 @@ test.describe('visual regression', () => {
         `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="120" height="120">${drawings[`${p.c}/${p.s}`]}</svg>`);
       await page.setViewportSize({ width: 1340, height: 400 });
       await page.setContent(`<body style="margin:0;background:#fff;display:flex;flex-wrap:wrap;gap:12px;padding:12px">${tiles.join('')}</body>`);
-      await expect(page).toHaveScreenshot(`${category.id}.png`, { fullPage: true, maxDiffPixelRatio: 0.001 });
+      await expect(page).toHaveScreenshot(`${category.id}.png`, { fullPage: true, maxDiffPixels: 30 });
     });
   }
 
@@ -47,7 +47,7 @@ test.describe('visual regression', () => {
       await page.addStyleTag({ content: '.topbar, .toast { display: none !important; }' });
       const sheet = page.locator('#sheet > svg');
       await expect(sheet).toBeVisible();
-      await expect(sheet).toHaveScreenshot(`sheet-${id.replace('/', '-')}.png`, { maxDiffPixelRatio: 0.001 });
+      await expect(sheet).toHaveScreenshot(`sheet-${id.replace('/', '-')}.png`, { maxDiffPixels: 30 });
     });
   }
 });

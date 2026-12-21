@@ -318,10 +318,30 @@ details > summary { display: flex; align-items: center; gap: 8px; min-height: 44
 details > summary::-webkit-details-marker { display: none; }
 details > summary::before { content: ""; width: 8px; height: 8px; flex: none; margin: 0 4px 0 2px; border-right: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor; transform: rotate(-45deg); transition: transform 0.15s ease; }
 details[open] > summary::before { transform: rotate(45deg); }
-.other-formats { margin-top: 8px; }
-.other-formats .row { margin-top: 4px; }
-.more-options > summary { font-size: 16px; }
-.more-options[open] > summary { margin-bottom: 6px; }
+/* Editor panel: three tabs (print, color, customize) over one box. */
+.panel-box { padding-top: 10px; container-type: inline-size; }
+.tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; margin-bottom: 14px; border-radius: 999px; background: #f6ede2; }
+.tabs [role="tab"] {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-width: 0; min-height: 44px; padding: 6px 4px; border: 0; border-radius: 999px; background: none;
+  color: var(--muted); font-weight: 700; font-size: 15px; white-space: nowrap; cursor: pointer;
+}
+@container (max-width: 340px) { .tabs [role="tab"] svg { display: none; } }
+.tabs [role="tab"] svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.tabs [role="tab"][aria-selected="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgba(80, 50, 20, 0.15); }
+.tabpanel[hidden] { display: none; }
+.tabpanel > * + * { margin-top: 10px; }
+.action-bar { grid-template-columns: 1fr 1fr; }
+.action-bar > :first-child { grid-column: 1 / -1; }
+.action-bar > * { min-width: 0; }
+.tabpanel .action-bar > :not(:first-child) .label-long { display: none; }
+.tabpanel .action-bar > :not(:first-child) .label-short { display: inline; }
+.format-links { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font-size: 14px; color: var(--muted); }
+.btn-link { min-height: 44px; padding: 6px 8px; border: 0; background: none; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.btn-link:hover { background: #fff1e4; }
+.btn-link svg { width: 18px; height: 18px; }
+.color-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.color-steps .btn { padding: 6px 8px; font-size: 14px; }
 .print-options > summary { font-size: 15px; }
 
 .editor-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
@@ -345,7 +365,7 @@ details[open] > summary::before { transform: rotate(45deg); }
 .sheet.coloring { cursor: crosshair; }
 .sheet.coloring [data-colorable] * { cursor: pointer; }
 
-.panel { display: flex; flex-direction: column; gap: 14px; position: sticky; top: 84px; }
+.panel { display: flex; flex-direction: column; gap: 14px; position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; overscroll-behavior: contain; padding-bottom: 4px; }
 .box { padding: 16px; border: 2px solid var(--line); border-radius: var(--radius); background: #fff; }
 .box h3 { margin: 0 0 10px; font-size: 16px; display: flex; align-items: center; justify-content: space-between; }
 .box .row { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -689,7 +709,7 @@ details[open] > summary::before { transform: rotate(45deg); }
    to the bottom of the screen; topic chips become one scrolling row. */
 @media (max-width: 699px) {
   .editor { grid-template-columns: 1fr; }
-  .panel { position: static; }
+  .panel { position: static; max-height: none; overflow: visible; }
   .action-bar {
     position: fixed;
     left: 0;
@@ -703,6 +723,7 @@ details[open] > summary::before { transform: rotate(45deg); }
     border-top: 2px solid var(--line);
     box-shadow: 0 -4px 16px rgba(80, 50, 20, 0.08);
   }
+  .action-bar > :first-child { grid-column: auto; }
   .action-bar .btn, .action-bar .btn-big { min-height: 50px; padding: 6px 8px; font-size: 16px; gap: 6px; }
   .action-bar .label-long { display: none; }
   .action-bar .label-short { display: inline; }
