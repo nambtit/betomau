@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test';
-import { test, expect, seed, boxOf, areaTarget, openOptions } from './helpers.ts';
+import { test, expect, seed, boxOf, areaTarget, openOptions, expectPanelFitsScreen } from './helpers.ts';
 
 const DRAWING = '#sheet [data-colorable="drawing"] > svg';
 
@@ -501,5 +501,17 @@ test.describe('editor panel tabs', () => {
     await expect(page.locator('#tab-print')).toHaveAttribute('aria-selected', 'true');
     // The editor's own arrow-key shortcut (previous / next picture) must not fire from the tab bar.
     await expect(page).toHaveURL(/#\/p\/pets\/kitten$/);
+  });
+});
+
+test.describe('editor panel on the screen', () => {
+  test('on a 1280 x 720 laptop every tab of the panel fits the screen and scrolls inside', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 720 });
+    await page.goto('./#/p/farm-animals/cow');
+    await expect(sheet(page)).toBeVisible();
+    for (const tab of ['color', 'print', 'custom'] as const) {
+      await page.locator(`#tab-${tab}`).click();
+      await expectPanelFitsScreen(page, tab);
+    }
   });
 });

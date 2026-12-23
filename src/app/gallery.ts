@@ -1,5 +1,6 @@
 // ---------- views ----------
 // The home page and topic pages: search, age filter, topics, themed books and page cards.
+import { modelEntries, modelThumbUrl } from '../three-d/catalog.ts';
 import type { Booklet, Category } from '../types/catalog.ts';
 import { bindBookletButtons, bookletCardMarkup } from './booklets.ts';
 import { bindAddButtons, cardMarkup } from './cards.ts';
@@ -159,7 +160,11 @@ export function renderHome(categoryId: string | null | undefined, focusTarget?: 
         <div class="chips" role="group" aria-label="${esc(t('allAges'))}">${levels}</div>
       </div>
       ${collections.length ? `<section class="matches" aria-labelledby="matches-title"><h2 id="matches-title" class="sub-title">${esc(t('matches'))}</h2><div class="match-cards">${collections.map(collectionCardMarkup).join('')}</div></section>` : ''}
-      ${!category && !searching ? `<div class="section-head"><h2>${esc(t('topics'))}</h2><a class="beta-link" href="#/photo">${ICONS.camera}${esc(t('makeFromPhoto'))} <span class="beta">${esc(t('beta'))}</span></a></div><div class="categories">${categoryCards}</div>` : ''}
+      ${!category && !searching ? `<div class="section-head"><h2>${esc(t('topics'))}</h2><a class="beta-link" href="#/photo">${ICONS.camera}${esc(t('makeFromPhoto'))} <span class="beta">${esc(t('beta'))}</span></a></div><div class="categories">${categoryCards}</div>
+      <a class="three-d-card" href="#/3d">
+        <span class="three-d-previews">${modelEntries.map(modelEntry => `<img src="${esc(modelThumbUrl(modelEntry.id))}" alt="" width="360" height="360" loading="lazy">`).join('')}</span>
+        <span class="three-d-text"><strong>${ICONS.cube}${esc(t('threeD'))}</strong><small>${esc(t('threeDCard'))}</small></span>
+      </a>` : ''}
       ${!category && !searching && booklets.length ? `<div class="section-head" id="booklets"><h2>${esc(t('booklets'))}</h2></div><div class="booklets">${booklets.map(bookletCardMarkup).join('')}</div>` : ''}
       ${!category || searching ? `<div class="section-head" id="results">
         <h2>${esc(searching ? t('results') : t('allPages'))} <small style="font-size:16px;color:var(--muted)">${esc(t('pagesCount', { n: list.length }))}</small></h2>

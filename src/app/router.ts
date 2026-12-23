@@ -1,6 +1,6 @@
 // ---------- routing ----------
 // Shows the view of the location hash: #/, #/c/<topic>, #/p/<topic>/<slug>, #/b/<booklet>, #/booklets,
-// #/print, #/photo, #/about, #/settings.
+// #/print, #/photo, #/3d, #/3d/<model>, #/about, #/settings.
 import { renderAbout } from './about.ts';
 import { renderBooklet } from './booklets.ts';
 import { find } from './dom.ts';
@@ -10,6 +10,7 @@ import { t } from './i18n.ts';
 import { renderPhoto } from './photo-page.ts';
 import { renderPrintList } from './print-list-view.ts';
 import { renderSettings } from './settings-page.ts';
+import { closeThreeD, renderThreeD } from './three-d-page.ts';
 
 let lastRoute = '';
 export function route(): void {
@@ -19,9 +20,11 @@ export function route(): void {
   if (!(sameGallery && (view === 'c' || !view))) galleryState.limit = PAGE_SIZE;
   const sameView = lastRoute === hash;
   lastRoute = hash;
-  document.body.classList.toggle('editor-open', view === 'p');
+  document.body.classList.toggle('editor-open', view === 'p' || (view === '3d' && Boolean(rest[0])));
   if (view !== 'p') document.title = `${t('brand')} - ${t('tagline')}`;
+  if (view !== '3d') closeThreeD();
   if (view === 'p') renderPage(rest.join('/'));
+  else if (view === '3d') renderThreeD(rest[0]);
   else if (view === 'c') renderHome(rest[0]);
   else if (view === 'b') renderBooklet(rest[0]);
   else if (view === 'print') renderPrintList();

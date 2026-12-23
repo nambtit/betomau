@@ -120,7 +120,7 @@ test.describe('settings and data', () => {
     await seed(page, { lang: 'en', printList: ['pets/kitten'], myPages: MY_PAGES });
     await page.goto('./#/settings');
     const rows = page.locator('.data-table tr');
-    await expect(rows).toHaveCount(7);
+    await expect(rows).toHaveCount(8);
     await expect(rows.filter({ hasText: 'My pictures' }).locator('td')).toHaveText(/^\d+(\.\d)? (B|KB)$/);
     await expect(rows.filter({ hasText: 'My pictures' }).locator('td')).not.toHaveText('0 B');
     await expect(rows.last().locator('td')).not.toHaveText('0 B');

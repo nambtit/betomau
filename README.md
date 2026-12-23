@@ -48,11 +48,20 @@ Every page is a hand-drawn SVG with bold outlines and big areas that a toddler c
 - Color on screen: pick a color and tap an area to fill it, with undo and redo (clearing all colors can be
   undone too). Areas are what the eye sees: a line across a shape (pumpkin ribs) splits it into separately
   colored parts. Colors are kept per page and printed. Kid mode shows just the drawing full screen with 23
-  big colors and an eraser (pinch to zoom). A toddler cannot leave it by accident: the exit control is a
-  small, faint button in the top corner, a tap on it only shows "Grown-ups: hold 2 seconds to exit", and
-  leaving takes a 2 second hold (or Escape) followed by a grown-up check ("tap the number 3" among three
-  numbers); the back gesture is ignored while kid mode is open. Afterwards the colored sheet is shown with
+  big colors, an eraser and zoom buttons (or pinch). A toddler cannot leave it by accident: the exit
+  control is a small, faint button in the top corner, a tap on it only shows "Grown-ups: hold 2 seconds
+  to exit", and leaving takes a 2 second hold (or Escape) followed by a grown-up check ("tap the number
+  3" among three numbers); the back gesture is ignored while kid mode is open. Afterwards the colored sheet is shown with
   Print, PDF and Save image shortcuts.
+- 3D coloring (`#/3d`, a card on the home page): four original models authored in code (cow, cat, house,
+  car, 22-26 areas each). Drag to turn the model, pinch or scroll to zoom, tap a part to fill it with the
+  same palette, undo and redo; a tap never fills when the finger turned or zoomed. Bold outlines follow
+  the parts, with soft cel shading (or flat colors). Eyes have a white eyeball, a dark pupil and a small
+  shine, each colorable. After a few idle seconds the model turns slowly by itself (switchable; never with
+  reduced motion); round buttons, arrow keys and a part list work without a touch screen. Kid mode,
+  read aloud and saved colors work as for drawings. "Print coloring page" prints a line drawing of the
+  current view on an A4 or Letter sheet with the usual page options; it also saves as a 300 dpi PNG, and
+  the colored picture saves as a PNG. Needs WebGL 2; the 3D script (three.js) loads only on a 3D model.
 - Settings & data page (`#/settings`, linked in the footer): review and delete everything the site keeps on
   the device, see the storage used, refresh or delete the offline copy, and export or import a backup file.
 - Site version in the footer ("Phiên bản 202612211418": the publish time as `yyyymmddHHMM`), so visitors
@@ -77,13 +86,15 @@ Nothing is ever sent anywhere. The site keeps a few things in the browser, every
 | Preferences | localStorage | `bcb:lang` (site language), `bcb:settings` (paper size, picture-name style, language and uppercase, border, header / name line / footer / stars toggles, pictures per sheet and A5 halves, cover page), `bcb:kidTip` (kid-mode tip read) | Across visits; reset on the Settings page |
 | Personal data | localStorage | `bcb:personal` (child's name, custom title, praise text and cover title), `bcb:printList` and `bcb:printBooklets` (print list and the themed books added to it), `bcb:myPages` (pages made from photos, at most 30) | Until cleared; each is listed on the Settings page |
 | Colors per drawing | localStorage | `bcb:fills:<topic>/<slug>` = `{ t: last change, f: [tap points with colors] }` | The 60 most recently colored drawings; the least recently changed are dropped first |
-| This visit only | sessionStorage | search text, age filter, coloring on/off, open editor tab, chosen color, last random page | Until the tab closes |
+| Colors per 3D model | localStorage | `bcb:fills3d:<model>` = `{ t: last change, f: { part: color } }` | The 30 most recently colored models; the least recently changed are dropped first |
+| This visit only | sessionStorage | search text, age filter, coloring on/off, open tab of the page editor and of the 3D editor, chosen color, last random page | Until the tab closes |
 | Offline copy | Cache Storage | one `be-to-mau-<version>` cache with every file of the site (service worker `sw.js`) | Until a new version replaces it, or deleted on the Settings page |
 
 At start the site removes what does not fit this policy: keys of earlier versions (`bcb:colors:*`), keys
-holding `null`, colors of pages that no longer exist and any other unknown `bcb:*` key; personal fields
-found in `bcb:settings` move to `bcb:personal`. A backup file (Settings page) holds the preferences,
-personal data, print list and pages made from photos as JSON.
+holding `null`, colors of pages or 3D models that no longer exist and any other unknown `bcb:*` key;
+personal fields found in `bcb:settings` move to `bcb:personal`. A backup file (Settings page) holds the
+preferences, personal data, print list and pages made from photos as JSON (colors of drawings and 3D
+models stay on the device).
 
 ## 100% offline, no server processing
 
@@ -97,8 +108,8 @@ Three ways to use it without internet:
 1. **Open from disk.** Copy the folder (USB stick, shared drive, a downloaded ZIP of the repository) and
    double-click `index.html`. Drawings and the font are shipped as `<script>` files (`data/`,
    `assets/font-data.js`), which browsers allow on `file://`, unlike `fetch`.
-2. **Install as an app.** Visit the hosted site once. A service worker (`sw.js`) saves all ~650 files
-   (about 3 MB), and the site then works with no connection. On phones and tablets use "Add to Home
+2. **Install as an app.** Visit the hosted site once. A service worker (`sw.js`) saves all ~850 files
+   (about 7.5 MB), and the site then works with no connection. On phones and tablets use "Add to Home
    Screen" for an app icon.
 3. **Serve on a local network**, e.g. a classroom: `python3 -m http.server 8000` and open
    `http://<this-computer>:8000` on other devices.
@@ -137,6 +148,10 @@ Firefox and WebKit (Safari), on desktop and on Pixel 7 / iPhone 14 screens. They
   with the redesigned cover, 1/2/A5 halves/4 pictures per sheet, no blank pages; the print list's sheet
   previews, cover title, page options, drag to reorder and undoable clearing;
 - downloads: vector PDF at the exact paper size, PNG, SVG;
+- 3D coloring: the home card and gallery, a tap fills the part under it (eyeball, pupil and shine each on
+  their own), drags and pinches never fill, undo / redo / clear, saved colors, the area budget and part
+  names of every model, kid mode, printing (A4 / Letter sheet and PNG), keyboard and buttons, the idle
+  turn and reduced motion, opening from disk and offline, the 3D colors on the Settings page;
 - photo to coloring page: the subject box (drag, resize, keyboard, 44 px handles), crop and convert, the
   whole photo, keeping the box across detail levels, save to "My pictures", reload, delete;
 - offline use from disk and through the service worker, and the About page;
@@ -150,7 +165,7 @@ Any JavaScript error fails a test.
 ```sh
 npm --prefix tools install             # once
 npm --prefix tools run test:install    # once: downloads Chromium, Firefox and WebKit
-npm --prefix tools test                # starts a local server and runs every test
+npm --prefix tools test                # starts a local server (port 4173, or PORT=...) and runs every test
 npx --prefix tools playwright show-report tools/playwright-report   # after a failure
 ```
 
@@ -177,7 +192,7 @@ answers. All paths are relative, so the site also works under another repository
 
 | Path | What it is |
 |------|------------|
-| `src/` | TypeScript source of the website's scripts: the app (`src/app/`), area detection, vector PDF writer, tracing font, photo engine |
+| `src/` | TypeScript source of the website's scripts: the app (`src/app/`), area detection, vector PDF writer, tracing font, photo engine, 3D coloring (`src/three-d/`: model kit, one file per model, renderer) |
 | `index.html`, `assets/` | The website: compiled scripts (`assets/*.js`, built from `src/`), styles, font, opentype.js, photo WebAssembly, site version |
 | `catalog.js` | Generated list of all pages, built from the SVG files |
 | `data/<topic>.js` | Generated drawing bundles, loaded per topic by the editor |
@@ -212,3 +227,4 @@ when one exists.
 - Code: MIT License, see `LICENSE`.
 - Baloo 2 font: SIL Open Font License, see `assets/fonts/OFL-Baloo2.txt`.
 - opentype.js: MIT License, see `assets/vendor/LICENSE-opentype.txt`.
+- three.js (bundled into `assets/three-d.js`): MIT License, see `assets/vendor/LICENSE-three.txt`.

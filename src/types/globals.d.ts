@@ -22,5 +22,14 @@ declare global {
     }>;
     BCB_PDF?: { sheetsToPdf: typeof import('../pdf-vector.ts').sheetsToPdf };
     BCB_PHOTO?: { toColoringPage: typeof import('../photo.ts').toColoringPage };
+    /** 3D coloring stage with three.js (assets/three-d.js). */
+    BCB_3D?: import('../three-d/api.ts').ThreeDLibrary;
+    /** Test hook of the open 3D editor (src/app/three-d-page.ts): where a part is on screen, the orbit
+     * and the shown parts. Present only while a 3D editor is open. */
+    BCB_3D_TEST?: {
+      partPoint(key: string): { x: number; y: number } | null;
+      orbit(): import('../three-d/api.ts').Orbit;
+      parts(): import('../three-d/api.ts').PartInfo[];
+    };
   }
 }

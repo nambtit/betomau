@@ -14,8 +14,9 @@ const segMarkup = (key: ChoiceKey, label: string, options: Array<[string, string
   return `<button type="button" data-value="${esc(value)}" class="${active ? 'active' : ''}" aria-pressed="${active}">${esc(text)}</button>`;
 }).join('')}</div>`;
 
-// A titled on/off switch, as a heading or a plain row; the whole row is the switch's label.
-const switchMarkup = (attributes: string, label: string, on: boolean, heading = false): string => {
+// A titled on/off switch, as a heading or a plain row; the whole row is the switch's label. `attributes`
+// go on the checkbox as written.
+export const switchMarkup = (attributes: string, label: string, on: boolean, heading = false): string => {
   const tag = heading ? 'h3' : 'div';
   return `<${tag} class="opt-title"><label class="switch-row"><span>${esc(label)}</span><span class="switch"><input type="checkbox" role="switch" ${attributes}${on ? ' checked' : ''}><span></span></span></label></${tag}>`;
 };

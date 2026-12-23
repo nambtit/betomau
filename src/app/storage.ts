@@ -8,16 +8,19 @@
 //   bcb:personal (child's name, custom title, praise text and cover title), bcb:printList (page ids in
 //   print order),
 //   bcb:printBooklets (ids of the themed books added to the print list), bcb:myPages (pages made from
-//   photos, at most MY_PAGES_LIMIT), bcb:fills:<topic>/<slug> (colors of one drawing).
+//   photos, at most MY_PAGES_LIMIT), bcb:fills:<topic>/<slug> (colors of one drawing),
+//   bcb:fills3d:<model> (colors of one 3D model).
 // - Colors per drawing are { t: last change in ms, f: [{ x, y, c }] }; at most FILLS_LIMIT drawings keep
-//   their colors, and the least recently changed ones are dropped first.
+//   their colors, and the least recently changed ones are dropped first. Colors per 3D model are
+//   { t: last change in ms, f: { <part>: '#rrggbb' } }, capped the same way at FILLS_3D_LIMIT models.
 // - This visit only (sessionStorage, gone when the tab closes): search text, age filter, coloring on/off,
-//   the open tab of the page editor's panel, the active color, the last random page.
-// - At start, keys from earlier versions (bcb:colors:*), keys holding null, colors of pages that no longer
-//   exist and any other unknown bcb:* key are removed, and personal fields found in bcb:settings move to
+//   the open tab of the page editor's panel and of the 3D editor's panel, the active color, the last
+//   random page.
+// - At start, keys from earlier versions (bcb:colors:*), keys holding null, colors of pages or 3D models
+//   that no longer exist and any other unknown bcb:* key are removed, and personal fields found in bcb:settings move to
 //   bcb:personal.
 // - The service worker keeps one "be-to-mau-<version>" cache with the site's files.
-import type { FillRecord, Lang, MyPage, PanelTab, Personal, Preferences } from './types.ts';
+import type { FillRecord, Lang, MyPage, PanelTab, PartColorRecord, Personal, Preferences } from './types.ts';
 
 const KEY_PREFIX = 'bcb:';
 
@@ -31,6 +34,7 @@ interface LocalValues {
   myPages: MyPage[];
   kidTip: boolean;
   [key: `fills:${string}`]: FillRecord;
+  [key: `fills3d:${string}`]: PartColorRecord;
 }
 
 /** The value written under each sessionStorage key (without the prefix). */
@@ -39,6 +43,7 @@ interface SessionValues {
   level: number;
   coloring: boolean;
   panelTab: PanelTab;
+  panelTab3d: PanelTab;
   color: string;
   random: string;
 }

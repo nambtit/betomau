@@ -4,7 +4,9 @@
 import { MY_CATEGORY, loadDrawing, pageById, pageId, pageUrl } from './catalog.ts';
 import { fillLayerMarkup, regionMapFor, resetColoringState } from './coloring.ts';
 import { app, byId, download, esc, query, queryAll, toast } from './dom.ts';
+import { modelEntryById, modelThumbUrl } from '../three-d/catalog.ts';
 import { type ColoredDrawing, coloredDrawings, FILLS_LIMIT, FILLS_PREFIX, writeFills } from './fills.ts';
+import { coloredModels, FILLS_3D_LIMIT, FILLS_3D_PREFIX, writeFills3d } from './fills-3d.ts';
 import { galleryState } from './gallery.ts';
 import { isRecord, isString } from './guards.ts';
 import { applyLanguage, isLang, lang, nameOf, t } from './i18n.ts';
@@ -33,13 +35,14 @@ function storageUse(): Array<[string, number]> {
     [t('personalTitle'), sum(key => key === 'personal')],
     [t('printList'), sum(key => key === 'printList' || key === 'printBooklets')],
     [t('coloredTitle'), sum(key => key.startsWith(FILLS_PREFIX))],
+    [t('colored3dTitle'), sum(key => key.startsWith(FILLS_3D_PREFIX))],
     [t('myPages'), sum(key => key === 'myPages')],
     [t('sessionTitle'), session.keys().reduce((total, key) => total + session.bytes(key), 0)],
   ];
 }
 
 // Everything a backup file holds: preferences, personal details, the print list and pictures made from
-// photos (colors stay on the device).
+// photos (colors of drawings and 3D models stay on the device).
 const backupData = () => ({
   app: 'betomau',
   version: 1,
@@ -110,6 +113,7 @@ function preferenceRows(): Array<[string, string]> {
 export function renderSettings(): void {
   document.title = `${t('settings')} - ${t('brand')}`;
   const records = coloredDrawings().filter(record => pageById.has(record.id));
+  const coloredModelList = coloredModels();
   const personalRows: Array<[TextKey, string]> = [['childName', t('childNameLabel')], ['title', t('titleText')], ['footerText', t('footerTextLabel')], ['coverTitle', t('coverTitleLabel')]];
   const uses = storageUse();
   const total = uses.reduce((sum, [, bytes]) => sum + bytes, 0);
@@ -150,6 +154,21 @@ export function renderSettings(): void {
           return tile(page, `<a class="btn btn-ghost btn-small" href="#/p/${esc(record.id)}">${esc(t('open'))}</a><button type="button" class="btn btn-ghost btn-small icon-only" data-act="clear-colors" data-id="${esc(record.id)}" title="${esc(t('clear'))}" aria-label="${esc(t('clearColorsOf', { name: nameOf(page) }))}">${ICONS.trash}</button>`).replace('<li class="data-tile">', `<li class="data-tile" data-colored="${esc(record.id)}">`);
         }).join('')}</ul>
           <div class="row"><button type="button" class="btn btn-ghost" data-act="clear-all-colors">${ICONS.trash}${esc(t('clearAllColors'))}</button></div>` : `<p class="muted">${esc(t('noColored'))}</p>`}
+        </section>
+        <section class="box wide" aria-labelledby="set-colors3d">
+          <h3 tabindex="-1" id="set-colors3d">${esc(t('colored3dTitle'))} <small>${coloredModelList.length}/${FILLS_3D_LIMIT}</small></h3>
+          <p class="hint">${esc(t('colored3dHelp', { n: FILLS_3D_LIMIT }))}</p>
+          ${coloredModelList.length ? `<ul class="data-tiles" id="colored3d-tiles">${coloredModelList.map(coloredModel => {
+          const modelEntry = modelEntryById(coloredModel.id);
+          if (!modelEntry) return '';
+          const name = lang === 'vi' ? modelEntry.vi : modelEntry.en;
+          return `<li class="data-tile" data-colored3d="${esc(coloredModel.id)}">
+            <a class="data-thumb" href="#/3d/${esc(coloredModel.id)}" aria-label="${esc(`${t('open')}: ${name}`)}"><img src="${esc(modelThumbUrl(coloredModel.id))}" alt="" loading="lazy"></a>
+            <span class="data-name">${esc(name)} <small class="muted">${Object.keys(coloredModel.f).length}</small></span>
+            <div class="row"><a class="btn btn-ghost btn-small" href="#/3d/${esc(coloredModel.id)}">${esc(t('open'))}</a><button type="button" class="btn btn-ghost btn-small icon-only" data-act="clear-colors3d" data-id="${esc(coloredModel.id)}" title="${esc(t('clear'))}" aria-label="${esc(t('clearColorsOf', { name }))}">${ICONS.trash}</button></div>
+          </li>`;
+        }).join('')}</ul>
+          <div class="row"><button type="button" class="btn btn-ghost" data-act="clear-all-colors3d">${ICONS.trash}${esc(t('clearAll3d'))}</button></div>` : `<p class="muted">${esc(t('noColored3d'))}</p>`}
         </section>
         <section class="box wide" aria-labelledby="set-mine">
           <h3 tabindex="-1" id="set-mine">${esc(t('myPages'))} <small>${myPages.length}/${MY_PAGES_LIMIT}</small></h3>
@@ -228,6 +247,14 @@ export function renderSettings(): void {
     'clear-all-colors': () => {
       coloredDrawings().forEach(record => writeFills(record.id, []));
       refresh(t('clearedItem'), '#set-colors');
+    },
+    'clear-colors3d': button => {
+      writeFills3d(button.dataset.id ?? '', {});
+      refresh(t('clearedItem'), '[data-act="clear-colors3d"]');
+    },
+    'clear-all-colors3d': () => {
+      coloredModels().forEach(coloredModel => writeFills3d(coloredModel.id, {}));
+      refresh(t('clearedItem'), '#set-colors3d');
     },
     'delete-mine': button => {
       deleteMyPages([button.dataset.slug ?? '']);

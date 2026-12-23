@@ -26,6 +26,15 @@ export interface FillRecord {
   f: Fill[];
 }
 
+/** The colors of a 3D model's parts: '#rrggbb' by part key; a part without a color shows its base color. */
+export type PartColors = Record<string, string>;
+
+/** The colors of one 3D model: `t` is the time of the last change in ms, `f` the colors by part. */
+export interface PartColorRecord {
+  t: number;
+  f: PartColors;
+}
+
 /** A picture made on this device from a photo, as stored: slug, names, level and the inner markup of an
  * 800 x 800 drawing. `en` and `l` are unchecked when read back from storage. */
 export interface MyPage {
