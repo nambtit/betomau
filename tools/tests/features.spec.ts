@@ -1,36 +1,10 @@
 import type { Page } from '@playwright/test';
-import { test, expect, seed, stored, boxOf, viewportOf, stubPrint, downloadBytes, readPdf, areaTarget } from './helpers.ts';
+import { test, expect, seed, stored, boxOf, viewportOf, stubPrint, downloadBytes, readPdf, areaTarget, gateNumber, leaveKidMode, passGate } from './helpers.ts';
 
 const DRAWING = '#sheet [data-colorable="drawing"] > svg';
 
 const sheet = (page: Page) => page.locator('#sheet > svg');
 const FIVE_PAGES = ['pets/kitten', 'vehicles/fire-truck', 'fruits/apple', 'toys/teddy-bear', 'sea-life/whale'];
-
-// Leaves kid mode the way a grown-up does: Escape (repeated, because in full screen the browser takes
-// the first one to leave full screen) opens the check, then the named number is tapped.
-async function leaveKidMode(page: Page) {
-  await expect.poll(async () => {
-    if (!(await page.locator('.kid-gate').isVisible())) await page.keyboard.press('Escape');
-    return page.locator('.kid-gate').isVisible();
-  }).toBe(true);
-  await passGate(page);
-  await expect(page.locator('.kid-mode')).toHaveCount(0);
-}
-
-// The number the grown-up check asks to tap.
-async function gateNumber(page: Page): Promise<string> {
-  const title = await page.locator('.kid-gate #kid-gate-title').textContent();
-  const digit = title?.match(/\d/)?.[0];
-  if (digit === undefined) throw new Error(`the grown-up check names no number: ${title}`);
-  return digit;
-}
-
-// Taps the number the grown-up check asks for.
-async function passGate(page: Page) {
-  const gate = page.locator('.kid-gate');
-  const target = await gateNumber(page);
-  await gate.locator(`[data-gate="${target}"]`).click();
-}
 
 async function printFrame(page: Page) {
   const frame = await (await page.waitForSelector('#print-frame', { state: 'attached' })).contentFrame();

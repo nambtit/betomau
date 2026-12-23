@@ -3,7 +3,7 @@
 // idle turn and reduced motion, and the 3D colors in the storage policy and on the Settings page.
 // Parts are found on screen through the editor's test hook window.BCB_3D_TEST.
 import type { Page } from '@playwright/test';
-import { test, expect, seed, boxOf, viewportOf, stubPrint, downloadBytes, readPngSize, expectPanelFitsScreen } from './helpers.ts';
+import { test, expect, seed, boxOf, viewportOf, stubPrint, downloadBytes, readPngSize, expectPanelFitsScreen, leaveKidMode } from './helpers.ts';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { modelEntries } from '../../src/three-d/catalog.ts';
@@ -50,18 +50,6 @@ async function fill(page: Page, key: string, color: string): Promise<void> {
     return previous.x === point.x && previous.y === point.y;
   }).toBe(true);
   await page.mouse.click(point.x, point.y);
-}
-
-// Leaves kid mode the way a grown-up does: Escape opens the check (repeated, because in full screen the
-// browser takes the first one), then the named number is tapped.
-async function leaveKidMode(page: Page): Promise<void> {
-  await expect.poll(async () => {
-    if (!(await page.locator('.kid-gate').isVisible())) await page.keyboard.press('Escape');
-    return page.locator('.kid-gate').isVisible();
-  }).toBe(true);
-  const title = await page.locator('#kid-gate-title').textContent();
-  await page.locator(`.kid-gate [data-gate="${title?.match(/\d/)?.[0]}"]`).click();
-  await expect(page.locator('.kid-mode')).toHaveCount(0);
 }
 
 // The service worker's one-time "saved for offline use" message is not wanted here; offline use through

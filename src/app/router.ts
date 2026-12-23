@@ -1,6 +1,7 @@
 // ---------- routing ----------
 // Shows the view of the location hash: #/, #/c/<topic>, #/p/<topic>/<slug>, #/b/<booklet>, #/booklets,
-// #/print, #/photo, #/3d, #/3d/<model>, #/about, #/settings.
+// #/print, #/photo, #/3d, #/3d/<model>, #/about, #/settings, #/settings/updates (the settings page with
+// the keyboard focus, and so the view, on its "Version & updates" box).
 import { renderAbout } from './about.ts';
 import { renderBooklet } from './booklets.ts';
 import { find } from './dom.ts';
@@ -35,6 +36,10 @@ export function route(): void {
   if (view === 'booklets') {
     document.getElementById('booklets')?.scrollIntoView({ block: 'start' });
     find(document, '[data-booklet-add]', HTMLElement)?.focus({ preventScroll: true });
+  } else if (view === 'settings' && rest[0] === 'updates') {
+    const heading = find(document, '#set-version', HTMLElement);
+    heading?.closest('section')?.scrollIntoView({ block: 'start' });
+    heading?.focus({ preventScroll: true });
   } else if (!sameView) {
     window.scrollTo(0, 0);
   }

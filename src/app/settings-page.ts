@@ -3,7 +3,7 @@
 // delete it.
 import { MY_CATEGORY, loadDrawing, pageById, pageId, pageUrl } from './catalog.ts';
 import { fillLayerMarkup, regionMapFor, resetColoringState } from './coloring.ts';
-import { app, byId, download, esc, query, queryAll, toast } from './dom.ts';
+import { app, byId, download, esc, findById, query, queryAll, toast } from './dom.ts';
 import { modelEntryById, modelThumbUrl } from '../three-d/catalog.ts';
 import { type ColoredDrawing, coloredDrawings, FILLS_LIMIT, FILLS_PREFIX, writeFills } from './fills.ts';
 import { coloredModels, FILLS_3D_LIMIT, FILLS_3D_PREFIX, writeFills3d } from './fills-3d.ts';
@@ -12,12 +12,17 @@ import { isRecord, isString } from './guards.ts';
 import { applyLanguage, isLang, lang, nameOf, t } from './i18n.ts';
 import { ICONS } from './icons.ts';
 import { deleteMyPages, isMyPage, MY_PAGES_LIMIT, myPages } from './my-pages.ts';
-import { deleteOffline, type OfflineStatus, offlineStatus, refreshOffline } from './offline.ts';
+import { type OfflineStatus, offlineStatus, refreshOffline } from './offline.ts';
 import { printBooklets, printList, printListTitle, savePrintList, setPrintList } from './print-list.ts';
 import { pickPersonal, pickPreferences, resetPreferences, saveSettings, setText, settings, sheetLayout, type TextKey } from './settings.ts';
 import { loadState } from './state.ts';
+import { removeOfflineCopy, resetSite } from './site-reset.ts';
 import { session, store } from './storage.ts';
 import type { Frame, LabelStyle, Page } from './types.ts';
+import { checkForUpdate, isHosted, runningVersion } from './updates.ts';
+
+// True while the Settings page is shown (#/settings, or #/settings/updates with the version box focused).
+const onSettingsPage = (): boolean => location.hash === '#/settings' || location.hash.startsWith('#/settings/');
 
 const formatBytes = (bytes: number): string => {
   const number = (value: number): string => value.toLocaleString(lang === 'vi' ? 'vi-VN' : 'en-US', { maximumFractionDigits: 1 });
@@ -81,7 +86,7 @@ function importBackup(data: unknown): boolean {
 async function clearAllData(): Promise<void> {
   store.keys().forEach(key => store.remove(key));
   session.keys().forEach(key => session.remove(key));
-  await deleteOffline().catch(() => {});
+  await removeOfflineCopy().catch(() => {});
   galleryState.q = '';
   galleryState.level = 0;
   resetColoringState();
@@ -116,6 +121,7 @@ export function renderSettings(): void {
   const coloredModelList = coloredModels();
   const personalRows: Array<[TextKey, string]> = [['childName', t('childNameLabel')], ['title', t('titleText')], ['footerText', t('footerTextLabel')], ['coverTitle', t('coverTitleLabel')]];
   const uses = storageUse();
+  const hosted = isHosted();
   const total = uses.reduce((sum, [, bytes]) => sum + bytes, 0);
   const tile = (page: Page, actions: string): string => `<li class="data-tile">
         <a class="data-thumb" href="#/p/${esc(pageId(page))}" aria-label="${esc(`${t('open')}: ${nameOf(page)}`)}"><img src="${esc(pageUrl(page))}" alt="" loading="lazy"></a>
@@ -185,6 +191,19 @@ export function renderSettings(): void {
           <table class="data-table"><tbody>${uses.map(([label, bytes]) => `<tr><th scope="row">${esc(label)}</th><td>${esc(formatBytes(bytes))}</td></tr>`).join('')}
             <tr class="total"><th scope="row">${esc(t('storageTotal'))}</th><td>${esc(formatBytes(total))}</td></tr></tbody></table>
           <p class="hint">${esc(t('sessionHelp'))}</p>
+        </section>
+        <section class="box" aria-labelledby="set-version">
+          <h3 tabindex="-1" id="set-version">${esc(t('updatesTitle'))}</h3>
+          <dl class="data-list">
+            <div><dt>${esc(t('versionRunning'))}</dt><dd id="version-running">${esc(runningVersion() || '-')}</dd></div>
+            ${hosted ? `<div><dt>${esc(t('versionServer'))}</dt><dd id="version-server">${esc(t('loading'))}</dd></div>` : ''}
+          </dl>
+          <p class="update-status" id="update-status" role="status"></p>
+          <div class="row">
+            <button type="button" class="btn btn-ghost" data-act="check-update"${hosted ? '' : ' disabled'}>${ICONS.search}${esc(t('checkUpdates'))}</button>
+            <button type="button" class="btn btn-ghost" data-act="refresh-site"${hosted ? '' : ' disabled'}>${ICONS.rotateRight}${esc(t('refreshSite'))}</button>
+          </div>
+          <p class="hint">${esc(t(hosted ? 'refreshSiteHelp' : 'versionFile'))}</p>
         </section>
         <section class="box" aria-labelledby="set-offline">
           <h3 tabindex="-1" id="set-offline">${esc(t('offlineTitle'))}</h3>
@@ -273,12 +292,32 @@ export function renderSettings(): void {
       } catch {
         toast(t('offlineRefreshError'));
       }
-      if (location.hash === '#/settings') showOfflineStatus();
+      if (onSettingsPage()) showOfflineStatus();
+    },
+    'check-update': async button => {
+      const statusElement = byId('update-status', HTMLElement);
+      button.disabled = true;
+      statusElement.textContent = t('versionChecking');
+      try {
+        const updateCheck = await checkForUpdate();
+        const serverElement = findById('version-server', HTMLElement);
+        if (serverElement) serverElement.textContent = updateCheck.server;
+        statusElement.textContent = updateCheck.newer ? t('updateFound', { v: updateCheck.server }) : t('upToDate');
+      } catch {
+        statusElement.textContent = t('checkError');
+      }
+      button.disabled = false;
+    },
+    'refresh-site': async button => {
+      button.disabled = true;
+      byId('update-status', HTMLElement).textContent = t('refreshing');
+      await resetSite();
+      location.reload();
     },
     'offline-delete': async () => {
-      await deleteOffline().catch(() => {});
+      await removeOfflineCopy().catch(() => {});
       toast(t('offlineDeleted'));
-      if (location.hash === '#/settings') showOfflineStatus();
+      if (onSettingsPage()) showOfflineStatus();
     },
     export: () => {
       const date = new Date().toISOString().slice(0, 10);
@@ -318,7 +357,7 @@ export function renderSettings(): void {
   // Fills in the offline copy status once known.
   async function showOfflineStatus(): Promise<void> {
     const status = await offlineStatus().catch((): OfflineStatus => ({ kind: 'unsupported', files: 0, bytes: 0 }));
-    if (location.hash !== '#/settings') return;
+    if (!onSettingsPage()) return;
     const element = byId('offline-status', HTMLElement);
     const messages: Record<OfflineStatus['kind'], string> = { file: t('offlineFile'), unsupported: t('offlineUnsupported'), none: t('offlineNone'), on: t('offlineOn', { n: status.files }) };
     element.textContent = `${messages[status.kind]}${status.bytes ? ` ${t('offlineSize', { size: formatBytes(status.bytes) })}` : ''}`;
@@ -327,7 +366,15 @@ export function renderSettings(): void {
     query(buttons, '[data-act="offline-refresh"]', HTMLButtonElement).disabled = false;
     query(buttons, '[data-act="offline-delete"]', HTMLElement).hidden = status.kind !== 'on';
   }
+  // Fills in the version on the server once known; a newer one is downloaded and announced at once.
+  async function showServerVersion(): Promise<void> {
+    if (!hosted) return;
+    const text = await checkForUpdate().then(updateCheck => updateCheck.server, () => t('versionUnknown'));
+    const serverElement = findById('version-server', HTMLElement);
+    if (serverElement) serverElement.textContent = text;
+  }
   showOfflineStatus();
+  showServerVersion();
   paintColoredTiles(records);
 }
 
@@ -335,7 +382,7 @@ export function renderSettings(): void {
 // settings page stays open. Thumbnails whose drawing cannot be loaded keep the plain picture.
 async function paintColoredTiles(records: ColoredDrawing[]): Promise<void> {
   for (const record of records) {
-    if (location.hash !== '#/settings') return;
+    if (!onSettingsPage()) return;
     const thumb = app.querySelector(`[data-colored="${CSS.escape(record.id)}"] .data-thumb`);
     if (!thumb) continue;
     try {

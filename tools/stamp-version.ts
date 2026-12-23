@@ -6,16 +6,11 @@
 import { writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { versionOf } from './next-version.ts';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const VERSION_PATTERN = /^\d{12}$/;
 const BANNER = '// Site version: local time of the last publish, yyyymmddHHMM (24-hour). Written by tools/stamp-version.ts.\n';
-
-// Local time of date as yyyymmddHHMM (hour 00 to 23).
-function versionOf(date: Date): string {
-  const pad = (n: number) => String(n).padStart(2, '0');
-  return `${date.getFullYear()}${pad(date.getMonth() + 1)}${pad(date.getDate())}${pad(date.getHours())}${pad(date.getMinutes())}`;
-}
 
 const version = process.argv[2] ?? versionOf(new Date());
 if (!VERSION_PATTERN.test(version)) {

@@ -497,6 +497,22 @@
     photoMany: 'Tranh có nhiều mảnh nhỏ. Hãy thử ảnh có nền trơn hơn, khung sát hơn hoặc độ chi tiết "Đơn giản".',
     photoResultLabel: "Tranh tô màu vẽ từ ảnh",
     version: "Phiên bản",
+    updatesTitle: "Phiên bản & cập nhật",
+    versionRunning: "Phiên bản đang dùng",
+    versionServer: "Phiên bản mới nhất",
+    versionUnknown: "Chưa biết (không kết nối được)",
+    versionChecking: "Đang kiểm tra...",
+    checkUpdates: "Kiểm tra cập nhật",
+    upToDate: "Bạn đang dùng phiên bản mới nhất.",
+    updateFound: "Đã có phiên bản mới: {v}.",
+    checkError: "Không kiểm tra được, hãy kiểm tra kết nối mạng.",
+    refreshSite: "Làm mới trang web",
+    refreshSiteHelp: 'Nếu trang hiển thị lạ hoặc chưa lên phiên bản mới, "Làm mới trang web" sẽ xóa bản lưu của trang trên máy này rồi tải lại từ mạng. Màu đã tô, cài đặt, danh sách in và tranh của bạn vẫn được giữ nguyên.',
+    refreshing: "Đang làm mới trang web...",
+    versionFile: "Trang đang mở từ tệp trên máy nên không có gì để cập nhật hay làm mới. Muốn có phiên bản mới, hãy tải lại bản offline (ZIP).",
+    updateReady: "Đã có phiên bản mới",
+    reload: "Tải lại",
+    later: "Để sau",
     threeD: "Tô màu 3D",
     threeDCard: "Xoay hình và chạm để tô: con bò, con mèo, ngôi nhà, xe ô tô.",
     threeDIntro: "Chọn một hình. Kéo để xoay, chụm hai ngón hoặc lăn chuột để phóng to, chạm vào từng phần để tô màu. In ra được hình vẽ nét của góc nhìn đang xem.",
@@ -763,6 +779,22 @@
     photoMany: 'The page has many small pieces. Try a plainer background, a tighter box or "Simple" detail.',
     photoResultLabel: "Coloring page drawn from the photo",
     version: "Version",
+    updatesTitle: "Version & updates",
+    versionRunning: "Version in use",
+    versionServer: "Latest version",
+    versionUnknown: "Unknown (no connection)",
+    versionChecking: "Checking...",
+    checkUpdates: "Check for updates",
+    upToDate: "You have the latest version.",
+    updateFound: "A new version is available: {v}.",
+    checkError: "Could not check, please check the internet connection.",
+    refreshSite: "Refresh the site",
+    refreshSiteHelp: 'If the site looks wrong or does not update, "Refresh the site" deletes the copy of the site saved on this device and loads it again from the internet. Colors, settings, the print list and your pictures are kept.',
+    refreshing: "Refreshing the site...",
+    versionFile: "The site is opened from a file on this device, so there is nothing to update or refresh. For a newer version, download the offline version (ZIP) again.",
+    updateReady: "A new version is ready",
+    reload: "Reload",
+    later: "Later",
     threeD: "3D coloring",
     threeDCard: "Turn the model and tap to color: cow, cat, house, car.",
     threeDIntro: "Pick a model. Drag to turn it, pinch or scroll to zoom, tap a part to color it. You can print a line drawing of the view you see.",
@@ -1305,7 +1337,7 @@
       return `<path d="${piece.d}" stroke-dasharray="0.1 ${(period - 0.1).toFixed(2)}"/>`;
     }).join("");
     const dots = layout.strokes.filter((stroke) => stroke.dot).map((stroke) => `<path d="${stroke.d}"/>`).join("");
-    const starts = layout.starts.map((start) => `<circle cx="${start.x}" cy="${start.y}" r="${(dot * 0.8).toFixed(1)}"/>`).join("");
+    const starts = layout.starts.map((start2) => `<circle cx="${start2.x}" cy="${start2.y}" r="${(dot * 0.8).toFixed(1)}"/>`).join("");
     return `<g data-trace="${group}"><g fill="none" stroke="${TRACE_GREY}" stroke-width="${dot.toFixed(1)}" stroke-linecap="round" stroke-linejoin="round">${dashes}${dots}</g><g fill="${TRACE_START}">${starts}</g></g>`;
   }
 
@@ -1552,9 +1584,9 @@
     const layout = sheetLayout();
     const perSheet = layout === "4" ? 4 : layout === "1" ? 1 : 2;
     const sheets = [];
-    for (let start = 0; start < list.length; start += perSheet) {
-      const sheetPages = list.slice(start, start + perSheet);
-      const sheetDrawings = drawings.slice(start, start + perSheet);
+    for (let start2 = 0; start2 < list.length; start2 += perSheet) {
+      const sheetPages = list.slice(start2, start2 + perSheet);
+      const sheetDrawings = drawings.slice(start2, start2 + perSheet);
       const [firstPage] = sheetPages;
       if (!firstPage) continue;
       const svg = layout === "1" ? buildSheet(font, firstPage, sheetDrawings[0] ?? "") : layout === "a5" ? buildHalvesSheet(font, sheetPages, sheetDrawings) : buildMultiSheet(font, sheetPages, sheetDrawings, perSheet);
@@ -1741,8 +1773,126 @@
     else location.hash = hash;
   }
 
-  // src/app/offline.ts
+  // src/app/site-reset.ts
   var OFFLINE_CACHE_PREFIX = "be-to-mau-";
+  async function removeOfflineCopy() {
+    if ("serviceWorker" in navigator) {
+      const registrations = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(registrations.map((registration) => registration.unregister()));
+    }
+    if ("caches" in window) {
+      const names = (await caches.keys()).filter((name) => name.startsWith(OFFLINE_CACHE_PREFIX));
+      await Promise.all(names.map((name) => caches.delete(name)));
+    }
+  }
+  async function refetchStartupFiles() {
+    if (!location.protocol.startsWith("http")) return;
+    const urls = /* @__PURE__ */ new Set([`${location.origin}${location.pathname}`]);
+    document.querySelectorAll("script[src]").forEach((script) => {
+      if (script instanceof HTMLScriptElement) urls.add(script.src);
+    });
+    document.querySelectorAll('link[rel~="stylesheet"][href]').forEach((link) => {
+      if (link instanceof HTMLLinkElement) urls.add(link.href);
+    });
+    await Promise.all([...urls].map((url) => fetch(url, { cache: "reload" }).catch(() => null)));
+  }
+  async function resetSite() {
+    await removeOfflineCopy().catch(() => {
+    });
+    await refetchStartupFiles();
+  }
+
+  // src/app/updates.ts
+  var VERSION_URL = "assets/version.js";
+  var CHECK_INTERVAL_MS = 10 * 60 * 1e3;
+  var versionIn = (script) => script.match(/BCB_VERSION = '(\d{12})'/)?.[1] ?? null;
+  var runningVersion = () => window.BCB_VERSION ?? "";
+  var isHosted = () => location.protocol.startsWith("http");
+  var isNewer = (candidate, current) => candidate > current;
+  async function serverVersion() {
+    const response = await fetch(VERSION_URL, { cache: "no-store" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const version = versionIn(await response.text());
+    if (!version) throw new Error("no version in version.js");
+    return version;
+  }
+  async function updateWorker() {
+    const registration = "serviceWorker" in navigator ? await navigator.serviceWorker.getRegistration().catch(() => void 0) : void 0;
+    if (!registration) return false;
+    await registration.update().catch(() => {
+    });
+    return true;
+  }
+  async function checkForUpdate() {
+    const running = runningVersion();
+    const server = await serverVersion();
+    const newer = isNewer(server, running);
+    if (newer && (!await updateWorker() || !isNewer(server, await controllerVersion() ?? ""))) showUpdateNotice(server);
+    return { running, server, newer };
+  }
+  function showUpdateNotice(version) {
+    if (document.body.classList.contains("kid-open")) {
+      const observer = new MutationObserver(() => {
+        if (document.body.classList.contains("kid-open")) return;
+        observer.disconnect();
+        showUpdateNotice(version);
+      });
+      observer.observe(document.body, { attributes: true, attributeFilter: ["class"] });
+      return;
+    }
+    const noticeElement = findById("update-notice", HTMLElement);
+    if (!noticeElement) return;
+    noticeElement.innerHTML = `<p><span data-i18n="updateReady">${esc(t("updateReady"))}</span>${version ? `<span class="update-version">: ${esc(version)}</span>` : ""}</p>
+    <div class="update-actions">
+      <button type="button" class="btn btn-small" data-update="reload" data-i18n="reload">${esc(t("reload"))}</button>
+      <button type="button" class="btn btn-ghost btn-small" data-update="later" data-i18n="later">${esc(t("later"))}</button>
+    </div>`;
+    noticeElement.hidden = false;
+    noticeElement.querySelector('[data-update="reload"]')?.addEventListener("click", async () => {
+      if (!navigator.serviceWorker?.controller) await refetchStartupFiles();
+      location.reload();
+    });
+    noticeElement.querySelector('[data-update="later"]')?.addEventListener("click", () => {
+      noticeElement.hidden = true;
+      noticeElement.textContent = "";
+    });
+  }
+  async function controllerVersion() {
+    try {
+      const response = await fetch(VERSION_URL);
+      return response.ok ? versionIn(await response.text()) : null;
+    } catch {
+      return null;
+    }
+  }
+  function watchForUpdates() {
+    if (!("serviceWorker" in navigator)) return;
+    let controlled = Boolean(navigator.serviceWorker.controller);
+    let lastCheck = 0;
+    const check = () => {
+      if (!navigator.onLine || Date.now() - lastCheck < CHECK_INTERVAL_MS) return;
+      lastCheck = Date.now();
+      updateWorker().catch(() => {
+      });
+    };
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!controlled) {
+        controlled = true;
+        return;
+      }
+      controllerVersion().then((version) => {
+        if (version === null || isNewer(version, runningVersion())) showUpdateNotice(version);
+      });
+    });
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") check();
+    });
+    navigator.serviceWorker.ready.then(check).catch(() => {
+    });
+  }
+
+  // src/app/offline.ts
+  var registerWorker = () => navigator.serviceWorker.register("sw.js", { updateViaCache: "none" });
   var isStringArray = (value) => Array.isArray(value) && value.every((item) => typeof item === "string");
   async function offlineStatus() {
     if (!location.protocol.startsWith("http")) return { kind: "file", files: 0, bytes: 0 };
@@ -1758,7 +1908,7 @@
     const registration = await navigator.serviceWorker.getRegistration();
     if (registration) registration.update().catch(() => {
     });
-    else navigator.serviceWorker.register("sw.js").catch(() => {
+    else registerWorker().catch(() => {
     });
     const script = await (await fetch("sw.js", { cache: "reload" })).text();
     const cacheName = script.match(/const CACHE = '([^']+)'/)?.[1];
@@ -1766,8 +1916,8 @@
     if (!cacheName || !isStringArray(files)) throw new Error("offline file list not found");
     const cache = await caches.open(cacheName);
     let done = 0;
-    for (let start = 0; start < files.length; start += 8) {
-      await Promise.all(files.slice(start, start + 8).map(async (file) => {
+    for (let start2 = 0; start2 < files.length; start2 += 8) {
+      await Promise.all(files.slice(start2, start2 + 8).map(async (file) => {
         const response = await fetch(file, { cache: "reload" });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         await cache.put(file, response);
@@ -1778,13 +1928,6 @@
     const oldNames = (await caches.keys()).filter((key) => key.startsWith(OFFLINE_CACHE_PREFIX) && key !== cacheName);
     await Promise.all(oldNames.map((name) => caches.delete(name)));
   }
-  async function deleteOffline() {
-    if (!("serviceWorker" in navigator) || !("caches" in window)) return;
-    const registrations = await navigator.serviceWorker.getRegistrations();
-    await Promise.all(registrations.map((registration) => registration.unregister()));
-    const names = (await caches.keys()).filter((key) => key.startsWith(OFFLINE_CACHE_PREFIX));
-    await Promise.all(names.map((name) => caches.delete(name)));
-  }
   function installOffline() {
     if (location.protocol.startsWith("http")) {
       const manifest = document.createElement("link");
@@ -1794,7 +1937,8 @@
     }
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
       const firstInstall = !navigator.serviceWorker.controller;
-      navigator.serviceWorker.register("sw.js").then((registration) => {
+      watchForUpdates();
+      registerWorker().then((registration) => {
         const worker = registration.installing;
         if (!worker || !firstInstall) return;
         worker.addEventListener("statechange", () => {
@@ -2968,18 +3112,18 @@
       const point = pointOf(event);
       pointers.set(event.pointerId, point);
       if (!gesture) return;
-      const start = gesture.box;
+      const start2 = gesture.box;
       if (gesture.kind === "pinch" && pointers.size >= 2) {
         const scale = distance() / gesture.distance;
-        const cx = start.x + start.width / 2;
-        const cy = start.y + start.height / 2;
-        const width = clamp(start.width * scale, PHOTO_BOX_MIN, 1);
-        const height = clamp(start.height * scale, PHOTO_BOX_MIN, 1);
+        const cx = start2.x + start2.width / 2;
+        const cy = start2.y + start2.height / 2;
+        const width = clamp(start2.width * scale, PHOTO_BOX_MIN, 1);
+        const height = clamp(start2.height * scale, PHOTO_BOX_MIN, 1);
         box = fromCorners(cx - width / 2, cy - height / 2, cx + width / 2, cy + height / 2);
       } else if (gesture.kind === "move") {
-        box = { ...start, x: clamp(start.x + point[0] - gesture.start[0], 0, 1 - start.width), y: clamp(start.y + point[1] - gesture.start[1], 0, 1 - start.height) };
+        box = { ...start2, x: clamp(start2.x + point[0] - gesture.start[0], 0, 1 - start2.width), y: clamp(start2.y + point[1] - gesture.start[1], 0, 1 - start2.height) };
       } else if (gesture.kind === "corner") {
-        let [x0, y0, x1, y1] = [start.x, start.y, start.x + start.width, start.y + start.height];
+        let [x0, y0, x1, y1] = [start2.x, start2.y, start2.x + start2.width, start2.y + start2.height];
         const [dx, dy] = [point[0] - gesture.start[0], point[1] - gesture.start[1]];
         if (gesture.corner.includes("w")) x0 = clamp(x0 + dx, 0, x1 - PHOTO_BOX_MIN);
         else x1 = clamp(x1 + dx, x0 + PHOTO_BOX_MIN, 1);
@@ -3412,6 +3556,7 @@
   }
 
   // src/app/settings-page.ts
+  var onSettingsPage = () => location.hash === "#/settings" || location.hash.startsWith("#/settings/");
   var formatBytes = (bytes) => {
     const number = (value) => value.toLocaleString(lang === "vi" ? "vi-VN" : "en-US", { maximumFractionDigits: 1 });
     if (bytes < 1024) return `${bytes} B`;
@@ -3463,7 +3608,7 @@
   async function clearAllData() {
     store.keys().forEach((key) => store.remove(key));
     session.keys().forEach((key) => session.remove(key));
-    await deleteOffline().catch(() => {
+    await removeOfflineCopy().catch(() => {
     });
     galleryState.q = "";
     galleryState.level = 0;
@@ -3496,6 +3641,7 @@
     const coloredModelList = coloredModels();
     const personalRows = [["childName", t("childNameLabel")], ["title", t("titleText")], ["footerText", t("footerTextLabel")], ["coverTitle", t("coverTitleLabel")]];
     const uses = storageUse();
+    const hosted = isHosted();
     const total = uses.reduce((sum, [, bytes]) => sum + bytes, 0);
     const tile = (page, actions2) => `<li class="data-tile">
         <a class="data-thumb" href="#/p/${esc(pageId(page))}" aria-label="${esc(`${t("open")}: ${nameOf(page)}`)}"><img src="${esc(pageUrl(page))}" alt="" loading="lazy"></a>
@@ -3565,6 +3711,19 @@
           <table class="data-table"><tbody>${uses.map(([label, bytes]) => `<tr><th scope="row">${esc(label)}</th><td>${esc(formatBytes(bytes))}</td></tr>`).join("")}
             <tr class="total"><th scope="row">${esc(t("storageTotal"))}</th><td>${esc(formatBytes(total))}</td></tr></tbody></table>
           <p class="hint">${esc(t("sessionHelp"))}</p>
+        </section>
+        <section class="box" aria-labelledby="set-version">
+          <h3 tabindex="-1" id="set-version">${esc(t("updatesTitle"))}</h3>
+          <dl class="data-list">
+            <div><dt>${esc(t("versionRunning"))}</dt><dd id="version-running">${esc(runningVersion() || "-")}</dd></div>
+            ${hosted ? `<div><dt>${esc(t("versionServer"))}</dt><dd id="version-server">${esc(t("loading"))}</dd></div>` : ""}
+          </dl>
+          <p class="update-status" id="update-status" role="status"></p>
+          <div class="row">
+            <button type="button" class="btn btn-ghost" data-act="check-update"${hosted ? "" : " disabled"}>${ICONS.search}${esc(t("checkUpdates"))}</button>
+            <button type="button" class="btn btn-ghost" data-act="refresh-site"${hosted ? "" : " disabled"}>${ICONS.rotateRight}${esc(t("refreshSite"))}</button>
+          </div>
+          <p class="hint">${esc(t(hosted ? "refreshSiteHelp" : "versionFile"))}</p>
         </section>
         <section class="box" aria-labelledby="set-offline">
           <h3 tabindex="-1" id="set-offline">${esc(t("offlineTitle"))}</h3>
@@ -3653,13 +3812,33 @@
         } catch {
           toast(t("offlineRefreshError"));
         }
-        if (location.hash === "#/settings") showOfflineStatus();
+        if (onSettingsPage()) showOfflineStatus();
+      },
+      "check-update": async (button) => {
+        const statusElement = byId("update-status", HTMLElement);
+        button.disabled = true;
+        statusElement.textContent = t("versionChecking");
+        try {
+          const updateCheck = await checkForUpdate();
+          const serverElement = findById("version-server", HTMLElement);
+          if (serverElement) serverElement.textContent = updateCheck.server;
+          statusElement.textContent = updateCheck.newer ? t("updateFound", { v: updateCheck.server }) : t("upToDate");
+        } catch {
+          statusElement.textContent = t("checkError");
+        }
+        button.disabled = false;
+      },
+      "refresh-site": async (button) => {
+        button.disabled = true;
+        byId("update-status", HTMLElement).textContent = t("refreshing");
+        await resetSite();
+        location.reload();
       },
       "offline-delete": async () => {
-        await deleteOffline().catch(() => {
+        await removeOfflineCopy().catch(() => {
         });
         toast(t("offlineDeleted"));
-        if (location.hash === "#/settings") showOfflineStatus();
+        if (onSettingsPage()) showOfflineStatus();
       },
       export: () => {
         const date = (/* @__PURE__ */ new Date()).toISOString().slice(0, 10);
@@ -3698,7 +3877,7 @@
     });
     async function showOfflineStatus() {
       const status = await offlineStatus().catch(() => ({ kind: "unsupported", files: 0, bytes: 0 }));
-      if (location.hash !== "#/settings") return;
+      if (!onSettingsPage()) return;
       const element = byId("offline-status", HTMLElement);
       const messages = { file: t("offlineFile"), unsupported: t("offlineUnsupported"), none: t("offlineNone"), on: t("offlineOn", { n: status.files }) };
       element.textContent = `${messages[status.kind]}${status.bytes ? ` ${t("offlineSize", { size: formatBytes(status.bytes) })}` : ""}`;
@@ -3707,12 +3886,19 @@
       query(buttons, '[data-act="offline-refresh"]', HTMLButtonElement).disabled = false;
       query(buttons, '[data-act="offline-delete"]', HTMLElement).hidden = status.kind !== "on";
     }
+    async function showServerVersion() {
+      if (!hosted) return;
+      const text = await checkForUpdate().then((updateCheck) => updateCheck.server, () => t("versionUnknown"));
+      const serverElement = findById("version-server", HTMLElement);
+      if (serverElement) serverElement.textContent = text;
+    }
     showOfflineStatus();
+    showServerVersion();
     paintColoredTiles(records);
   }
   async function paintColoredTiles(records) {
     for (const record of records) {
-      if (location.hash !== "#/settings") return;
+      if (!onSettingsPage()) return;
       const thumb = app.querySelector(`[data-colored="${CSS.escape(record.id)}"] .data-thumb`);
       if (!thumb) continue;
       try {
@@ -4012,6 +4198,10 @@
     if (view === "booklets") {
       document.getElementById("booklets")?.scrollIntoView({ block: "start" });
       find(document, "[data-booklet-add]", HTMLElement)?.focus({ preventScroll: true });
+    } else if (view === "settings" && rest[0] === "updates") {
+      const heading = find(document, "#set-version", HTMLElement);
+      heading?.closest("section")?.scrollIntoView({ block: "start" });
+      heading?.focus({ preventScroll: true });
     } else if (!sameView) {
       window.scrollTo(0, 0);
     }
@@ -4024,35 +4214,38 @@
     if (!version || !footer) return;
     const line = document.createElement("p");
     line.className = "site-version";
-    line.innerHTML = `<span data-i18n="version">${esc(t("version"))}</span> ${esc(version)}`;
+    line.innerHTML = `<a href="#/settings/updates"><span data-i18n="version">${esc(t("version"))}</span> ${esc(version)}</a>`;
     footer.append(line);
   }
 
   // src/entries/app.ts
-  loadState();
-  installPrintShortcut();
-  narrowQuery.addEventListener?.("change", placeEditorParts);
-  setViewHandler(route);
-  showVersion();
-  queryAll(document, "[data-lang]", HTMLElement).forEach((button) => button.addEventListener("click", () => {
-    const value = button.dataset.lang;
-    if (isLang(value)) setLang(value);
-    store.set("lang", lang);
+  function start() {
+    loadState();
+    installPrintShortcut();
+    narrowQuery.addEventListener?.("change", placeEditorParts);
+    setViewHandler(route);
+    showVersion();
+    queryAll(document, "[data-lang]", HTMLElement).forEach((button) => button.addEventListener("click", () => {
+      const value = button.dataset.lang;
+      if (isLang(value)) setLang(value);
+      store.set("lang", lang);
+      applyLanguage();
+      route();
+    }));
+    document.addEventListener("keydown", (event) => {
+      const target = event.target;
+      if (target instanceof Element && target.closest('input, textarea, [role="tablist"]') || document.body.classList.contains("kid-open")) return;
+      const hash = location.hash;
+      if (!hash.startsWith("#/p/")) return;
+      if (event.key === "ArrowLeft") find(app, '.editor-head a[href^="#/p/"]', HTMLElement)?.click();
+      if (event.key === "ArrowRight") queryAll(app, '.editor-head a[href^="#/p/"]', HTMLElement).pop()?.click();
+    });
+    installOffline();
+    window.addEventListener("hashchange", route);
     applyLanguage();
+    savePrintList();
     route();
-  }));
-  document.addEventListener("keydown", (event) => {
-    const target = event.target;
-    if (target instanceof Element && target.closest('input, textarea, [role="tablist"]') || document.body.classList.contains("kid-open")) return;
-    const hash = location.hash;
-    if (!hash.startsWith("#/p/")) return;
-    if (event.key === "ArrowLeft") find(app, '.editor-head a[href^="#/p/"]', HTMLElement)?.click();
-    if (event.key === "ArrowRight") queryAll(app, '.editor-head a[href^="#/p/"]', HTMLElement).pop()?.click();
-  });
-  installOffline();
-  window.addEventListener("hashchange", route);
-  applyLanguage();
-  savePrintList();
-  route();
-  loadFont();
+    loadFont();
+  }
+  if (!window.BCB_REFRESHING) start();
 })();

@@ -64,7 +64,7 @@ export const house: ModelDef = {
     doorShape.absarc(0, 0.6, 0.27, 0, Math.PI, false);
     doorShape.lineTo(-0.27, 0);
     builder.add(extrude(doorShape, 0.06, 0.03), 'door', { pos: [-0.42, ground + 0.1, front] });
-    builder.add(ellipsoid(0.055, 0.055, 0.045, 16, 12), 'knob', { pos: [-0.25, ground + 0.52, front + 0.09] });
+    builder.add(ellipsoid(0.095, 0.095, 0.06, 20, 14), 'knob', { pos: [-0.26, ground + 0.5, front + 0.1] });
     builder.add(roundBox(0.72, 0.1, 0.3, 0.04), 'step', { pos: [-0.42, ground + 0.04, front + 0.12] });
 
     // Windows: a pane set back inside a frame that stands out from the wall.

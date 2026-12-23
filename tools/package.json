@@ -17,6 +17,7 @@
     "test": "playwright test",
     "test:install": "playwright install chromium firefox webkit",
     "build:photo": "node build-photo.ts",
+    "review:3d": "node render-3d-review.ts",
     "build:3d-thumbs": "node render-3d-thumbs.ts",
     "stamp-version": "node stamp-version.ts"
   },
