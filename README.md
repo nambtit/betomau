@@ -64,8 +64,19 @@ Every page is a hand-drawn SVG with bold outlines and big areas that a toddler c
   the colored picture saves as a PNG. Needs WebGL 2; the 3D script (three.js) loads only on a 3D model.
 - Settings & data page (`#/settings`, linked in the footer): review and delete everything the site keeps on
   the device, see the storage used, refresh or delete the offline copy, and export or import a backup file.
-- Site version in the footer ("Phiên bản 202612211418": the publish time as `yyyymmddHHMM`), so visitors
-  can tell when the site was last updated.
+- Site version in the footer ("Phiên bản 202612231530": the publish time as `yyyymmddHHMM`), a
+  link to the "Version & updates" box of the Settings page (`#/settings/updates`).
+- Updates: when a new version has been downloaded while the site is open, a bar at the top says "Đã có
+  phiên bản mới / A new version is ready" with the version and a "Tải lại / Reload" button (never on the
+  first visit, and never over kid mode: it waits until kid mode is closed). The site looks for a new
+  version when it starts and when the tab is shown again (at most every 10 minutes).
+- Version & updates box (Settings page): the version in use and the latest version on the server, "Check
+  for updates", and "Refresh the site", which deletes the site's offline copy (service worker and its
+  `be-to-mau-*` caches) and loads everything again from the internet, keeping colors, settings, the print
+  list and pictures. Opened from a file there is nothing to update, so its buttons are off.
+- Refresh link for support: https://nambtit.github.io/betomau/?refresh does the same as "Refresh the site"
+  before the app starts (so it also helps when the app no longer starts), then opens the site without
+  `?refresh`. It works once a visitor has this version of the site; an older offline copy ignores it.
 - Read aloud: the picture name is spoken in Vietnamese and/or English with the device's own voices.
 - Photo to coloring page (beta): a photo of one toy or pet on a plain background is redrawn as a bold,
   simple coloring page by a WebAssembly engine on the device (the photo is never uploaded). A box drawn
@@ -88,7 +99,7 @@ Nothing is ever sent anywhere. The site keeps a few things in the browser, every
 | Colors per drawing | localStorage | `bcb:fills:<topic>/<slug>` = `{ t: last change, f: [tap points with colors] }` | The 60 most recently colored drawings; the least recently changed are dropped first |
 | Colors per 3D model | localStorage | `bcb:fills3d:<model>` = `{ t: last change, f: { part: color } }` | The 30 most recently colored models; the least recently changed are dropped first |
 | This visit only | sessionStorage | search text, age filter, coloring on/off, open tab of the page editor and of the 3D editor, chosen color, last random page | Until the tab closes |
-| Offline copy | Cache Storage | one `be-to-mau-<version>` cache with every file of the site (service worker `sw.js`) | Until a new version replaces it, or deleted on the Settings page |
+| Offline copy | Cache Storage | one `be-to-mau-<version>` cache with every file of the site (service worker `sw.js`) | Until a new version replaces it, or deleted on the Settings page ("Delete offline copy", "Refresh the site") or with the `?refresh` link |
 
 At start the site removes what does not fit this policy: keys of earlier versions (`bcb:colors:*`), keys
 holding `null`, colors of pages or 3D models that no longer exist and any other unknown `bcb:*` key;
@@ -155,8 +166,12 @@ Firefox and WebKit (Safari), on desktop and on Pixel 7 / iPhone 14 screens. They
 - photo to coloring page: the subject box (drag, resize, keyboard, 44 px handles), crop and convert, the
   whole photo, keeping the box across detail levels, save to "My pictures", reload, delete;
 - offline use from disk and through the service worker, and the About page;
+- updates: the update notice after a new version took over (not on the first visit, not over kid mode),
+  "Check for updates", "Refresh the site" and the `?refresh` link (offline copy removed, other caches and
+  saved data kept, newest files past the browser's HTTP cache), the footer link to the Version & updates
+  box, opened from a file;
 - the data files (catalog with ink bounding boxes and keywords, drawing bundles, booklets, offline cache
-  list, drawing rules);
+  list, drawing rules), the version rule of a publish (always newer than the live one) and `publish.sh`;
 - visual regression: every drawing and a few full sheets compared with approved reference images
   (`tools/tests/visual.spec.ts-snapshots/`, desktop Chromium on macOS).
 
@@ -176,17 +191,20 @@ stops before pushing when anything fails.
 ## Publish on GitHub Pages
 
 This folder is the root of the `nambtit/betomau` repository, and the site is served as is from the `main`
-branch: there is no build step on GitHub. Commit your changes, then run:
+branch: there is no build step on GitHub. Commit your changes (or merge the pull request and pull `main`),
+then run:
 
 ```sh
 ./publish.sh
 ```
 
 The script checks the branch and working tree, type-checks, rebuilds and validates the generated files,
-runs the browser tests, stamps the release version (publish time as `yyyymmddHHMM`, shown in the site
-footer so visitors can tell which update they have) and commits it as "Release <version>", asks before making the repository public (Pages on a free account needs a public repository),
-pushes `main`, turns Pages on for the repository root and waits until https://nambtit.github.io/betomau/
-answers. All paths are relative, so the site also works under another repository name or a custom domain.
+runs the browser tests, stamps a new site version (the publish time as `yyyymmddHHMM`, always newer than
+the live version, shown in the footer) and commits it as "Release <version>", asks before making the
+repository public (Pages on a free account needs a public repository), pushes `main`, turns Pages on for
+the repository root and waits until https://nambtit.github.io/betomau/ serves the new version. Every
+publish raises the version, so visitors get a fresh offline copy. A pull request merged on GitHub is served
+without a new version until `./publish.sh` runs.
 
 ## Project layout
 
@@ -202,7 +220,7 @@ answers. All paths are relative, so the site also works under another repository
 | `tools/` | TypeScript Node scripts (Node 26, run directly) to build, generate, validate, review and serve pages; `booklets.ts` lists the themed books |
 | `tools/photo/` | Photo engine source (AssemblyScript, compiled to WebAssembly by `npm --prefix tools run build:photo`) |
 | `tools/tests/` | Playwright browser tests (`tools/playwright.config.ts`) |
-| `publish.sh` | Pushes and publishes the site to GitHub Pages |
+| `publish.sh` | Checks, tests, stamps a newer version, pushes and publishes the site to GitHub Pages |
 
 ## Adding or changing pages
 
@@ -220,6 +238,12 @@ answers. All paths are relative, so the site also works under another repository
 The alphabet, number and shape pages are generated by `tools/generate-learning-pages.ts` and the tracing
 worksheets by `tools/generate-tracing-pages.ts`; letter pages reuse a drawn picture ("A is for Apple")
 when one exists.
+
+## Adding or changing 3D models
+
+3D models are written in code with the model kit in `src/three-d/kit.ts`. The full recipe (look, parts,
+coordinates, kit reference, step-by-step commands, the review sheet `npm --prefix tools run review:3d`, the
+automatic tests and a prompt template) is in `docs/3d-model-guide.md`.
 
 ## Licenses
 

@@ -25,6 +25,11 @@ const cachedFiles = (): Set<string> => {
   return new Set<string>(JSON.parse(worker.match(/const FILES = (\[.*\]);/)?.[1] ?? '[]'));
 };
 
+test('every 3D model passes the review: 20-35 areas and every part shows its color from some side', () => {
+  const result = spawnSync('node', [join(root, 'tools/render-3d-review.ts'), '--out=/tmp/betomau-3d-review-test'], { encoding: 'utf8' });
+  expect(result.status, result.stdout + result.stderr).toBe(0);
+});
+
 test('every page follows the drawing guide', () => {
   execFileSync('node', [join(root, 'tools/validate.ts')], { stdio: 'pipe' });
 });
@@ -138,4 +143,41 @@ test('stamping a malformed version fails and leaves assets/version.js unchanged'
   expect(result.status).not.toBe(0);
   expect(result.stderr).toContain('yyyymmddHHMM');
   expect(readFileSync(versionFile, 'utf8')).toBe(before);
+});
+
+test('a release version is the publish time, or one minute after the live version when that is not earlier', () => {
+  const nextVersion = (...args: string[]): string => execFileSync('node', [join(root, 'tools/next-version.ts'), ...args], { encoding: 'utf8' }).trim();
+  // A later clock wins; an unknown live version takes the clock.
+  expect(nextVersion('202612231530', '202612231545')).toBe('202612231545');
+  expect(nextVersion('', '202612231545')).toBe('202612231545');
+  // The same or an earlier clock gives the live version plus one minute.
+  expect(nextVersion('202612231530', '202612231530')).toBe('202612231531');
+  expect(nextVersion('202612231530', '202612220900')).toBe('202612231531');
+  // Rolling over the hour, the day, the month (also February in leap and common years) and the year.
+  expect(nextVersion('202612231559', '202612231559')).toBe('202612231600');
+  expect(nextVersion('202612232359', '202612232359')).toBe('202612240000');
+  expect(nextVersion('202611302359', '202611302359')).toBe('202612010000');
+  expect(nextVersion('202602282359', '202602282359')).toBe('202603010000');
+  expect(nextVersion('202402282359', '202402282359')).toBe('202402290000');
+  expect(nextVersion('202612312359', '202612312359')).toBe('202701010000');
+  // Without a given time it uses the clock, in the form of a version.
+  expect(nextVersion('200001010000')).toMatch(/^\d{12}$/);
+  const result = spawnSync('node', [join(root, 'tools/next-version.ts'), '2026122315', '202612231545'], { encoding: 'utf8' });
+  expect(result.status).not.toBe(0);
+  expect(result.stdout).toBe('');
+});
+
+test('publish.sh stamps every release with a version newer than the live one', () => {
+  const script = readFileSync(join(root, 'publish.sh'), 'utf8');
+  const steps = [
+    'live="$(live_version)"',
+    'version="$(node "$ROOT/tools/next-version.ts" "$live")"',
+    'node "$ROOT/tools/stamp-version.ts" "$version"',
+    'node "$ROOT/tools/build-site.ts"',
+    'commit --quiet -m "Release $version"',
+    'push -u origin "$BRANCH"',
+  ];
+  const positions = steps.map(step => script.indexOf(step));
+  for (const [index, step] of steps.entries()) expect(positions[index], step).toBeGreaterThan(-1);
+  expect(positions).toEqual([...positions].sort((a, b) => a - b));
 });

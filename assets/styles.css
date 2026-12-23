@@ -441,6 +441,34 @@ details[open] > summary::before { transform: rotate(45deg); }
 .toast-action:hover { background: rgba(255, 255, 255, 0.15); }
 .toast[hidden] { display: none; }
 
+/* The update notice: a bar at the top of the screen, clear of messages and the phone print bar at the
+   bottom; never shown over kid mode. */
+.update-notice {
+  position: fixed;
+  top: calc(10px + env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 140;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 14px;
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  padding: 8px 10px 8px 18px;
+  border-radius: 22px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: var(--shadow);
+}
+.update-notice p { margin: 0; }
+.update-actions { display: flex; gap: 8px; }
+.update-notice .btn-ghost { background: transparent; color: #fff; border-color: #fff; }
+.update-notice .btn-ghost:hover { background: rgba(255, 255, 255, 0.15); }
+.update-notice[hidden], body.kid-open .update-notice { display: none; }
+
 .visually-hidden {
   position: absolute !important;
   width: 1px;
@@ -763,6 +791,7 @@ details[open] > summary::before { transform: rotate(45deg); }
 .settings-intro { max-width: 70ch; margin-bottom: 14px; font-size: 15px; }
 .settings { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; align-items: start; }
 .settings .wide { grid-column: 1 / -1; }
+.settings > .box { scroll-margin-top: 84px; }
 .settings h3 small { color: var(--muted); font-weight: 600; }
 .settings h3:focus { outline: none; }
 .settings .hint { margin-bottom: 10px; }
@@ -790,6 +819,9 @@ details[open] > summary::before { transform: rotate(45deg); }
 
 .site-footer { padding: 20px; text-align: center; color: var(--muted); font-size: 14px; border-top: 2px solid var(--line); }
 .site-version { margin: 6px 0 0; font-size: 12px; }
+.site-version a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; color: inherit; text-underline-offset: 3px; }
+.update-status:empty { margin: 0; }
+.update-status { margin: 10px 0 0; font-weight: 600; }
 
 /* ---------- responsive ---------- */
 

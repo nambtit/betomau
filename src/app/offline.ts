@@ -1,8 +1,11 @@
 // The offline copy of the hosted site: the service worker, its cache and the web app manifest.
 import { toast, toastHidden } from './dom.ts';
 import { t } from './i18n.ts';
+import { OFFLINE_CACHE_PREFIX } from './site-reset.ts';
+import { watchForUpdates } from './updates.ts';
 
-const OFFLINE_CACHE_PREFIX = 'be-to-mau-';
+// The service worker script; the browser fetches it past its HTTP cache whenever it looks for a new version.
+const registerWorker = (): Promise<ServiceWorkerRegistration> => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
 
 /** The offline copy: opened from a file, not possible in this browser, not saved yet, or saved. */
 export interface OfflineStatus {
@@ -32,7 +35,7 @@ export async function offlineStatus(): Promise<OfflineStatus> {
 export async function refreshOffline(progress: (done: number, total: number) => void): Promise<void> {
   const registration = await navigator.serviceWorker.getRegistration();
   if (registration) registration.update().catch(() => {});
-  else navigator.serviceWorker.register('sw.js').catch(() => {});
+  else registerWorker().catch(() => {});
   const script = await (await fetch('sw.js', { cache: 'reload' })).text();
   const cacheName = script.match(/const CACHE = '([^']+)'/)?.[1];
   const files: unknown = JSON.parse(script.match(/const FILES = (\[[\s\S]*?\]);/)?.[1] ?? 'null');
@@ -52,17 +55,9 @@ export async function refreshOffline(progress: (done: number, total: number) => 
   await Promise.all(oldNames.map(name => caches.delete(name)));
 }
 
-// Removes the offline copy: unregisters the service worker and deletes its caches.
-export async function deleteOffline(): Promise<void> {
-  if (!('serviceWorker' in navigator) || !('caches' in window)) return;
-  const registrations = await navigator.serviceWorker.getRegistrations();
-  await Promise.all(registrations.map(registration => registration.unregister()));
-  const names = (await caches.keys()).filter(key => key.startsWith(OFFLINE_CACHE_PREFIX));
-  await Promise.all(names.map(name => caches.delete(name)));
-}
-
 // Adds the web app manifest and registers the service worker, which only work over http(s); opened from
-// disk the site is offline already. The first install says when the site works offline.
+// disk the site is offline already. The first install says when the site works offline; later versions
+// are announced by the update notice (watchForUpdates).
 export function installOffline(): void {
   if (location.protocol.startsWith('http')) {
     const manifest = document.createElement('link');
@@ -72,7 +67,8 @@ export function installOffline(): void {
   }
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
     const firstInstall = !navigator.serviceWorker.controller;
-    navigator.serviceWorker.register('sw.js').then(registration => {
+    watchForUpdates();
+    registerWorker().then(registration => {
       const worker = registration.installing;
       if (!worker || !firstInstall) return;
       // The news never hides another message (such as one offering to undo).

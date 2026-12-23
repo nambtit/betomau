@@ -13,6 +13,8 @@ declare global {
     BCB_FONT?: string;
     /** Site version, the publish time as yyyymmddHHMM on a 24-hour clock, e.g. "202612211418" (assets/version.js). */
     BCB_VERSION?: string;
+    /** True while assets/refresh.js resets the site for a ?refresh link; the app does not start then. */
+    BCB_REFRESHING?: boolean;
     /** Photo engine WebAssembly module, base64 (assets/photo-wasm.js). */
     BCB_PHOTO_WASM?: string;
     BCB_REGIONS?: { mapDrawing: typeof import('../regions.ts').mapDrawing };

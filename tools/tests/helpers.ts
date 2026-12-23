@@ -468,3 +468,27 @@ export async function expectPanelFitsScreen(page: Page, label: string): Promise<
   await expect(lastControl, `${label}: last control`).toBeInViewport({ ratio: 1 });
   await expect(page.locator('.panel-box [role="tablist"]'), `${label}: tabs`).toBeInViewport({ ratio: 1 });
 }
+
+// The number the grown-up check of kid mode asks to tap.
+export async function gateNumber(page: Page): Promise<string> {
+  const title = await page.locator('.kid-gate #kid-gate-title').textContent();
+  const digit = title?.match(/\d/)?.[0];
+  if (digit === undefined) throw new Error(`the grown-up check names no number: ${title}`);
+  return digit;
+}
+
+// Taps the number the grown-up check of kid mode asks for.
+export async function passGate(page: Page): Promise<void> {
+  await page.locator(`.kid-gate [data-gate="${await gateNumber(page)}"]`).click();
+}
+
+// Leaves kid mode the way a grown-up does: Escape (repeated, because in full screen the browser takes
+// the first one to leave full screen) opens the check, then the named number is tapped.
+export async function leaveKidMode(page: Page): Promise<void> {
+  await expect.poll(async () => {
+    if (!(await page.locator('.kid-gate').isVisible())) await page.keyboard.press('Escape');
+    return page.locator('.kid-gate').isVisible();
+  }).toBe(true);
+  await passGate(page);
+  await expect(page.locator('.kid-mode')).toHaveCount(0);
+}

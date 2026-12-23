@@ -12,6 +12,7 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
 const ENTRIES: Array<[source: string, output: string, minify: boolean]> = [
+  ['src/entries/refresh.ts', 'assets/refresh.js', false],
   ['src/entries/app.ts', 'assets/app.js', false],
   ['src/entries/regions.ts', 'assets/regions.js', false],
   ['src/entries/pdf-vector.ts', 'assets/pdf-vector.js', false],
