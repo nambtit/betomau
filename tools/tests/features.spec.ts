@@ -127,7 +127,7 @@ test.describe('coloring', () => {
     await expect(page.locator('#sheet [data-fill-layer] path')).toHaveCount(1);
   });
 
-  test('kid mode shows every color and the eraser, with no zoom buttons', async ({ page }) => {
+  test('kid mode shows every color and the eraser, and zoom buttons', async ({ page }) => {
     await seed(page, { lang: 'vi', kidTip: true });
     await page.goto('./#/p/pets/kitten');
     await expect(sheet(page)).toBeVisible();
@@ -138,7 +138,55 @@ test.describe('coloring', () => {
     for (const swatch of await swatches.all()) await expect(swatch).toBeInViewport({ ratio: 0.95 });
     await expect(page.locator('.kid-palette .eraser')).toHaveAttribute('aria-label', 'Tẩy');
     await expect(page.locator('.kid-palette [data-color="#ff4d4d"]')).toHaveAttribute('aria-label', 'Đỏ');
-    await expect(page.locator('[data-kid^="zoom"]')).toHaveCount(0);
+    expect(await page.locator('.kid-actions [data-kid-tool]').evaluateAll(buttons => buttons.map(button => button.getAttribute('aria-label')))).toEqual(['Thu nhỏ', 'Phóng to']);
+  });
+
+  test('kid mode zooms the drawing within its frame, from the size that fits up to 3 times, clear of the bar', async ({ page }) => {
+    await seed(page, { lang: 'vi', kidTip: true });
+    await page.goto('./#/p/pets/kitten');
+    await expect(sheet(page)).toBeVisible();
+    await page.locator('#tab-color').click();
+    await page.locator('[data-action="kid-mode"]').click();
+    const frame = page.locator('.kid-zoom');
+    const tools = page.locator('.kid-tools');
+    const zoomIn = tools.locator('[data-kid-tool="in"]');
+    const zoomOut = tools.locator('[data-kid-tool="out"]');
+    // The drawing's size as a multiple of its frame's.
+    const scale = async () => {
+      const frameBox = await boxOf(frame);
+      return Math.round(((await boxOf(frame.locator('svg'))).width / frameBox.width) * 1000) / 1000;
+    };
+    const frameBefore = await boxOf(frame);
+    expect(await scale()).toBe(1);
+    await zoomOut.click();
+    expect(await scale()).toBe(1);
+    await zoomIn.click();
+    expect(await scale()).toBe(1.25);
+    for (let i = 0; i < 8; i++) await zoomIn.click();
+    expect(await scale()).toBe(3);
+    // Zoomed in, the drawing scrolls inside its frame: the frame keeps its place, clear of the buttons.
+    expect(await boxOf(frame)).toEqual(frameBefore);
+    expect(await frame.evaluate(element => element.scrollWidth > element.clientWidth)).toBe(true);
+    const toolsBox = await boxOf(tools);
+    const stageBox = await boxOf(page.locator('.kid-stage'));
+    expect(toolsBox.y >= stageBox.y + stageBox.height || toolsBox.x >= stageBox.x + stageBox.width).toBe(true);
+    // A tap on the zoomed drawing still fills the area under it, once scrolled into the frame.
+    await page.locator('.kid-palette [data-color="#ff9f1c"]').click();
+    const target = await areaTarget(page, '.kid-zoom svg');
+    await frame.evaluate((element, point) => {
+      const box = element.getBoundingClientRect();
+      element.scrollBy(point.x - (box.x + box.width / 2), point.y - (box.y + box.height / 2));
+    }, target);
+    const point = await areaTarget(page, '.kid-zoom svg');
+    expect(point.x).toBeGreaterThan(frameBefore.x);
+    expect(point.x).toBeLessThan(frameBefore.x + frameBefore.width);
+    expect(point.y).toBeGreaterThan(frameBefore.y);
+    expect(point.y).toBeLessThan(frameBefore.y + frameBefore.height);
+    await page.mouse.click(point.x, point.y);
+    await expect(page.locator('.kid-zoom [data-fill-layer] path')).toHaveCount(1);
+    await zoomOut.focus();
+    for (let i = 0; i < 8; i++) await page.keyboard.press('Enter');
+    expect(await scale()).toBe(1);
   });
 
   test('a tap on the exit control says how to leave; a 2 second hold opens the grown-up check', async ({ page }) => {

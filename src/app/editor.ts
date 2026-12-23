@@ -1,44 +1,26 @@
 // ----- page editor -----
 // The page of one drawing: its sheet, and a panel with tabs to print, color and customize it.
 import { categoryById, loadDrawing, MY_CATEGORY, pageById, pageId, pages } from './catalog.ts';
-import { bindPalette, colorAt, coloring, createPainter, createStepHistory, type Painter, PALETTE, paint, paletteMarkup, recordStep, redoStep, setColoring, SHAPES, undoStep } from './coloring.ts';
+import { bindPalette, colorAt, coloring, createPainter, createStepHistory, type Painter, paint, recordStep, redoStep, setColoring, SHAPES, undoStep } from './coloring.ts';
 import { app, byId, download, esc, find, narrowQuery, query, queryAll, serialize, toast } from './dom.ts';
+import { bindPanelTabs, colorToolsMarkup, fitEditorToScreen, formatLinksMarkup, panelMarkup, placeEditorParts, sheetOptionsMarkup, storedPanelTab } from './editor-panel.ts';
 import { type Font, loadLettering } from './fonts.ts';
 import { openRandomPicture } from './gallery.ts';
-import { categoryName, nameOf, otherName, type StringKey, t } from './i18n.ts';
+import { categoryName, nameOf, otherName, t } from './i18n.ts';
 import { ICONS } from './icons.ts';
 import { openKidMode } from './kid-mode.ts';
 import { deleteMyPages, myPages } from './my-pages.ts';
 import { go } from './nav.ts';
-import { bindOptions, optionsMarkup, twoLabels } from './options.ts';
+import { bindOptions, twoLabels } from './options.ts';
 import { printList, togglePrintList } from './print-list.ts';
 import { downloadPdf, printButtonsMarkup, printSheets, printTipMarkup, svgToPng } from './printing.ts';
 import { resetSettings, saveSettings } from './settings.ts';
 import { buildSheet } from './sheet.ts';
 import { speakName, speechSupported } from './speech.ts';
 import { session } from './storage.ts';
-import type { PanelTab } from './types.ts';
-
-const isPanelTab = (value: unknown): value is PanelTab => value === 'print' || value === 'color' || value === 'custom';
-
-// The panel's tabs as [tab, icon, label].
-const PANEL_TABS: Array<[PanelTab, string, StringKey]> = [['print', ICONS.print, 'tabPrint'], ['color', ICONS.brush, 'tabColor'], ['custom', ICONS.sliders, 'tabCustom']];
 
 // Coloring steps of the open editor.
 let editorSteps = createStepHistory();
-
-// Places the editor's parts for the screen width: on narrow screens the child-name field sits under the
-// sheet and the print bar outside the tabs (it is fixed to the bottom of the screen, so it must not be
-// hidden with the print tab); elsewhere both sit in their tabs.
-export function placeEditorParts(): void {
-  const narrow = narrowQuery.matches;
-  const field = app.querySelector('.editor .name-field');
-  const nameSlot = app.querySelector(narrow ? '#quick-name' : '#name-slot');
-  if (field && nameSlot && field.parentElement !== nameSlot) nameSlot.append(field);
-  const bar = app.querySelector('.editor .action-bar');
-  const barSlot = app.querySelector(narrow ? '#sticky-slot' : '#print-slot');
-  if (bar && barSlot && bar.parentElement !== barSlot) barSlot.append(bar);
-}
 
 // The label of the editor's print list button, long and short.
 const listButtonInner = (on: boolean): string => `${on ? ICONS.check : ICONS.plus}${twoLabels(t(on ? 'inList' : 'addToList'), t(on ? 'inListShort' : 'addToListShort'))}`;
@@ -74,46 +56,19 @@ export async function renderPage(id: string): Promise<void> {
           <div class="sheet-wrap"><div class="sheet${coloring ? ' coloring' : ''}" id="sheet"><p class="empty">${esc(t('loading'))}</p></div></div>
           <div class="quick-name box" id="quick-name"></div>
         </div>
-        <aside class="panel">
-          <div id="sticky-slot"></div>
-          <div class="box panel-box">
-            <div class="tabs" role="tablist" aria-label="${esc(t('panelTabs'))}">
-              ${PANEL_TABS.map(([tab, icon, key]) =>
-              `<button type="button" role="tab" id="tab-${tab}" data-tab="${tab}" aria-controls="tabpanel-${tab}" aria-selected="false" tabindex="-1">${icon}<span>${esc(t(key))}</span></button>`).join('')}
-            </div>
-            <div class="tabpanel actions" role="tabpanel" id="tabpanel-print" aria-labelledby="tab-print" data-panel="print">
-              <div id="print-slot">
-                <div class="action-bar">
-                  ${printButtonsMarkup('print', 'pdf', twoLabels(t('print'), t('printShort')), twoLabels(t('downloadPdf'), t('pdfShort')), [t('print'), t('downloadPdf')])}
-                  <button type="button" class="btn ${inList ? 'btn-green' : 'btn-ghost'}" data-action="toggle-list" aria-pressed="${inList}" aria-label="${esc(t(inList ? 'inList' : 'addToList'))}">${listButtonInner(inList)}</button>
-                </div>
-              </div>
-              ${printTipMarkup()}
-              <div class="format-links">
-                <span>${esc(t('otherFormats'))}:</span>
-                <button type="button" class="btn btn-link" data-action="png">${ICONS.image}${esc(t('savePicture'))}</button>
-                <button type="button" class="btn btn-link" data-action="svg">${ICONS.download}SVG</button>
-              </div>
-              ${isMine ? `<div class="row"><button type="button" class="btn btn-ghost" data-action="delete-mine">${ICONS.trash}${esc(t('deletePage'))}</button></div>` : ''}
-            </div>
-            <div class="tabpanel" role="tabpanel" id="tabpanel-color" aria-labelledby="tab-color" data-panel="color" hidden>
-              <div class="row"><button type="button" class="btn btn-green btn-big" data-action="kid-mode">${ICONS.expand}${esc(t('kidMode'))}</button></div>
-              <p class="hint">${esc(t('colorHint'))}</p>
-              <div class="palette" role="group" aria-label="${esc(t('colorOnScreen'))}">${paletteMarkup(PALETTE)}</div>
-              <div class="row color-steps">
-                <button type="button" class="btn btn-ghost" data-action="undo">${ICONS.undo}${esc(t('undo'))}</button>
-                <button type="button" class="btn btn-ghost" data-action="redo">${ICONS.redo}${esc(t('redo'))}</button>
-                <button type="button" class="btn btn-ghost" data-action="clear">${ICONS.trash}${esc(t('clearColors'))}</button>
-              </div>
-            </div>
-            <div class="tabpanel" role="tabpanel" id="tabpanel-custom" aria-labelledby="tab-custom" data-panel="custom" hidden>
-              ${optionsMarkup(['title', 'name', 'label', 'praise', 'frame', 'paper'], [page])}
-              <div class="opt"><button type="button" class="btn btn-ghost" data-action="reset">${esc(t('resetOptions'))}</button></div>
-            </div>
-          </div>
-        </aside>
+        ${panelMarkup({
+          actionBar: `${printButtonsMarkup('print', 'pdf', twoLabels(t('print'), t('printShort')), twoLabels(t('downloadPdf'), t('pdfShort')), [t('print'), t('downloadPdf')])}
+                  <button type="button" class="btn ${inList ? 'btn-green' : 'btn-ghost'}" data-action="toggle-list" aria-pressed="${inList}" aria-label="${esc(t(inList ? 'inList' : 'addToList'))}">${listButtonInner(inList)}</button>`,
+          print: `${printTipMarkup()}
+              ${formatLinksMarkup(`<button type="button" class="btn btn-link" data-action="png">${ICONS.image}${esc(t('savePicture'))}</button>
+                <button type="button" class="btn btn-link" data-action="svg">${ICONS.download}SVG</button>`)}
+              ${isMine ? `<div class="row"><button type="button" class="btn btn-ghost" data-action="delete-mine">${ICONS.trash}${esc(t('deletePage'))}</button></div>` : ''}`,
+          color: colorToolsMarkup(t('colorHint')),
+          custom: sheetOptionsMarkup(page),
+        })}
       </div>`;
   placeEditorParts();
+  fitEditorToScreen();
 
   app.querySelector('[data-action="another"]')?.addEventListener('click', () => openRandomPicture(id));
   app.querySelector('[data-action="speak"]')?.addEventListener('click', () => speakName(page));
@@ -156,34 +111,13 @@ export async function renderPage(id: string): Promise<void> {
   };
 
   // The panel's tabs (print, color, customize); tapping the sheet colors only while the color tab is
-  // open. The open tab lasts for this visit.
-  const tabButtons = queryAll(app, '.tabs [role="tab"]', HTMLElement);
-  const selectTab = (tab: PanelTab, focus = false): void => {
-    for (const button of tabButtons) {
-      const selected = button.dataset.tab === tab;
-      button.setAttribute('aria-selected', String(selected));
-      button.tabIndex = selected ? 0 : -1;
-      if (selected && focus) button.focus();
-    }
-    queryAll(app, '.tabpanel', HTMLElement).forEach(panel => { panel.hidden = panel.dataset.panel !== tab; });
-    session.set('panelTab', tab);
+  // open. The open tab lasts for this visit; the color tab opens while coloring is on, else the print
+  // tab unless the customize tab was open.
+  const selectTab = bindPanelTabs(app, 'panelTab', tab => {
     setColoring(tab === 'color');
     sheet.classList.toggle('coloring', tab === 'color');
-  };
-  tabButtons.forEach((button, i) => {
-    button.addEventListener('click', () => {
-      if (isPanelTab(button.dataset.tab)) selectTab(button.dataset.tab);
-    });
-    button.addEventListener('keydown', event => {
-      const moves: Record<string, number> = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabButtons.length - 1 };
-      const move = moves[event.key];
-      if (move === undefined) return;
-      event.preventDefault();
-      const tab = tabButtons[(move + tabButtons.length) % tabButtons.length]?.dataset.tab;
-      if (isPanelTab(tab)) selectTab(tab, true);
-    });
   });
-  selectTab(coloring ? 'color' : session.get('panelTab', 'print') === 'custom' ? 'custom' : 'print');
+  selectTab(coloring ? 'color' : storedPanelTab('panelTab') === 'custom' ? 'custom' : 'print');
   // A tap on the sheet outside the color tab opens it and says how to color.
   sheet.addEventListener('click', event => {
     if (coloring) {

@@ -318,9 +318,13 @@ details > summary { display: flex; align-items: center; gap: 8px; min-height: 44
 details > summary::-webkit-details-marker { display: none; }
 details > summary::before { content: ""; width: 8px; height: 8px; flex: none; margin: 0 4px 0 2px; border-right: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor; transform: rotate(-45deg); transition: transform 0.15s ease; }
 details[open] > summary::before { transform: rotate(45deg); }
-/* Editor panel: three tabs (print, color, customize) over one box. */
-.panel-box { padding-top: 10px; container-type: inline-size; }
-.tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; margin-bottom: 14px; border-radius: 999px; background: #f6ede2; }
+/* Editor panel: three tabs (print, color, customize) over one box. The box is never taller than the panel
+   allows: the tabs stay at its top and the open tab panel scrolls inside it, with the box's side and bottom
+   padding inside the scrolling area so focus rings and swatch rings are not cut off. */
+.panel-box { display: flex; flex-direction: column; min-height: 0; padding-top: 10px; container-type: inline-size; }
+.box.panel-box { padding-bottom: 0; }
+.panel-box > .tabpanel { min-height: 0; overflow-y: auto; overscroll-behavior: contain; margin: 0 -16px; padding: 6px 16px 16px; }
+.tabs { flex: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; margin-bottom: 8px; border-radius: 999px; background: #f6ede2; }
 .tabs [role="tab"] {
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   min-width: 0; min-height: 44px; padding: 6px 4px; border: 0; border-radius: 999px; background: none;
@@ -365,7 +369,16 @@ details[open] > summary::before { transform: rotate(45deg); }
 .sheet.coloring { cursor: crosshair; }
 .sheet.coloring [data-colorable] * { cursor: pointer; }
 
-.panel { display: flex; flex-direction: column; gap: 14px; position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; overscroll-behavior: contain; padding-bottom: 4px; }
+/* The panel ends 12 px above the bottom of the screen while the page is at its top (--editor-top is the
+   editor's distance from the top of the document), and keeps that height while it sticks under the top
+   bar. */
+.panel {
+  display: flex; flex-direction: column; gap: 14px; position: sticky; top: 84px;
+  max-height: max(320px, calc(100vh - var(--editor-top, 100px) - 12px));
+}
+@supports (height: 100dvh) {
+  .panel { max-height: max(320px, calc(100dvh - var(--editor-top, 100px) - 12px)); }
+}
 .box { padding: 16px; border: 2px solid var(--line); border-radius: var(--radius); background: #fff; }
 .box h3 { margin: 0 0 10px; font-size: 16px; display: flex; align-items: center; justify-content: space-between; }
 .box .row { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -549,13 +562,17 @@ details[open] > summary::before { transform: rotate(45deg); }
   -webkit-touch-callout: none;
 }
 .kid-stage { overflow: auto; display: flex; padding: 12px; touch-action: manipulation; }
-.kid-zoom { flex: none; margin: auto; background: #fff; border-radius: 18px; box-shadow: 0 8px 30px rgba(80, 50, 20, 0.15); }
-.kid-zoom svg { width: 100%; height: 100%; }
+/* The drawing's frame; a zoomed drawing (--kid-zoom above 1) scrolls inside it. */
+.kid-zoom { flex: none; margin: auto; overflow: auto; overscroll-behavior: contain; background: #fff; border-radius: 18px; box-shadow: 0 8px 30px rgba(80, 50, 20, 0.15); }
+.kid-zoom svg { width: calc(100% * var(--kid-zoom, 1)); height: calc(100% * var(--kid-zoom, 1)); }
 .kid-zoom [data-colorable] * { cursor: pointer; }
 .kid-bar { min-width: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 16px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 2px solid var(--line); }
 .kid-palette { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 4px; max-width: min(100%, 720px); }
 .kid-palette .swatch { flex: none; width: 52px; height: 52px; }
-.kid-actions { display: flex; gap: 8px; }
+.kid-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+/* Turn buttons, a small gap, then zoom buttons; the group wraps under undo and redo as a whole. */
+.kid-tools { display: flex; gap: inherit; }
+.kid-tools [data-kid-tool="out"]:not(:first-child) { margin-left: 10px; }
 .kid-actions button { position: relative; width: 56px; height: 56px; border: 2px solid var(--line); border-radius: 50%; background: #fff; cursor: pointer; display: grid; place-items: center; }
 .kid-actions svg { width: 26px; height: 26px; fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
@@ -630,6 +647,85 @@ details[open] > summary::before { transform: rotate(45deg); }
   .kid-actions button { width: 50px; height: 50px; }
   .kid-palette { gap: 7px; max-width: 340px; }
   .kid-palette .swatch { width: 48px; height: 48px; }
+}
+
+/* ---------- 3D coloring ---------- */
+
+.three-d-card { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 14px 0 26px; padding: 12px 16px; border: 2px solid var(--line); border-radius: var(--radius); background: #fff; color: inherit; text-decoration: none; }
+.three-d-card:hover { box-shadow: var(--shadow); }
+.three-d-previews { display: flex; gap: 6px; }
+.three-d-previews img { width: 72px; height: 72px; }
+.three-d-text { display: grid; gap: 2px; flex: 1 1 220px; }
+.three-d-text strong { display: flex; align-items: center; gap: 8px; font-family: var(--kid-font); font-weight: 800; font-size: 24px; }
+.three-d-text strong svg { width: 26px; height: 26px; flex: none; fill: none; stroke: var(--accent-strong); stroke-width: 2; stroke-linejoin: round; }
+.three-d-text small { color: var(--muted); font-size: 15px; }
+.three-d-intro { max-width: 70ch; margin-bottom: 14px; font-size: 15px; }
+.model-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+.model-card { display: grid; justify-items: center; gap: 4px; padding: 12px; border: 2px solid var(--line); border-radius: var(--radius); background: #fff; color: inherit; text-decoration: none; transition: transform 0.15s; }
+.model-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.model-card img { width: 100%; max-width: 240px; height: auto; aspect-ratio: 1; }
+.model-card strong { font-size: 18px; }
+.model-card small { color: var(--muted); }
+
+.stage-col { min-width: 0; display: grid; gap: 8px; align-content: start; container: stage-col / inline-size; }
+/* The stage and its turn and zoom buttons share .stage-space: as wide as the column and as tall as the
+   screen below the editor's top (--editor-top) down to a 12 px margin, but no taller than a square stage
+   with a row of buttons under it needs. Small viewport units keep the size steady while a phone's browser
+   bars come and go. When that space is at least as wide as it is tall (two-column layouts only), the
+   buttons stand in a column at the stage's right and the stage takes the whole height; otherwise they
+   sit in a row under it. Either way the stage is square when the width limits it and up to 4/3 as wide as
+   tall otherwise: the model fits the shorter side, so a wider stage leaves it as large with room to
+   turn. */
+.stage-space {
+  --stage-space: max(296px, calc(100vh - var(--editor-top, 150px) - 12px));
+  container: stage-space / size;
+  height: min(var(--stage-space), 100cqw + 56px);
+}
+@supports (height: 100svh) {
+  .stage-space { --stage-space: max(296px, calc(100svh - var(--editor-top, 150px) - 12px)); }
+}
+.stage-home { display: flex; flex-direction: column; align-items: center; gap: 8px; height: 100%; }
+.stage3d {
+  position: relative;
+  flex: none;
+  width: min(100cqw, (100cqh - 56px) * 4 / 3);
+  height: min(100cqw, 100cqh - 56px);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(80, 50, 20, 0.14);
+  overflow: hidden;
+}
+.stage3d canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: pointer; }
+.stage3d canvas:focus-visible { outline-offset: -4px; border-radius: 18px; }
+.stage-message { position: absolute; inset: 0; display: grid; place-content: center; gap: 10px; margin: 0; padding: 24px; text-align: center; color: var(--muted); background: #fff; }
+.stage-message[hidden] { display: none; }
+/* Turn buttons, a small gap, then zoom buttons. */
+.stage-tools { display: flex; flex: none; gap: 8px; }
+.stage-tools [data-turn="out"] { margin-left: 10px; }
+.stage-tools button { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 2px solid var(--line); border-radius: 50%; background: #fff; cursor: pointer; }
+.stage-tools button:disabled { opacity: 0.4; cursor: default; }
+.stage-tools svg { width: 24px; height: 24px; fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (min-width: 700px) {
+  @container stage-space (min-aspect-ratio: 1) {
+    .stage-home { flex-direction: row; justify-content: center; }
+    .stage3d { width: min(100cqw - 56px, 100cqh * 4 / 3); height: 100cqh; }
+    .stage-tools { flex-direction: column; }
+    .stage-tools [data-turn="out"] { margin: 10px 0 0; }
+  }
+}
+.view-options { padding-top: 10px; border-top: 1px dashed var(--line); }
+.part-list > summary { font-size: 15px; }
+.part-buttons { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.part-button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 12px; border: 2px solid var(--line); border-radius: 22px; background: #fff; font-size: 14px; cursor: pointer; }
+.part-button .dot { width: 18px; height: 18px; flex: none; border: 2px solid var(--ink); border-radius: 50%; }
+.kid-stage > .stage3d { flex: none; min-width: 0; margin: auto; }
+
+/* Phones: the stage and its buttons also stay above the print bar fixed to the bottom of the screen. */
+@media (max-width: 699px) {
+  .stage-space { --stage-space: max(256px, calc(100vh - var(--editor-top, 150px) - 88px - env(safe-area-inset-bottom))); }
+  @supports (height: 100svh) {
+    .stage-space { --stage-space: max(256px, calc(100svh - var(--editor-top, 150px) - 88px - env(safe-area-inset-bottom))); }
+  }
 }
 
 /* ---------- print list ---------- */
@@ -710,7 +806,8 @@ details[open] > summary::before { transform: rotate(45deg); }
    to the bottom of the screen; topic chips become one scrolling row. */
 @media (max-width: 699px) {
   .editor { grid-template-columns: 1fr; }
-  .panel { position: static; max-height: none; overflow: visible; }
+  .panel { position: static; max-height: none; }
+  .panel-box > .tabpanel { overflow: visible; }
   .action-bar {
     position: fixed;
     left: 0;
@@ -725,6 +822,7 @@ details[open] > summary::before { transform: rotate(45deg); }
     box-shadow: 0 -4px 16px rgba(80, 50, 20, 0.08);
   }
   .action-bar > :first-child { grid-column: auto; }
+  .action-bar > :only-child { grid-column: 1 / -1; }
   .action-bar .btn, .action-bar .btn-big { min-height: 50px; padding: 6px 8px; font-size: 16px; gap: 6px; }
   .action-bar .label-long { display: none; }
   .action-bar .label-short { display: inline; }
@@ -769,5 +867,5 @@ details[open] > summary::before { transform: rotate(45deg); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
   .btn:active, .swatch.active { transform: none; }
-  .card:hover, .category-card:hover { transform: none; }
+  .card:hover, .category-card:hover, .model-card:hover { transform: none; }
 }

@@ -5,6 +5,7 @@ import { pageId } from './catalog.ts';
 import { ICONS } from './icons.ts';
 import { lang, t } from './i18n.ts';
 import { session } from './storage.ts';
+import { clientToUser } from './svg-geometry.ts';
 import type { Fill, Page } from './types.ts';
 
 // Names of the coloring palette colors, Vietnamese then English.
@@ -43,9 +44,11 @@ const COLOR_NAMES: Record<string, [string, string]> = {
   '#1f1f1f': ['Đen', 'Black'],
 };
 
-const colorName = (color: string): string => COLOR_NAMES[color]?.[lang === 'vi' ? 0 : 1] ?? t('eraser');
+/** The name of a palette color in the site language; the eraser (and any other value) is named "Eraser". */
+export const colorName = (color: string): string => COLOR_NAMES[color]?.[lang === 'vi' ? 0 : 1] ?? t('eraser');
 
-const ERASER = '#ffffff';
+/** The eraser's swatch value: erasing gives a shape back its uncolored look. */
+export const ERASER = '#ffffff';
 // The editor offers all 32 named colors and the eraser, ordered by color family.
 export const PALETTE = [...Object.keys(COLOR_NAMES), ERASER];
 // Kid mode offers the 23 colors toddlers reach for most and the eraser, so every swatch fits in four
@@ -198,9 +201,8 @@ export function createPainter(page: Page, drawingSvg: SVGSVGElement, drawing: st
     ready,
     // The drawing point under a click, or null when the click is outside the drawing.
     pointFrom(event) {
-      const matrix = drawingSvg.getScreenCTM();
-      if (!matrix) return null;
-      const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
+      const point = clientToUser(drawingSvg, event.clientX, event.clientY);
+      if (!point) return null;
       return point.x < 0 || point.y < 0 || point.x > 800 || point.y > 800 ? null : point;
     },
     // Fills the area at a drawing point and returns the fill, or null when no area is there.

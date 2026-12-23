@@ -17,15 +17,18 @@
     "test": "playwright test",
     "test:install": "playwright install chromium firefox webkit",
     "build:photo": "node build-photo.ts",
+    "build:3d-thumbs": "node render-3d-thumbs.ts",
     "stamp-version": "node stamp-version.ts"
   },
   "dependencies": {
-    "opentype.js": "^1.3.4"
+    "opentype.js": "^1.3.4",
+    "three": "0.188.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "@types/opentype.js": "^1.3.10",
+    "@types/three": "0.188.0",
     "assemblyscript": "^0.28.21",
     "esbuild": "^0.28.2",
     "typescript": "^7.1.2"

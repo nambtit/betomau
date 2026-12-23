@@ -98,31 +98,6 @@
   }
   var narrowQuery = window.matchMedia("(max-width: 699px)");
 
-  // src/app/catalog.ts
-  var categories = [...window.CATALOG.categories];
-  var pages = [...window.CATALOG.pages];
-  var booklets = window.CATALOG.booklets;
-  function pageId(page) {
-    return `${page.c}/${page.s}`;
-  }
-  var pageById = new Map(pages.map((page) => [pageId(page), page]));
-  var categoryById = new Map(categories.map((category) => [category.id, category]));
-  var MY_CATEGORY = "my-pages";
-  var isLevel = (value) => value === 1 || value === 2 || value === 3;
-  var svgDataUrl = (inner) => `data:image/svg+xml;charset=utf-8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">${inner}</svg>`)}`;
-  var pageUrl = (page) => page.svg !== void 0 ? page.url ?? (page.url = svgDataUrl(page.svg)) : `pages/${page.c}/${page.s}.svg`;
-  var NON_PICTURE_CATEGORIES = /* @__PURE__ */ new Set(["letters-vi", "letters-en", "numbers", "shapes", MY_CATEGORY]);
-  var isPicturePage = (page) => !NON_PICTURE_CATEGORIES.has(page.c) && !page.c.startsWith("tracing-");
-  var bookletPages = (booklet) => booklet.pages.filter((id) => pageById.has(id));
-  async function loadDrawing(page) {
-    if (page.svg !== void 0) return page.svg;
-    const id = pageId(page);
-    if (!window.BCB_DRAWINGS?.[id]) await loadScript(`data/${page.c}.js`);
-    const drawing = window.BCB_DRAWINGS?.[id];
-    if (drawing === void 0) throw new Error(`Missing drawing ${id}`);
-    return drawing;
-  }
-
   // src/app/guards.ts
   var isRecord = (value) => typeof value === "object" && value !== null;
   var isDefined = (value) => value !== void 0;
@@ -225,6 +200,31 @@
     if (isNew) trimFills(FILLS_LIMIT);
   }
 
+  // src/app/catalog.ts
+  var categories = [...window.CATALOG.categories];
+  var pages = [...window.CATALOG.pages];
+  var booklets = window.CATALOG.booklets;
+  function pageId(page) {
+    return `${page.c}/${page.s}`;
+  }
+  var pageById = new Map(pages.map((page) => [pageId(page), page]));
+  var categoryById = new Map(categories.map((category) => [category.id, category]));
+  var MY_CATEGORY = "my-pages";
+  var isLevel = (value) => value === 1 || value === 2 || value === 3;
+  var svgDataUrl = (inner) => `data:image/svg+xml;charset=utf-8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">${inner}</svg>`)}`;
+  var pageUrl = (page) => page.svg !== void 0 ? page.url ?? (page.url = svgDataUrl(page.svg)) : `pages/${page.c}/${page.s}.svg`;
+  var NON_PICTURE_CATEGORIES = /* @__PURE__ */ new Set(["letters-vi", "letters-en", "numbers", "shapes", MY_CATEGORY]);
+  var isPicturePage = (page) => !NON_PICTURE_CATEGORIES.has(page.c) && !page.c.startsWith("tracing-");
+  var bookletPages = (booklet) => booklet.pages.filter((id) => pageById.has(id));
+  async function loadDrawing(page) {
+    if (page.svg !== void 0) return page.svg;
+    const id = pageId(page);
+    if (!window.BCB_DRAWINGS?.[id]) await loadScript(`data/${page.c}.js`);
+    const drawing = window.BCB_DRAWINGS?.[id];
+    if (drawing === void 0) throw new Error(`Missing drawing ${id}`);
+    return drawing;
+  }
+
   // src/app/icons.ts
   var ICONS = {
     print: '<svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>',
@@ -248,7 +248,12 @@
     book: '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7"/></svg>',
     gear: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>',
     image: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg>',
-    upload: '<svg viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5M4 21h16"/></svg>'
+    upload: '<svg viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5M4 21h16"/></svg>',
+    rotateLeft: '<svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>',
+    rotateRight: '<svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg>',
+    zoomIn: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M11 8v6M8 11h6M21 21l-5-5"/></svg>',
+    zoomOut: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M21 21l-5-5"/></svg>',
+    cube: '<svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg>'
   };
 
   // src/app/i18n.ts
@@ -491,7 +496,32 @@
     photoFew: "Tranh có rất ít vùng để tô. Hãy kéo khung sát quanh đồ vật hoặc chọn độ chi tiết cao hơn.",
     photoMany: 'Tranh có nhiều mảnh nhỏ. Hãy thử ảnh có nền trơn hơn, khung sát hơn hoặc độ chi tiết "Đơn giản".',
     photoResultLabel: "Tranh tô màu vẽ từ ảnh",
-    version: "Phiên bản"
+    version: "Phiên bản",
+    threeD: "Tô màu 3D",
+    threeDCard: "Xoay hình và chạm để tô: con bò, con mèo, ngôi nhà, xe ô tô.",
+    threeDIntro: "Chọn một hình. Kéo để xoay, chụm hai ngón hoặc lăn chuột để phóng to, chạm vào từng phần để tô màu. In ra được hình vẽ nét của góc nhìn đang xem.",
+    threeDView: "Hình 3D để tô màu. Kéo để xoay, chụm hai ngón để phóng to, chạm để tô. Phím mũi tên để xoay, phím + và - để phóng to, thu nhỏ.",
+    threeDHint: "Chạm để tô màu, kéo để xoay hình.",
+    modelOf: "Hình {i}/{n}",
+    prevModel: "Hình trước",
+    nextModel: "Hình tiếp",
+    rotateLeft: "Xoay trái",
+    rotateRight: "Xoay phải",
+    zoomIn: "Phóng to",
+    zoomOut: "Thu nhỏ",
+    shading: "Đổ bóng",
+    autoTurn: "Tự xoay khi bé nghỉ tay",
+    partList: "Các phần của hình (dùng bàn phím)",
+    partColored: "Đã tô {part}: {color}",
+    partErased: "Đã xóa màu {part}",
+    print3d: "In trang tô",
+    savePage3d: "Lưu trang tô (PNG)",
+    saveColored3d: "Lưu ảnh đã tô",
+    webglError: "Máy hoặc trình duyệt này chưa hiển thị được hình 3D (cần WebGL 2). Hãy thử trình duyệt khác.",
+    colored3dTitle: "Hình 3D đã tô màu",
+    colored3dHelp: "Màu tô được giữ cho {n} hình 3D tô gần nhất; hình tô lâu nhất sẽ tự bị xóa màu.",
+    noColored3d: "Chưa có hình 3D nào được tô màu.",
+    clearAll3d: "Xóa màu tất cả hình 3D"
   };
   var EN = {
     brand: "Baby Coloring Book",
@@ -732,7 +762,32 @@
     photoFew: "The page has very few areas to color. Draw the box tighter around the object or choose more detail.",
     photoMany: 'The page has many small pieces. Try a plainer background, a tighter box or "Simple" detail.',
     photoResultLabel: "Coloring page drawn from the photo",
-    version: "Version"
+    version: "Version",
+    threeD: "3D coloring",
+    threeDCard: "Turn the model and tap to color: cow, cat, house, car.",
+    threeDIntro: "Pick a model. Drag to turn it, pinch or scroll to zoom, tap a part to color it. You can print a line drawing of the view you see.",
+    threeDView: "3D model to color. Drag to turn, pinch to zoom, tap to color. Arrow keys turn it, the + and - keys zoom in and out.",
+    threeDHint: "Tap to color, drag to turn the model.",
+    modelOf: "Model {i}/{n}",
+    prevModel: "Previous model",
+    nextModel: "Next model",
+    rotateLeft: "Turn left",
+    rotateRight: "Turn right",
+    zoomIn: "Zoom in",
+    zoomOut: "Zoom out",
+    shading: "Shading",
+    autoTurn: "Turn by itself when idle",
+    partList: "Parts of the model (keyboard)",
+    partColored: "{part} colored {color}",
+    partErased: "{part} erased",
+    print3d: "Print coloring page",
+    savePage3d: "Save coloring page (PNG)",
+    saveColored3d: "Save colored picture",
+    webglError: "This device or browser cannot show 3D models (WebGL 2 is needed). Try another browser.",
+    colored3dTitle: "Colored 3D models",
+    colored3dHelp: "Colors are kept for the {n} most recently colored 3D models; the oldest are cleared automatically.",
+    noColored3d: "No 3D model has been colored yet.",
+    clearAll3d: "Clear colors of all 3D models"
   };
   var STRINGS = { vi: VI, en: EN };
   var isLang = (value) => value === "vi" || value === "en";
@@ -757,6 +812,47 @@
       button.classList.toggle("active", button.dataset.lang === lang);
       button.setAttribute("aria-pressed", String(button.dataset.lang === lang));
     });
+  }
+
+  // src/app/svg-geometry.ts
+  function viewportTransform(svg) {
+    const x = svg.x.baseVal.value;
+    const y = svg.y.baseVal.value;
+    const matrix = new DOMMatrix([1, 0, 0, 1, x, y]);
+    const viewBox = svg.hasAttribute("viewBox") ? svg.viewBox.baseVal : null;
+    if (!viewBox || viewBox.width <= 0 || viewBox.height <= 0) return matrix;
+    const width = svg.width.baseVal.value;
+    const height = svg.height.baseVal.value;
+    const { align, meetOrSlice } = svg.preserveAspectRatio.baseVal;
+    let scaleX = width / viewBox.width;
+    let scaleY = height / viewBox.height;
+    let shareX = 0;
+    let shareY = 0;
+    const alignIndex = align - SVGPreserveAspectRatio.SVG_PRESERVEASPECTRATIO_XMINYMIN;
+    if (alignIndex >= 0 && alignIndex <= 8) {
+      const slice = meetOrSlice === SVGPreserveAspectRatio.SVG_MEETORSLICE_SLICE;
+      scaleX = scaleY = slice ? Math.max(scaleX, scaleY) : Math.min(scaleX, scaleY);
+      shareX = alignIndex % 3 / 2;
+      shareY = Math.floor(alignIndex / 3) / 2;
+    }
+    const offsetX = (width - viewBox.width * scaleX) * shareX - viewBox.x * scaleX;
+    const offsetY = (height - viewBox.height * scaleY) * shareY - viewBox.y * scaleY;
+    return matrix.multiply(new DOMMatrix([scaleX, 0, 0, scaleY, offsetX, offsetY]));
+  }
+  function userToClient(svg) {
+    const parent = svg.parentNode;
+    if (!svg.ownerSVGElement || !(parent instanceof SVGGraphicsElement)) return screenMatrix(svg);
+    const parentMatrix = parent instanceof SVGSVGElement ? userToClient(parent) : screenMatrix(parent);
+    return parentMatrix ? parentMatrix.multiply(viewportTransform(svg)) : null;
+  }
+  function screenMatrix(element) {
+    const matrix = element.getScreenCTM();
+    return matrix ? DOMMatrix.fromMatrix(matrix) : null;
+  }
+  function clientToUser(svg, clientX, clientY) {
+    const matrix = userToClient(svg);
+    if (!matrix || !matrix.is2D || matrix.a * matrix.d - matrix.b * matrix.c === 0) return null;
+    return new DOMPoint(clientX, clientY).matrixTransform(matrix.inverse());
   }
 
   // src/app/coloring.ts
@@ -910,9 +1006,8 @@
       ready,
       // The drawing point under a click, or null when the click is outside the drawing.
       pointFrom(event) {
-        const matrix = drawingSvg.getScreenCTM();
-        if (!matrix) return null;
-        const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
+        const point = clientToUser(drawingSvg, event.clientX, event.clientY);
+        if (!point) return null;
         return point.x < 0 || point.y < 0 || point.x > 800 || point.y > 800 ? null : point;
       },
       // Fills the area at a drawing point and returns the fill, or null when no area is there.
@@ -1112,109 +1207,6 @@
     return Promise.all([loadFont(), settings.labelStyle === "dotted" ? strokeFontPromise : null]).then(([font]) => font);
   }
 
-  // src/app/print-list.ts
-  var printList = [];
-  var printBooklets = [];
-  var setPrintList = (ids) => {
-    printList = ids;
-  };
-  var setPrintBooklets = (ids) => {
-    printBooklets = ids;
-  };
-  function loadPrintList() {
-    const storedList = store.get("printList", []);
-    printList = Array.isArray(storedList) ? [...new Set(storedList.filter(isString))].filter((id) => pageById.has(id)) : [];
-    const storedBooklets = store.get("printBooklets", []);
-    printBooklets = Array.isArray(storedBooklets) ? storedBooklets.filter(isString).filter((id) => booklets.some((b) => b.id === id)) : [];
-  }
-  var savePrintList = () => {
-    if (!printList.length) printBooklets = [];
-    store.set("printList", printList.length ? printList : null);
-    store.set("printBooklets", printBooklets.length ? printBooklets : null);
-    byId("print-count", HTMLElement).textContent = String(printList.length);
-  };
-  function togglePrintList(id) {
-    const index = printList.indexOf(id);
-    if (index >= 0) {
-      printList.splice(index, 1);
-      toast(t("removed"));
-    } else {
-      printList.push(id);
-      toast(t("added"));
-    }
-    savePrintList();
-    return index < 0;
-  }
-  function addToPrintList(ids) {
-    const added = ids.filter((id) => pageById.has(id) && !printList.includes(id));
-    printList.push(...added);
-    savePrintList();
-    return added.length;
-  }
-  var bookletInList = (booklet) => bookletPages(booklet).every((id) => printList.includes(id));
-  function addBookletToPrintList(booklet, ids = bookletPages(booklet)) {
-    const added = addToPrintList(ids);
-    if (added) {
-      printBooklets = [...printBooklets.filter((id) => id !== booklet.id), booklet.id];
-      savePrintList();
-    }
-    return added;
-  }
-  function printListBooklet() {
-    for (const id of [...printBooklets].reverse()) {
-      const booklet = booklets.find((b) => b.id === id);
-      if (booklet && printList.some((pageInList) => booklet.pages.includes(pageInList))) return booklet;
-    }
-    return null;
-  }
-  var printListTitle = () => {
-    const booklet = printListBooklet();
-    return booklet ? bookletName(booklet) : "";
-  };
-  var printListCoverIds = () => printListBooklet()?.pages ?? [];
-  var printListCoverTitle = () => settings.coverTitle.trim() || printListTitle();
-
-  // src/app/cards.ts
-  var addButtonLabel = (page, on) => t(on ? "removeNamed" : "addNamed", { name: nameOf(page) });
-  function cardMarkup(page) {
-    const id = pageId(page);
-    const on = printList.includes(id);
-    const label = addButtonLabel(page, on);
-    return `<div class="card">
-      <span class="level level-${page.l}">${esc(t(`badge${page.l}`))}</span>
-      <a class="thumb" href="#/p/${esc(id)}"><img src="${esc(pageUrl(page))}" alt="${esc(nameOf(page))}" loading="lazy" decoding="async"></a>
-      <div class="meta">
-        <span class="name">${esc(nameOf(page))}<small>${esc(otherName(page))}</small></span>
-        <button type="button" class="add${on ? " on" : ""}" data-add="${esc(id)}" title="${esc(label)}" aria-label="${esc(label)}" aria-pressed="${on}">${on ? ICONS.check : ICONS.plus}</button>
-      </div>
-    </div>`;
-  }
-  function bindAddButtons(root) {
-    queryAll(root, "[data-add]", HTMLElement).forEach((button) => button.addEventListener("click", () => {
-      const id = button.dataset.add ?? "";
-      const page = pageById.get(id);
-      const on = togglePrintList(id);
-      button.classList.toggle("on", on);
-      button.innerHTML = on ? ICONS.check : ICONS.plus;
-      if (!page) return;
-      const label = addButtonLabel(page, on);
-      button.title = label;
-      button.setAttribute("aria-label", label);
-      button.setAttribute("aria-pressed", String(on));
-    }));
-  }
-
-  // src/app/nav.ts
-  var showView = () => {
-  };
-  function setViewHandler(handler) {
-    showView = handler;
-  }
-  function go(hash) {
-    if (location.hash === hash) showView();
-    else location.hash = hash;
-  }
-
   // src/app/lettering.ts
   var INK = "#222";
   var BUBBLE_SPACING = 0.05;
@@ -1349,8 +1341,8 @@
   var DRAWING_MAX_SCALE = 2.6;
   var DRAWING_PAD = 10;
   function drawingMarkup(page, inner, area) {
-    const inkBox = Array.isArray(page.b) && page.b.length === 4 ? page.b : [0, 0, 800, 800];
-    const [bx, by, bw, bh] = inkBox;
+    const inkBox2 = Array.isArray(page.b) && page.b.length === 4 ? page.b : [0, 0, 800, 800];
+    const [bx, by, bw, bh] = inkBox2;
     const viewBox = [bx - DRAWING_PAD, by - DRAWING_PAD, bw + 2 * DRAWING_PAD, bh + 2 * DRAWING_PAD];
     const scale = Math.max(0.01, Math.min(area.w / viewBox[2], area.h / viewBox[3], DRAWING_MAX_SCALE));
     const width = viewBox[2] * scale;
@@ -1576,6 +1568,305 @@
   }
   var bookletSheets = async (ids, coverTitle, coverIds) => (await buildSheets(ids, coverTitle, coverIds)).map((sheet) => sheet.svg);
 
+  // src/app/options.ts
+  var segMarkup = (key, label, options) => `<div class="seg" data-setting="${key}" role="group" aria-label="${esc(label)}">${options.map(([value, text]) => {
+    const active = String(settings[key]) === String(value) || key === "labelLang" && settings[key] === "auto" && value === lang;
+    return `<button type="button" data-value="${esc(value)}" class="${active ? "active" : ""}" aria-pressed="${active}">${esc(text)}</button>`;
+  }).join("")}</div>`;
+  var switchMarkup = (attributes, label, on, heading = false) => {
+    const tag = heading ? "h3" : "div";
+    return `<${tag} class="opt-title"><label class="switch-row"><span>${esc(label)}</span><span class="switch"><input type="checkbox" role="switch" ${attributes}${on ? " checked" : ""}><span></span></span></label></${tag}>`;
+  };
+  var fieldMarkup = (key, label, placeholder, maxLength, extraClass = "") => `<label class="field${extraClass ? ` ${extraClass}` : ""}"><span class="field-label">${esc(label)}</span><input type="text" data-text="${key}" value="${esc(settings[key])}" placeholder="${esc(placeholder)}" maxlength="${maxLength}"></label>`;
+  var twoLabels = (long, short) => `<span class="label-long" aria-hidden="true">${esc(long)}</span><span class="label-short" aria-hidden="true">${esc(short)}</span>`;
+  function optionsMarkup(parts, sheetPages, nameField = true) {
+    const has = (part) => parts.includes(part);
+    let out = "";
+    if (has("title")) out += `<div class="opt">${switchMarkup('data-toggle="header"', t("header"), settings.header)}${fieldMarkup("title", t("titleText"), defaultTitle(sheetPages), 40)}</div>`;
+    if (has("name")) out += `<div class="opt">${switchMarkup('data-toggle="nameLine"', t("nameLine"), settings.nameLine)}<div id="name-slot">${nameField ? fieldMarkup("childName", t("childNameLabel"), t("childName"), 30, "name-field") : ""}</div></div>`;
+    if (has("label")) {
+      out += `<div class="opt">
+        ${switchMarkup('data-toggle="label"', t("label"), settings.label)}
+        ${segMarkup("labelStyle", t("labelStyle"), [["outline", t("styleOutline")], ["dotted", t("styleDotted")], ["solid", t("styleSolid")]])}
+        ${segMarkup("labelLang", t("labelLang"), [["vi", t("langVi")], ["en", t("langEn")], ["both", t("langBoth")]])}
+        <label class="check"><input type="checkbox" data-toggle="upper"${settings.upper ? " checked" : ""}> ${esc(t("upper"))}</label>
+      </div>`;
+    }
+    if (has("praise")) {
+      out += `<div class="opt">
+        ${switchMarkup('data-toggle="footer"', t("footer"), settings.footer)}
+        ${fieldMarkup("footerText", t("footerTextLabel"), t("footerDefault"), 40)}
+        <label class="check"><input type="checkbox" data-toggle="stars"${settings.stars ? " checked" : ""}> ${esc(t("stars"))}</label>
+      </div>`;
+    }
+    if (has("frame")) out += `<div class="opt"><div class="opt-title">${esc(t("frame"))}</div>${segMarkup("frame", t("frame"), [["none", t("frameNone")], ["rounded", t("frameRounded")], ["double", t("frameDouble")], ["dashed", t("frameDashed")], ["stars", t("frameStars")]])}</div>`;
+    if (has("paper")) out += `<div class="opt"><div class="opt-title">${esc(t("paper"))}</div>${segMarkup("paper", t("paper"), [["a4", "A4"], ["letter", "Letter"]])}</div>`;
+    return out;
+  }
+  function bindOptions(root, changed) {
+    queryAll(root, "[data-toggle]", HTMLInputElement).forEach((input) => input.addEventListener("change", () => {
+      const key = input.dataset.toggle ?? "";
+      setToggle(key, input.checked);
+      saveSettings();
+      changed(key);
+    }));
+    queryAll(root, "[data-text]", HTMLInputElement).forEach((input) => input.addEventListener("input", () => {
+      const key = input.dataset.text ?? "";
+      setText(key, input.value);
+      saveSettings();
+      changed(key);
+    }));
+    queryAll(root, "[data-setting]", HTMLElement).forEach((group) => group.querySelectorAll("button").forEach((button) => button.addEventListener("click", () => {
+      const key = group.dataset.setting ?? "";
+      setChoice(key, button.dataset.value ?? "");
+      saveSettings();
+      group.querySelectorAll("button").forEach((b) => {
+        b.classList.toggle("active", b === button);
+        b.setAttribute("aria-pressed", String(b === button));
+      });
+      changed(key);
+    })));
+  }
+
+  // src/app/editor-panel.ts
+  var isPanelTab = (value) => value === "print" || value === "color" || value === "custom";
+  var PANEL_TABS = [["print", ICONS.print, "tabPrint"], ["color", ICONS.brush, "tabColor"], ["custom", ICONS.sliders, "tabCustom"]];
+  var panelMarkup = (content) => `
+        <aside class="panel">
+          <div id="sticky-slot"></div>
+          <div class="box panel-box">
+            <div class="tabs" role="tablist" aria-label="${esc(t("panelTabs"))}">
+              ${PANEL_TABS.map(([tab, icon, key]) => `<button type="button" role="tab" id="tab-${tab}" data-tab="${tab}" aria-controls="tabpanel-${tab}" aria-selected="false" tabindex="-1">${icon}<span>${esc(t(key))}</span></button>`).join("")}
+            </div>
+            <div class="tabpanel actions" role="tabpanel" id="tabpanel-print" aria-labelledby="tab-print" data-panel="print">
+              <div id="print-slot">
+                <div class="action-bar">
+                  ${content.actionBar}
+                </div>
+              </div>
+              ${content.print}
+            </div>
+            <div class="tabpanel" role="tabpanel" id="tabpanel-color" aria-labelledby="tab-color" data-panel="color" hidden>
+              ${content.color}
+            </div>
+            <div class="tabpanel" role="tabpanel" id="tabpanel-custom" aria-labelledby="tab-custom" data-panel="custom" hidden>
+              ${content.custom}
+            </div>
+          </div>
+        </aside>`;
+  var colorToolsMarkup = (hint) => `<div class="row"><button type="button" class="btn btn-green btn-big" data-action="kid-mode">${ICONS.expand}${esc(t("kidMode"))}</button></div>
+              <p class="hint">${esc(hint)}</p>
+              <div class="palette" role="group" aria-label="${esc(t("colorOnScreen"))}">${paletteMarkup(PALETTE)}</div>
+              <div class="row color-steps">
+                <button type="button" class="btn btn-ghost" data-action="undo">${ICONS.undo}${esc(t("undo"))}</button>
+                <button type="button" class="btn btn-ghost" data-action="redo">${ICONS.redo}${esc(t("redo"))}</button>
+                <button type="button" class="btn btn-ghost" data-action="clear">${ICONS.trash}${esc(t("clearColors"))}</button>
+              </div>`;
+  var formatLinksMarkup = (links) => `<div class="format-links">
+                <span>${esc(t("otherFormats"))}:</span>
+                ${links}
+              </div>`;
+  var sheetOptionsMarkup = (page) => `${optionsMarkup(["title", "name", "label", "praise", "frame", "paper"], [page])}
+              <div class="opt"><button type="button" class="btn btn-ghost" data-action="reset">${esc(t("resetOptions"))}</button></div>`;
+  function storedPanelTab(key) {
+    const tab = session.get(key, null);
+    return isPanelTab(tab) ? tab : null;
+  }
+  function bindPanelTabs(root, key, selected) {
+    const tabButtons = queryAll(root, '.tabs [role="tab"]', HTMLElement);
+    const selectTab = (tab, focus = false) => {
+      for (const button of tabButtons) {
+        const isSelected = button.dataset.tab === tab;
+        button.setAttribute("aria-selected", String(isSelected));
+        button.tabIndex = isSelected ? 0 : -1;
+        if (isSelected && focus) button.focus();
+      }
+      queryAll(root, ".tabpanel", HTMLElement).forEach((panel) => {
+        panel.hidden = panel.dataset.panel !== tab;
+      });
+      session.set(key, tab);
+      selected(tab);
+    };
+    tabButtons.forEach((button, i) => {
+      button.addEventListener("click", () => {
+        if (isPanelTab(button.dataset.tab)) selectTab(button.dataset.tab);
+      });
+      button.addEventListener("keydown", (event) => {
+        const moves = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabButtons.length - 1 };
+        const move = moves[event.key];
+        if (move === void 0) return;
+        event.preventDefault();
+        const tab = tabButtons[(move + tabButtons.length) % tabButtons.length]?.dataset.tab;
+        if (isPanelTab(tab)) selectTab(tab, true);
+      });
+    });
+    return selectTab;
+  }
+  function fitEditorToScreen() {
+    const editor = app.querySelector(".editor");
+    if (!(editor instanceof HTMLElement)) return;
+    const update = () => {
+      if (!editor.isConnected) {
+        observer.disconnect();
+        window.removeEventListener("resize", update);
+        return;
+      }
+      editor.style.setProperty("--editor-top", `${Math.round(editor.getBoundingClientRect().top + window.scrollY)}px`);
+    };
+    const observer = new ResizeObserver(update);
+    for (let element = editor; element && element !== document.body; element = element.parentElement) {
+      for (let sibling = element.previousElementSibling; sibling; sibling = sibling.previousElementSibling) observer.observe(sibling);
+    }
+    window.addEventListener("resize", update);
+    update();
+  }
+  function placeEditorParts() {
+    const narrow = narrowQuery.matches;
+    const field = app.querySelector(".editor .name-field");
+    const nameSlot = app.querySelector(narrow ? "#quick-name" : "#name-slot");
+    if (field && nameSlot && field.parentElement !== nameSlot) nameSlot.append(field);
+    const bar = app.querySelector(".editor .action-bar");
+    const barSlot = app.querySelector(narrow ? "#sticky-slot" : "#print-slot");
+    if (bar && barSlot && bar.parentElement !== barSlot) barSlot.append(bar);
+  }
+
+  // src/app/nav.ts
+  var showView = () => {
+  };
+  function setViewHandler(handler) {
+    showView = handler;
+  }
+  function go(hash) {
+    if (location.hash === hash) showView();
+    else location.hash = hash;
+  }
+
+  // src/app/offline.ts
+  var OFFLINE_CACHE_PREFIX = "be-to-mau-";
+  var isStringArray = (value) => Array.isArray(value) && value.every((item) => typeof item === "string");
+  async function offlineStatus() {
+    if (!location.protocol.startsWith("http")) return { kind: "file", files: 0, bytes: 0 };
+    if (!("caches" in window) || !("serviceWorker" in navigator)) return { kind: "unsupported", files: 0, bytes: 0 };
+    let files = 0;
+    for (const name of (await caches.keys()).filter((key) => key.startsWith(OFFLINE_CACHE_PREFIX))) {
+      files += (await (await caches.open(name)).keys()).length;
+    }
+    const estimate = await navigator.storage?.estimate?.().catch(() => null);
+    return { kind: files ? "on" : "none", files, bytes: estimate?.usage ?? 0 };
+  }
+  async function refreshOffline(progress) {
+    const registration = await navigator.serviceWorker.getRegistration();
+    if (registration) registration.update().catch(() => {
+    });
+    else navigator.serviceWorker.register("sw.js").catch(() => {
+    });
+    const script = await (await fetch("sw.js", { cache: "reload" })).text();
+    const cacheName = script.match(/const CACHE = '([^']+)'/)?.[1];
+    const files = JSON.parse(script.match(/const FILES = (\[[\s\S]*?\]);/)?.[1] ?? "null");
+    if (!cacheName || !isStringArray(files)) throw new Error("offline file list not found");
+    const cache = await caches.open(cacheName);
+    let done = 0;
+    for (let start = 0; start < files.length; start += 8) {
+      await Promise.all(files.slice(start, start + 8).map(async (file) => {
+        const response = await fetch(file, { cache: "reload" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        await cache.put(file, response);
+        done += 1;
+        progress(done, files.length);
+      }));
+    }
+    const oldNames = (await caches.keys()).filter((key) => key.startsWith(OFFLINE_CACHE_PREFIX) && key !== cacheName);
+    await Promise.all(oldNames.map((name) => caches.delete(name)));
+  }
+  async function deleteOffline() {
+    if (!("serviceWorker" in navigator) || !("caches" in window)) return;
+    const registrations = await navigator.serviceWorker.getRegistrations();
+    await Promise.all(registrations.map((registration) => registration.unregister()));
+    const names = (await caches.keys()).filter((key) => key.startsWith(OFFLINE_CACHE_PREFIX));
+    await Promise.all(names.map((name) => caches.delete(name)));
+  }
+  function installOffline() {
+    if (location.protocol.startsWith("http")) {
+      const manifest = document.createElement("link");
+      manifest.rel = "manifest";
+      manifest.href = "manifest.webmanifest";
+      document.head.appendChild(manifest);
+    }
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      const firstInstall = !navigator.serviceWorker.controller;
+      navigator.serviceWorker.register("sw.js").then((registration) => {
+        const worker = registration.installing;
+        if (!worker || !firstInstall) return;
+        worker.addEventListener("statechange", () => {
+          if (worker.state === "activated" && toastHidden()) toast(t("offlineReady"));
+        });
+      }).catch(() => {
+      });
+    }
+  }
+
+  // src/app/print-list.ts
+  var printList = [];
+  var printBooklets = [];
+  var setPrintList = (ids) => {
+    printList = ids;
+  };
+  var setPrintBooklets = (ids) => {
+    printBooklets = ids;
+  };
+  function loadPrintList() {
+    const storedList = store.get("printList", []);
+    printList = Array.isArray(storedList) ? [...new Set(storedList.filter(isString))].filter((id) => pageById.has(id)) : [];
+    const storedBooklets = store.get("printBooklets", []);
+    printBooklets = Array.isArray(storedBooklets) ? storedBooklets.filter(isString).filter((id) => booklets.some((b) => b.id === id)) : [];
+  }
+  var savePrintList = () => {
+    if (!printList.length) printBooklets = [];
+    store.set("printList", printList.length ? printList : null);
+    store.set("printBooklets", printBooklets.length ? printBooklets : null);
+    byId("print-count", HTMLElement).textContent = String(printList.length);
+  };
+  function togglePrintList(id) {
+    const index = printList.indexOf(id);
+    if (index >= 0) {
+      printList.splice(index, 1);
+      toast(t("removed"));
+    } else {
+      printList.push(id);
+      toast(t("added"));
+    }
+    savePrintList();
+    return index < 0;
+  }
+  function addToPrintList(ids) {
+    const added = ids.filter((id) => pageById.has(id) && !printList.includes(id));
+    printList.push(...added);
+    savePrintList();
+    return added.length;
+  }
+  var bookletInList = (booklet) => bookletPages(booklet).every((id) => printList.includes(id));
+  function addBookletToPrintList(booklet, ids = bookletPages(booklet)) {
+    const added = addToPrintList(ids);
+    if (added) {
+      printBooklets = [...printBooklets.filter((id) => id !== booklet.id), booklet.id];
+      savePrintList();
+    }
+    return added;
+  }
+  function printListBooklet() {
+    for (const id of [...printBooklets].reverse()) {
+      const booklet = booklets.find((b) => b.id === id);
+      if (booklet && printList.some((pageInList) => booklet.pages.includes(pageInList))) return booklet;
+    }
+    return null;
+  }
+  var printListTitle = () => {
+    const booklet = printListBooklet();
+    return booklet ? bookletName(booklet) : "";
+  };
+  var printListCoverIds = () => printListBooklet()?.pages ?? [];
+  var printListCoverTitle = () => settings.coverTitle.trim() || printListTitle();
+
   // src/app/printing.ts
   function printStyles(sheetSelector) {
     const paper = paperSize();
@@ -1679,6 +1970,62 @@
     if (isIOS) return `<p class="hint print-tip ios-tip">${ICONS.download}<span>${esc(t("iosTip"))}</span></p>`;
     if (isSafari) return `<details class="safari-hint"><summary>${esc(t("safariSmall"))}</summary><p>${esc(t("safariHint"))}</p></details>`;
     return "";
+  }
+
+  // src/app/about.ts
+  var OFFLINE_ZIP_URL = "https://github.com/nambtit/betomau/archive/refs/heads/main.zip";
+  var ABOUT = {
+    vi: [
+      ["Bé Tô Màu là gì?", "Bộ tranh tô màu miễn phí cho bé 2-4 tuổi, vẽ mới hoàn toàn, nét to và đơn giản. Có tranh con vật, trái cây, xe cộ, chữ cái, số đếm, tập tô và sách theo chủ đề, bằng tiếng Việt và tiếng Anh."],
+      ["Riêng tư", "Trang web không thu thập dữ liệu, không quảng cáo, không theo dõi. Mọi thứ chạy ngay trên máy của bạn: in, tạo PDF, tô màu và cả việc biến ảnh thành tranh. Ảnh không bao giờ được gửi đi."],
+      ["Dùng không cần mạng", 'Sau lần mở đầu tiên, trang tự lưu để dùng không cần mạng; trên điện thoại có thể "Thêm vào màn hình chính". Bạn cũng có thể tải bản ZIP, giải nén và mở tệp index.html, ví dụ để chép vào USB cho lớp học.'],
+      ["Giấy phép", 'Tranh vẽ: Creative Commons Ghi công 4.0 (CC BY 4.0), được dùng, in, chia sẻ và chỉnh sửa tự do, kể cả cho lớp học và trường, miễn là ghi nguồn "Bé Tô Màu". Mã nguồn: giấy phép MIT. Phông chữ Baloo 2: SIL Open Font License. Thư viện opentype.js và three.js (hình 3D): MIT.']
+    ],
+    en: [
+      ["What is Bé Tô Màu?", "Free coloring pages for kids aged 2-4, all newly drawn with bold, simple lines: animals, fruit, vehicles, letters, numbers, tracing worksheets and themed books, in Vietnamese and English."],
+      ["Privacy", "No data collection, no ads, no tracking. Everything runs on your own device: printing, PDFs, coloring and even turning photos into pages. Photos are never uploaded."],
+      ["Works offline", 'After the first visit the site saves itself for offline use; on phones you can "Add to Home Screen". You can also download the ZIP, unzip it and open index.html, for example from a USB stick in a classroom.'],
+      ["Licenses", 'Drawings: Creative Commons Attribution 4.0 (CC BY 4.0), free to use, print, share and adapt, including in classrooms and schools, with credit to "Bé Tô Màu". Code: MIT License. Baloo 2 font: SIL Open Font License. opentype.js and three.js (3D models): MIT.']
+    ]
+  };
+  function renderAbout() {
+    document.title = `${t("about")} - ${t("brand")}`;
+    app.innerHTML = `
+      <div class="section-head"><h2>${esc(t("about"))}</h2><a class="btn btn-ghost" href="#/">${ICONS.left}${esc(t("back"))}</a></div>
+      <div class="about">${ABOUT[lang].map(([heading, text]) => `<section class="box"><h3>${esc(heading)}</h3><p>${esc(text)}</p></section>`).join("")}
+        <p><a class="btn btn-blue" href="${OFFLINE_ZIP_URL}">${ICONS.download}${esc(t("offlineZip"))}</a>
+        <a class="btn btn-ghost" href="https://github.com/nambtit/betomau">GitHub</a></p>
+      </div>`;
+  }
+
+  // src/app/cards.ts
+  var addButtonLabel = (page, on) => t(on ? "removeNamed" : "addNamed", { name: nameOf(page) });
+  function cardMarkup(page) {
+    const id = pageId(page);
+    const on = printList.includes(id);
+    const label = addButtonLabel(page, on);
+    return `<div class="card">
+      <span class="level level-${page.l}">${esc(t(`badge${page.l}`))}</span>
+      <a class="thumb" href="#/p/${esc(id)}"><img src="${esc(pageUrl(page))}" alt="${esc(nameOf(page))}" loading="lazy" decoding="async"></a>
+      <div class="meta">
+        <span class="name">${esc(nameOf(page))}<small>${esc(otherName(page))}</small></span>
+        <button type="button" class="add${on ? " on" : ""}" data-add="${esc(id)}" title="${esc(label)}" aria-label="${esc(label)}" aria-pressed="${on}">${on ? ICONS.check : ICONS.plus}</button>
+      </div>
+    </div>`;
+  }
+  function bindAddButtons(root) {
+    queryAll(root, "[data-add]", HTMLElement).forEach((button) => button.addEventListener("click", () => {
+      const id = button.dataset.add ?? "";
+      const page = pageById.get(id);
+      const on = togglePrintList(id);
+      button.classList.toggle("on", on);
+      button.innerHTML = on ? ICONS.check : ICONS.plus;
+      if (!page) return;
+      const label = addButtonLabel(page, on);
+      button.title = label;
+      button.setAttribute("aria-label", label);
+      button.setAttribute("aria-pressed", String(on));
+    }));
   }
 
   // src/app/booklets.ts
@@ -1809,6 +2156,16 @@
     });
     bindAddButtons(app);
   }
+
+  // src/three-d/catalog.ts
+  var modelEntries = [
+    { id: "cow", vi: "Con bò", en: "Cow" },
+    { id: "cat", vi: "Con mèo", en: "Cat" },
+    { id: "house", vi: "Ngôi nhà", en: "House" },
+    { id: "car", vi: "Xe ô tô", en: "Car" }
+  ];
+  var modelEntryById = (id) => modelEntries.find((modelEntry) => modelEntry.id === id);
+  var modelThumbUrl = (id) => `assets/three-d/${id}.png`;
 
   // src/app/search.ts
   var normalize = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\u0111/g, "d");
@@ -1993,7 +2350,11 @@
         <div class="chips" role="group" aria-label="${esc(t("allAges"))}">${levels}</div>
       </div>
       ${collections.length ? `<section class="matches" aria-labelledby="matches-title"><h2 id="matches-title" class="sub-title">${esc(t("matches"))}</h2><div class="match-cards">${collections.map(collectionCardMarkup).join("")}</div></section>` : ""}
-      ${!category && !searching ? `<div class="section-head"><h2>${esc(t("topics"))}</h2><a class="beta-link" href="#/photo">${ICONS.camera}${esc(t("makeFromPhoto"))} <span class="beta">${esc(t("beta"))}</span></a></div><div class="categories">${categoryCards}</div>` : ""}
+      ${!category && !searching ? `<div class="section-head"><h2>${esc(t("topics"))}</h2><a class="beta-link" href="#/photo">${ICONS.camera}${esc(t("makeFromPhoto"))} <span class="beta">${esc(t("beta"))}</span></a></div><div class="categories">${categoryCards}</div>
+      <a class="three-d-card" href="#/3d">
+        <span class="three-d-previews">${modelEntries.map((modelEntry) => `<img src="${esc(modelThumbUrl(modelEntry.id))}" alt="" width="360" height="360" loading="lazy">`).join("")}</span>
+        <span class="three-d-text"><strong>${ICONS.cube}${esc(t("threeD"))}</strong><small>${esc(t("threeDCard"))}</small></span>
+      </a>` : ""}
       ${!category && !searching && booklets.length ? `<div class="section-head" id="booklets"><h2>${esc(t("booklets"))}</h2></div><div class="booklets">${booklets.map(bookletCardMarkup).join("")}</div>` : ""}
       ${!category || searching ? `<div class="section-head" id="results">
         <h2>${esc(searching ? t("results") : t("allPages"))} <small style="font-size:16px;color:var(--muted)">${esc(t("pagesCount", { n: list.length }))}</small></h2>
@@ -2084,7 +2445,9 @@
 
   // src/app/kid-mode.ts
   var KID_HOLD_MS = 2e3;
-  function openKidMode(page, drawing, onClose) {
+  var KID_ZOOM_MAX = 3;
+  var KID_ZOOM_STEP = 1.25;
+  function openKidShell(options) {
     if (!KID_PALETTE.includes(activeColor)) setActiveColor(KID_PALETTE[0] ?? activeColor);
     const showTip = store.get("kidTip", false) !== true;
     const overlay = document.createElement("div");
@@ -2094,19 +2457,22 @@
     overlay.setAttribute("aria-modal", "true");
     overlay.setAttribute("aria-label", t("kidMode"));
     overlay.innerHTML = `
-      <div class="kid-stage"><div class="kid-zoom"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-colorable="drawing">${drawing}</svg></div></div>
+      <div class="kid-stage"></div>
       <div class="kid-bar">
         <div class="kid-palette" role="group" aria-label="${esc(t("colorOnScreen"))}">${paletteMarkup(KID_PALETTE)}</div>
         <div class="kid-actions">
           <button type="button" data-kid="undo" title="${esc(t("undo"))}" aria-label="${esc(t("undo"))}">${ICONS.undo}</button>
           <button type="button" data-kid="redo" title="${esc(t("redo"))}" aria-label="${esc(t("redo"))}">${ICONS.redo}</button>
-          ${speechSupported ? `<button type="button" data-kid="speak" title="${esc(t("speak"))}" aria-label="${esc(t("speak"))}">${ICONS.speaker}</button>` : ""}
+          ${options.speak ? `<button type="button" data-kid="speak" title="${esc(t("speak"))}" aria-label="${esc(t("speak"))}">${ICONS.speaker}</button>` : ""}
+          ${options.tools.length ? `<div class="kid-tools">${options.tools.map((tool) => `<button type="button" data-kid-tool="${esc(tool.name)}" title="${esc(tool.label)}" aria-label="${esc(tool.label)}">${tool.icon}</button>`).join("")}</div>` : ""}
         </div>
       </div>
       ${showTip ? `<div class="kid-tip"><p>${esc(t("kidTip"))}</p><button type="button" class="btn btn-ghost" data-kid="tip-ok">${esc(t("kidTipOk"))}</button></div>` : ""}
       <button type="button" class="kid-exit" aria-label="${esc(t("kidExit"))}" title="${esc(t("kidExit"))}">${ICONS.close}</button>
       <p class="kid-exit-hint" hidden>${esc(t("kidExit"))}</p>
       <div class="kid-gate" role="alertdialog" aria-modal="true" aria-labelledby="kid-gate-title" hidden></div>`;
+    const stage = query(overlay, ".kid-stage", HTMLElement);
+    stage.append(options.content);
     document.body.appendChild(overlay);
     document.body.classList.add("kid-open");
     const pageParts = queryAll(document, "body > header, body > main, body > footer", HTMLElement);
@@ -2116,19 +2482,15 @@
     overlay.requestFullscreen?.().catch(() => {
     });
     overlay.focus();
-    const stage = query(overlay, ".kid-stage", HTMLElement);
-    const zoomBox = query(overlay, ".kid-zoom", HTMLElement);
     const exit = query(overlay, ".kid-exit", HTMLElement);
     const hint = query(overlay, ".kid-exit-hint", HTMLElement);
     const gate = query(overlay, ".kid-gate", HTMLElement);
-    const kidSteps = createStepHistory();
     const layout = () => {
       const padding = 24;
       const size = Math.max(100, Math.min(stage.clientWidth - padding, stage.clientHeight - padding));
-      zoomBox.style.width = `${size}px`;
-      zoomBox.style.height = `${size}px`;
+      options.content.style.width = `${size}px`;
+      options.content.style.height = `${size}px`;
     };
-    const painter = createPainter(page, query(overlay, ".kid-zoom svg", SVGSVGElement), drawing);
     layout();
     window.addEventListener("resize", layout);
     window.history.pushState({ kidMode: true }, "");
@@ -2157,12 +2519,13 @@
       if (isRecord(historyState) && historyState.kidMode) window.history.back();
       const leftFullscreen = document.fullscreenElement ? document.exitFullscreen().catch(() => {
       }) : Promise.resolve();
+      options.onLeave();
       overlay.remove();
       pageParts.forEach((element) => {
         element.inert = false;
       });
       document.body.classList.remove("kid-open");
-      leftFullscreen.then(() => requestAnimationFrame(onClose));
+      leftFullscreen.then(() => requestAnimationFrame(() => options.onClosed()));
     };
     const closeGate = () => {
       gate.hidden = true;
@@ -2198,12 +2561,11 @@
     };
     document.addEventListener("keydown", onKey);
     overlay.addEventListener("contextmenu", (event) => event.preventDefault());
-    stage.addEventListener("click", (event) => colorAt(event, painter, kidSteps));
     bindPalette(query(overlay, ".kid-palette", HTMLElement));
     const actions = {
-      undo: () => undoStep(kidSteps),
-      redo: () => redoStep(kidSteps),
-      speak: () => speakName(page),
+      undo: options.undo,
+      redo: options.redo,
+      speak: () => options.speak?.(),
       "tip-ok": () => {
         store.set("kidTip", true);
         overlay.querySelector(".kid-tip")?.remove();
@@ -2211,6 +2573,7 @@
       }
     };
     queryAll(overlay, "[data-kid]", HTMLElement).forEach((button) => button.addEventListener("click", () => actions[button.dataset.kid ?? ""]?.()));
+    queryAll(overlay, "[data-kid-tool]", HTMLElement).forEach((button) => button.addEventListener("click", () => options.tools.find((tool) => tool.name === button.dataset.kidTool)?.run()));
     let holdTimer;
     const cancelHold = () => {
       clearTimeout(holdTimer);
@@ -2234,6 +2597,37 @@
       event.preventDefault();
       openGate();
     });
+    return overlay;
+  }
+  function openKidMode(page, drawing, onClose) {
+    const kidSteps = createStepHistory();
+    const zoomBox = document.createElement("div");
+    zoomBox.className = "kid-zoom";
+    zoomBox.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-colorable="drawing">${drawing}</svg>`;
+    let zoom = 1;
+    const zoomBy = (factor) => {
+      const middleX = (zoomBox.scrollLeft + zoomBox.clientWidth / 2) / zoomBox.scrollWidth;
+      const middleY = (zoomBox.scrollTop + zoomBox.clientHeight / 2) / zoomBox.scrollHeight;
+      zoom = Math.min(KID_ZOOM_MAX, Math.max(1, zoom * factor));
+      zoomBox.style.setProperty("--kid-zoom", String(zoom));
+      zoomBox.scrollLeft = middleX * zoomBox.scrollWidth - zoomBox.clientWidth / 2;
+      zoomBox.scrollTop = middleY * zoomBox.scrollHeight - zoomBox.clientHeight / 2;
+    };
+    const overlay = openKidShell({
+      content: zoomBox,
+      undo: () => undoStep(kidSteps),
+      redo: () => redoStep(kidSteps),
+      speak: speechSupported ? () => speakName(page) : null,
+      tools: [
+        { name: "out", icon: ICONS.zoomOut, label: t("zoomOut"), run: () => zoomBy(1 / KID_ZOOM_STEP) },
+        { name: "in", icon: ICONS.zoomIn, label: t("zoomIn"), run: () => zoomBy(KID_ZOOM_STEP) }
+      ],
+      onLeave: () => {
+      },
+      onClosed: onClose
+    });
+    const painter = createPainter(page, query(zoomBox, "svg", SVGSVGElement), drawing);
+    query(overlay, ".kid-stage", HTMLElement).addEventListener("click", (event) => colorAt(event, painter, kidSteps));
     return overlay;
   }
 
@@ -2295,79 +2689,8 @@
     savePrintList();
   }
 
-  // src/app/options.ts
-  var segMarkup = (key, label, options) => `<div class="seg" data-setting="${key}" role="group" aria-label="${esc(label)}">${options.map(([value, text]) => {
-    const active = String(settings[key]) === String(value) || key === "labelLang" && settings[key] === "auto" && value === lang;
-    return `<button type="button" data-value="${esc(value)}" class="${active ? "active" : ""}" aria-pressed="${active}">${esc(text)}</button>`;
-  }).join("")}</div>`;
-  var switchMarkup = (attributes, label, on, heading = false) => {
-    const tag = heading ? "h3" : "div";
-    return `<${tag} class="opt-title"><label class="switch-row"><span>${esc(label)}</span><span class="switch"><input type="checkbox" role="switch" ${attributes}${on ? " checked" : ""}><span></span></span></label></${tag}>`;
-  };
-  var fieldMarkup = (key, label, placeholder, maxLength, extraClass = "") => `<label class="field${extraClass ? ` ${extraClass}` : ""}"><span class="field-label">${esc(label)}</span><input type="text" data-text="${key}" value="${esc(settings[key])}" placeholder="${esc(placeholder)}" maxlength="${maxLength}"></label>`;
-  var twoLabels = (long, short) => `<span class="label-long" aria-hidden="true">${esc(long)}</span><span class="label-short" aria-hidden="true">${esc(short)}</span>`;
-  function optionsMarkup(parts, sheetPages, nameField = true) {
-    const has = (part) => parts.includes(part);
-    let out = "";
-    if (has("title")) out += `<div class="opt">${switchMarkup('data-toggle="header"', t("header"), settings.header)}${fieldMarkup("title", t("titleText"), defaultTitle(sheetPages), 40)}</div>`;
-    if (has("name")) out += `<div class="opt">${switchMarkup('data-toggle="nameLine"', t("nameLine"), settings.nameLine)}<div id="name-slot">${nameField ? fieldMarkup("childName", t("childNameLabel"), t("childName"), 30, "name-field") : ""}</div></div>`;
-    if (has("label")) {
-      out += `<div class="opt">
-        ${switchMarkup('data-toggle="label"', t("label"), settings.label)}
-        ${segMarkup("labelStyle", t("labelStyle"), [["outline", t("styleOutline")], ["dotted", t("styleDotted")], ["solid", t("styleSolid")]])}
-        ${segMarkup("labelLang", t("labelLang"), [["vi", t("langVi")], ["en", t("langEn")], ["both", t("langBoth")]])}
-        <label class="check"><input type="checkbox" data-toggle="upper"${settings.upper ? " checked" : ""}> ${esc(t("upper"))}</label>
-      </div>`;
-    }
-    if (has("praise")) {
-      out += `<div class="opt">
-        ${switchMarkup('data-toggle="footer"', t("footer"), settings.footer)}
-        ${fieldMarkup("footerText", t("footerTextLabel"), t("footerDefault"), 40)}
-        <label class="check"><input type="checkbox" data-toggle="stars"${settings.stars ? " checked" : ""}> ${esc(t("stars"))}</label>
-      </div>`;
-    }
-    if (has("frame")) out += `<div class="opt"><div class="opt-title">${esc(t("frame"))}</div>${segMarkup("frame", t("frame"), [["none", t("frameNone")], ["rounded", t("frameRounded")], ["double", t("frameDouble")], ["dashed", t("frameDashed")], ["stars", t("frameStars")]])}</div>`;
-    if (has("paper")) out += `<div class="opt"><div class="opt-title">${esc(t("paper"))}</div>${segMarkup("paper", t("paper"), [["a4", "A4"], ["letter", "Letter"]])}</div>`;
-    return out;
-  }
-  function bindOptions(root, changed) {
-    queryAll(root, "[data-toggle]", HTMLInputElement).forEach((input) => input.addEventListener("change", () => {
-      const key = input.dataset.toggle ?? "";
-      setToggle(key, input.checked);
-      saveSettings();
-      changed(key);
-    }));
-    queryAll(root, "[data-text]", HTMLInputElement).forEach((input) => input.addEventListener("input", () => {
-      const key = input.dataset.text ?? "";
-      setText(key, input.value);
-      saveSettings();
-      changed(key);
-    }));
-    queryAll(root, "[data-setting]", HTMLElement).forEach((group) => group.querySelectorAll("button").forEach((button) => button.addEventListener("click", () => {
-      const key = group.dataset.setting ?? "";
-      setChoice(key, button.dataset.value ?? "");
-      saveSettings();
-      group.querySelectorAll("button").forEach((b) => {
-        b.classList.toggle("active", b === button);
-        b.setAttribute("aria-pressed", String(b === button));
-      });
-      changed(key);
-    })));
-  }
-
   // src/app/editor.ts
-  var isPanelTab = (value) => value === "print" || value === "color" || value === "custom";
-  var PANEL_TABS = [["print", ICONS.print, "tabPrint"], ["color", ICONS.brush, "tabColor"], ["custom", ICONS.sliders, "tabCustom"]];
   var editorSteps = createStepHistory();
-  function placeEditorParts() {
-    const narrow = narrowQuery.matches;
-    const field = app.querySelector(".editor .name-field");
-    const nameSlot = app.querySelector(narrow ? "#quick-name" : "#name-slot");
-    if (field && nameSlot && field.parentElement !== nameSlot) nameSlot.append(field);
-    const bar = app.querySelector(".editor .action-bar");
-    const barSlot = app.querySelector(narrow ? "#sticky-slot" : "#print-slot");
-    if (bar && barSlot && bar.parentElement !== barSlot) barSlot.append(bar);
-  }
   var listButtonInner = (on) => `${on ? ICONS.check : ICONS.plus}${twoLabels(t(on ? "inList" : "addToList"), t(on ? "inListShort" : "addToListShort"))}`;
   async function renderPage(id) {
     const page = pageById.get(id);
@@ -2399,45 +2722,19 @@
           <div class="sheet-wrap"><div class="sheet${coloring ? " coloring" : ""}" id="sheet"><p class="empty">${esc(t("loading"))}</p></div></div>
           <div class="quick-name box" id="quick-name"></div>
         </div>
-        <aside class="panel">
-          <div id="sticky-slot"></div>
-          <div class="box panel-box">
-            <div class="tabs" role="tablist" aria-label="${esc(t("panelTabs"))}">
-              ${PANEL_TABS.map(([tab, icon, key]) => `<button type="button" role="tab" id="tab-${tab}" data-tab="${tab}" aria-controls="tabpanel-${tab}" aria-selected="false" tabindex="-1">${icon}<span>${esc(t(key))}</span></button>`).join("")}
-            </div>
-            <div class="tabpanel actions" role="tabpanel" id="tabpanel-print" aria-labelledby="tab-print" data-panel="print">
-              <div id="print-slot">
-                <div class="action-bar">
-                  ${printButtonsMarkup("print", "pdf", twoLabels(t("print"), t("printShort")), twoLabels(t("downloadPdf"), t("pdfShort")), [t("print"), t("downloadPdf")])}
-                  <button type="button" class="btn ${inList ? "btn-green" : "btn-ghost"}" data-action="toggle-list" aria-pressed="${inList}" aria-label="${esc(t(inList ? "inList" : "addToList"))}">${listButtonInner(inList)}</button>
-                </div>
-              </div>
-              ${printTipMarkup()}
-              <div class="format-links">
-                <span>${esc(t("otherFormats"))}:</span>
-                <button type="button" class="btn btn-link" data-action="png">${ICONS.image}${esc(t("savePicture"))}</button>
-                <button type="button" class="btn btn-link" data-action="svg">${ICONS.download}SVG</button>
-              </div>
-              ${isMine ? `<div class="row"><button type="button" class="btn btn-ghost" data-action="delete-mine">${ICONS.trash}${esc(t("deletePage"))}</button></div>` : ""}
-            </div>
-            <div class="tabpanel" role="tabpanel" id="tabpanel-color" aria-labelledby="tab-color" data-panel="color" hidden>
-              <div class="row"><button type="button" class="btn btn-green btn-big" data-action="kid-mode">${ICONS.expand}${esc(t("kidMode"))}</button></div>
-              <p class="hint">${esc(t("colorHint"))}</p>
-              <div class="palette" role="group" aria-label="${esc(t("colorOnScreen"))}">${paletteMarkup(PALETTE)}</div>
-              <div class="row color-steps">
-                <button type="button" class="btn btn-ghost" data-action="undo">${ICONS.undo}${esc(t("undo"))}</button>
-                <button type="button" class="btn btn-ghost" data-action="redo">${ICONS.redo}${esc(t("redo"))}</button>
-                <button type="button" class="btn btn-ghost" data-action="clear">${ICONS.trash}${esc(t("clearColors"))}</button>
-              </div>
-            </div>
-            <div class="tabpanel" role="tabpanel" id="tabpanel-custom" aria-labelledby="tab-custom" data-panel="custom" hidden>
-              ${optionsMarkup(["title", "name", "label", "praise", "frame", "paper"], [page])}
-              <div class="opt"><button type="button" class="btn btn-ghost" data-action="reset">${esc(t("resetOptions"))}</button></div>
-            </div>
-          </div>
-        </aside>
+        ${panelMarkup({
+      actionBar: `${printButtonsMarkup("print", "pdf", twoLabels(t("print"), t("printShort")), twoLabels(t("downloadPdf"), t("pdfShort")), [t("print"), t("downloadPdf")])}
+                  <button type="button" class="btn ${inList ? "btn-green" : "btn-ghost"}" data-action="toggle-list" aria-pressed="${inList}" aria-label="${esc(t(inList ? "inList" : "addToList"))}">${listButtonInner(inList)}</button>`,
+      print: `${printTipMarkup()}
+              ${formatLinksMarkup(`<button type="button" class="btn btn-link" data-action="png">${ICONS.image}${esc(t("savePicture"))}</button>
+                <button type="button" class="btn btn-link" data-action="svg">${ICONS.download}SVG</button>`)}
+              ${isMine ? `<div class="row"><button type="button" class="btn btn-ghost" data-action="delete-mine">${ICONS.trash}${esc(t("deletePage"))}</button></div>` : ""}`,
+      color: colorToolsMarkup(t("colorHint")),
+      custom: sheetOptionsMarkup(page)
+    })}
       </div>`;
     placeEditorParts();
+    fitEditorToScreen();
     app.querySelector('[data-action="another"]')?.addEventListener("click", () => openRandomPicture(id));
     app.querySelector('[data-action="speak"]')?.addEventListener("click", () => speakName(page));
     const sheet = byId("sheet", HTMLElement);
@@ -2473,35 +2770,11 @@
       if (!element) throw new Error("The sheet is not drawn");
       return element;
     };
-    const tabButtons = queryAll(app, '.tabs [role="tab"]', HTMLElement);
-    const selectTab = (tab, focus = false) => {
-      for (const button of tabButtons) {
-        const selected = button.dataset.tab === tab;
-        button.setAttribute("aria-selected", String(selected));
-        button.tabIndex = selected ? 0 : -1;
-        if (selected && focus) button.focus();
-      }
-      queryAll(app, ".tabpanel", HTMLElement).forEach((panel) => {
-        panel.hidden = panel.dataset.panel !== tab;
-      });
-      session.set("panelTab", tab);
+    const selectTab = bindPanelTabs(app, "panelTab", (tab) => {
       setColoring(tab === "color");
       sheet.classList.toggle("coloring", tab === "color");
-    };
-    tabButtons.forEach((button, i) => {
-      button.addEventListener("click", () => {
-        if (isPanelTab(button.dataset.tab)) selectTab(button.dataset.tab);
-      });
-      button.addEventListener("keydown", (event) => {
-        const moves = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabButtons.length - 1 };
-        const move = moves[event.key];
-        if (move === void 0) return;
-        event.preventDefault();
-        const tab = tabButtons[(move + tabButtons.length) % tabButtons.length]?.dataset.tab;
-        if (isPanelTab(tab)) selectTab(tab, true);
-      });
     });
-    selectTab(coloring ? "color" : session.get("panelTab", "print") === "custom" ? "custom" : "print");
+    selectTab(coloring ? "color" : storedPanelTab("panelTab") === "custom" ? "custom" : "print");
     sheet.addEventListener("click", (event) => {
       if (coloring) {
         colorAt(event, painter, editorSteps);
@@ -2606,96 +2879,6 @@
     button.setAttribute("aria-pressed", String(on));
     button.setAttribute("aria-label", t(on ? "inList" : "addToList"));
     button.innerHTML = listButtonInner(on);
-  }
-
-  // src/app/offline.ts
-  var OFFLINE_CACHE_PREFIX = "be-to-mau-";
-  var isStringArray = (value) => Array.isArray(value) && value.every((item) => typeof item === "string");
-  async function offlineStatus() {
-    if (!location.protocol.startsWith("http")) return { kind: "file", files: 0, bytes: 0 };
-    if (!("caches" in window) || !("serviceWorker" in navigator)) return { kind: "unsupported", files: 0, bytes: 0 };
-    let files = 0;
-    for (const name of (await caches.keys()).filter((key) => key.startsWith(OFFLINE_CACHE_PREFIX))) {
-      files += (await (await caches.open(name)).keys()).length;
-    }
-    const estimate = await navigator.storage?.estimate?.().catch(() => null);
-    return { kind: files ? "on" : "none", files, bytes: estimate?.usage ?? 0 };
-  }
-  async function refreshOffline(progress) {
-    const registration = await navigator.serviceWorker.getRegistration();
-    if (registration) registration.update().catch(() => {
-    });
-    else navigator.serviceWorker.register("sw.js").catch(() => {
-    });
-    const script = await (await fetch("sw.js", { cache: "reload" })).text();
-    const cacheName = script.match(/const CACHE = '([^']+)'/)?.[1];
-    const files = JSON.parse(script.match(/const FILES = (\[[\s\S]*?\]);/)?.[1] ?? "null");
-    if (!cacheName || !isStringArray(files)) throw new Error("offline file list not found");
-    const cache = await caches.open(cacheName);
-    let done = 0;
-    for (let start = 0; start < files.length; start += 8) {
-      await Promise.all(files.slice(start, start + 8).map(async (file) => {
-        const response = await fetch(file, { cache: "reload" });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        await cache.put(file, response);
-        done += 1;
-        progress(done, files.length);
-      }));
-    }
-    const oldNames = (await caches.keys()).filter((key) => key.startsWith(OFFLINE_CACHE_PREFIX) && key !== cacheName);
-    await Promise.all(oldNames.map((name) => caches.delete(name)));
-  }
-  async function deleteOffline() {
-    if (!("serviceWorker" in navigator) || !("caches" in window)) return;
-    const registrations = await navigator.serviceWorker.getRegistrations();
-    await Promise.all(registrations.map((registration) => registration.unregister()));
-    const names = (await caches.keys()).filter((key) => key.startsWith(OFFLINE_CACHE_PREFIX));
-    await Promise.all(names.map((name) => caches.delete(name)));
-  }
-  function installOffline() {
-    if (location.protocol.startsWith("http")) {
-      const manifest = document.createElement("link");
-      manifest.rel = "manifest";
-      manifest.href = "manifest.webmanifest";
-      document.head.appendChild(manifest);
-    }
-    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-      const firstInstall = !navigator.serviceWorker.controller;
-      navigator.serviceWorker.register("sw.js").then((registration) => {
-        const worker = registration.installing;
-        if (!worker || !firstInstall) return;
-        worker.addEventListener("statechange", () => {
-          if (worker.state === "activated" && toastHidden()) toast(t("offlineReady"));
-        });
-      }).catch(() => {
-      });
-    }
-  }
-
-  // src/app/about.ts
-  var OFFLINE_ZIP_URL = "https://github.com/nambtit/betomau/archive/refs/heads/main.zip";
-  var ABOUT = {
-    vi: [
-      ["Bé Tô Màu là gì?", "Bộ tranh tô màu miễn phí cho bé 2-4 tuổi, vẽ mới hoàn toàn, nét to và đơn giản. Có tranh con vật, trái cây, xe cộ, chữ cái, số đếm, tập tô và sách theo chủ đề, bằng tiếng Việt và tiếng Anh."],
-      ["Riêng tư", "Trang web không thu thập dữ liệu, không quảng cáo, không theo dõi. Mọi thứ chạy ngay trên máy của bạn: in, tạo PDF, tô màu và cả việc biến ảnh thành tranh. Ảnh không bao giờ được gửi đi."],
-      ["Dùng không cần mạng", 'Sau lần mở đầu tiên, trang tự lưu để dùng không cần mạng; trên điện thoại có thể "Thêm vào màn hình chính". Bạn cũng có thể tải bản ZIP, giải nén và mở tệp index.html, ví dụ để chép vào USB cho lớp học.'],
-      ["Giấy phép", 'Tranh vẽ: Creative Commons Ghi công 4.0 (CC BY 4.0), được dùng, in, chia sẻ và chỉnh sửa tự do, kể cả cho lớp học và trường, miễn là ghi nguồn "Bé Tô Màu". Mã nguồn: giấy phép MIT. Phông chữ Baloo 2: SIL Open Font License. Thư viện opentype.js: MIT.']
-    ],
-    en: [
-      ["What is Bé Tô Màu?", "Free coloring pages for kids aged 2-4, all newly drawn with bold, simple lines: animals, fruit, vehicles, letters, numbers, tracing worksheets and themed books, in Vietnamese and English."],
-      ["Privacy", "No data collection, no ads, no tracking. Everything runs on your own device: printing, PDFs, coloring and even turning photos into pages. Photos are never uploaded."],
-      ["Works offline", 'After the first visit the site saves itself for offline use; on phones you can "Add to Home Screen". You can also download the ZIP, unzip it and open index.html, for example from a USB stick in a classroom.'],
-      ["Licenses", 'Drawings: Creative Commons Attribution 4.0 (CC BY 4.0), free to use, print, share and adapt, including in classrooms and schools, with credit to "Bé Tô Màu". Code: MIT License. Baloo 2 font: SIL Open Font License. opentype.js: MIT.']
-    ]
-  };
-  function renderAbout() {
-    document.title = `${t("about")} - ${t("brand")}`;
-    app.innerHTML = `
-      <div class="section-head"><h2>${esc(t("about"))}</h2><a class="btn btn-ghost" href="#/">${ICONS.left}${esc(t("back"))}</a></div>
-      <div class="about">${ABOUT[lang].map(([heading, text]) => `<section class="box"><h3>${esc(heading)}</h3><p>${esc(text)}</p></section>`).join("")}
-        <p><a class="btn btn-blue" href="${OFFLINE_ZIP_URL}">${ICONS.download}${esc(t("offlineZip"))}</a>
-        <a class="btn btn-ghost" href="https://github.com/nambtit/betomau">GitHub</a></p>
-      </div>`;
   }
 
   // src/app/photo-page.ts
@@ -3157,6 +3340,48 @@
     renderSheetPreviews();
   }
 
+  // src/app/fills-3d.ts
+  var FILLS_3D_LIMIT = 30;
+  var FILLS_3D_PREFIX = "fills3d:";
+  var fillsKey2 = (id) => `${FILLS_3D_PREFIX}${id}`;
+  function readRecord(id) {
+    const saved = store.get(fillsKey2(id), null);
+    if (!isRecord(saved) || !isRecord(saved.f)) return null;
+    const partColors = {};
+    for (const [key, color] of Object.entries(saved.f)) {
+      if (typeof color === "string" && color !== ERASER && PALETTE.includes(color)) partColors[key] = color;
+    }
+    return { t: Number(saved.t) || 0, f: partColors };
+  }
+  var readFills3d = (id) => readRecord(id)?.f ?? {};
+  function coloredModels() {
+    const coloredModelList = [];
+    for (const key of store.keys()) {
+      if (!key.startsWith(FILLS_3D_PREFIX)) continue;
+      const id = key.slice(FILLS_3D_PREFIX.length);
+      const record = readRecord(id);
+      if (record && modelEntryById(id)) coloredModelList.push({ id, ...record });
+    }
+    return coloredModelList.sort((a, b) => b.t - a.t);
+  }
+  function trimFills3d(limit) {
+    coloredModels().slice(limit).forEach((coloredModel) => store.set(fillsKey2(coloredModel.id), null));
+  }
+  function writeFills3d(id, partColors) {
+    const key = fillsKey2(id);
+    if (!Object.keys(partColors).length) {
+      store.set(key, null);
+      return;
+    }
+    const isNew = readRecord(id) === null;
+    const record = { t: Date.now(), f: partColors };
+    if (!store.set(key, record)) {
+      trimFills3d(Math.floor(FILLS_3D_LIMIT / 2));
+      store.set(key, record);
+    }
+    if (isNew) trimFills3d(FILLS_3D_LIMIT);
+  }
+
   // src/app/state.ts
   function cleanStorage() {
     const storedSettings = store.get("settings", null);
@@ -3169,11 +3394,13 @@
     for (const key of store.keys()) {
       const value = store.read(key);
       const isFills = key.startsWith(FILLS_PREFIX);
-      if (value === null || !known.has(key) && !isFills || isFills && !pageById.has(key.slice(FILLS_PREFIX.length))) {
+      const isFills3d = key.startsWith(FILLS_3D_PREFIX);
+      if (value === null || !known.has(key) && !isFills && !isFills3d || isFills && !pageById.has(key.slice(FILLS_PREFIX.length)) || isFills3d && !modelEntryById(key.slice(FILLS_3D_PREFIX.length))) {
         store.remove(key);
       }
     }
     trimFills(FILLS_LIMIT);
+    trimFills3d(FILLS_3D_LIMIT);
   }
   function loadState() {
     const storedLang = store.get("lang", null);
@@ -3199,6 +3426,7 @@
       [t("personalTitle"), sum((key) => key === "personal")],
       [t("printList"), sum((key) => key === "printList" || key === "printBooklets")],
       [t("coloredTitle"), sum((key) => key.startsWith(FILLS_PREFIX))],
+      [t("colored3dTitle"), sum((key) => key.startsWith(FILLS_3D_PREFIX))],
       [t("myPages"), sum((key) => key === "myPages")],
       [t("sessionTitle"), session.keys().reduce((total, key) => total + session.bytes(key), 0)]
     ];
@@ -3265,6 +3493,7 @@
   function renderSettings() {
     document.title = `${t("settings")} - ${t("brand")}`;
     const records = coloredDrawings().filter((record) => pageById.has(record.id));
+    const coloredModelList = coloredModels();
     const personalRows = [["childName", t("childNameLabel")], ["title", t("titleText")], ["footerText", t("footerTextLabel")], ["coverTitle", t("coverTitleLabel")]];
     const uses = storageUse();
     const total = uses.reduce((sum, [, bytes]) => sum + bytes, 0);
@@ -3305,6 +3534,21 @@
       return tile(page, `<a class="btn btn-ghost btn-small" href="#/p/${esc(record.id)}">${esc(t("open"))}</a><button type="button" class="btn btn-ghost btn-small icon-only" data-act="clear-colors" data-id="${esc(record.id)}" title="${esc(t("clear"))}" aria-label="${esc(t("clearColorsOf", { name: nameOf(page) }))}">${ICONS.trash}</button>`).replace('<li class="data-tile">', `<li class="data-tile" data-colored="${esc(record.id)}">`);
     }).join("")}</ul>
           <div class="row"><button type="button" class="btn btn-ghost" data-act="clear-all-colors">${ICONS.trash}${esc(t("clearAllColors"))}</button></div>` : `<p class="muted">${esc(t("noColored"))}</p>`}
+        </section>
+        <section class="box wide" aria-labelledby="set-colors3d">
+          <h3 tabindex="-1" id="set-colors3d">${esc(t("colored3dTitle"))} <small>${coloredModelList.length}/${FILLS_3D_LIMIT}</small></h3>
+          <p class="hint">${esc(t("colored3dHelp", { n: FILLS_3D_LIMIT }))}</p>
+          ${coloredModelList.length ? `<ul class="data-tiles" id="colored3d-tiles">${coloredModelList.map((coloredModel) => {
+      const modelEntry = modelEntryById(coloredModel.id);
+      if (!modelEntry) return "";
+      const name = lang === "vi" ? modelEntry.vi : modelEntry.en;
+      return `<li class="data-tile" data-colored3d="${esc(coloredModel.id)}">
+            <a class="data-thumb" href="#/3d/${esc(coloredModel.id)}" aria-label="${esc(`${t("open")}: ${name}`)}"><img src="${esc(modelThumbUrl(coloredModel.id))}" alt="" loading="lazy"></a>
+            <span class="data-name">${esc(name)} <small class="muted">${Object.keys(coloredModel.f).length}</small></span>
+            <div class="row"><a class="btn btn-ghost btn-small" href="#/3d/${esc(coloredModel.id)}">${esc(t("open"))}</a><button type="button" class="btn btn-ghost btn-small icon-only" data-act="clear-colors3d" data-id="${esc(coloredModel.id)}" title="${esc(t("clear"))}" aria-label="${esc(t("clearColorsOf", { name }))}">${ICONS.trash}</button></div>
+          </li>`;
+    }).join("")}</ul>
+          <div class="row"><button type="button" class="btn btn-ghost" data-act="clear-all-colors3d">${ICONS.trash}${esc(t("clearAll3d"))}</button></div>` : `<p class="muted">${esc(t("noColored3d"))}</p>`}
         </section>
         <section class="box wide" aria-labelledby="set-mine">
           <h3 tabindex="-1" id="set-mine">${esc(t("myPages"))} <small>${myPages.length}/${MY_PAGES_LIMIT}</small></h3>
@@ -3381,6 +3625,14 @@
       "clear-all-colors": () => {
         coloredDrawings().forEach((record) => writeFills(record.id, []));
         refresh(t("clearedItem"), "#set-colors");
+      },
+      "clear-colors3d": (button) => {
+        writeFills3d(button.dataset.id ?? "", {});
+        refresh(t("clearedItem"), '[data-act="clear-colors3d"]');
+      },
+      "clear-all-colors3d": () => {
+        coloredModels().forEach((coloredModel) => writeFills3d(coloredModel.id, {}));
+        refresh(t("clearedItem"), "#set-colors3d");
       },
       "delete-mine": (button) => {
         deleteMyPages([button.dataset.slug ?? ""]);
@@ -3475,6 +3727,267 @@
     }
   }
 
+  // src/app/three-d-page.ts
+  var SHEET_DRAWING_SIZE = 2048;
+  var COLORED_SIZE = 2048;
+  var STAGE_TOOLS = [["left", ICONS.rotateLeft, "rotateLeft"], ["right", ICONS.rotateRight, "rotateRight"], ["out", ICONS.zoomOut, "zoomOut"], ["in", ICONS.zoomIn, "zoomIn"]];
+  var openStage = null;
+  var shading = "cel";
+  var autoTurn = true;
+  var reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var modelPage = (modelEntry) => ({ c: "3d", s: modelEntry.id, vi: modelEntry.vi, en: modelEntry.en, l: 3 });
+  var modelName = (modelEntry) => lang === "vi" ? modelEntry.vi : modelEntry.en;
+  var otherModelName = (modelEntry) => lang === "vi" ? modelEntry.en : modelEntry.vi;
+  var partName = (partInfo) => lang === "vi" ? partInfo.vi : partInfo.en;
+  function closeThreeD() {
+    openStage?.dispose();
+    openStage = null;
+    delete window.BCB_3D_TEST;
+  }
+  function renderThreeD(id) {
+    closeThreeD();
+    if (!id) {
+      renderGallery();
+      return;
+    }
+    const modelEntry = modelEntryById(id);
+    if (modelEntry) renderEditor(modelEntry);
+    else go("#/3d");
+  }
+  function renderGallery() {
+    document.title = `${t("threeD")} - ${t("brand")}`;
+    app.innerHTML = `
+      <div class="section-head"><h2>${esc(t("threeD"))}</h2><a class="btn btn-ghost" href="#/">${ICONS.left}${esc(t("back"))}</a></div>
+      <p class="hint three-d-intro">${esc(t("threeDIntro"))}</p>
+      <div class="model-cards">${modelEntries.map((modelEntry) => `<a class="model-card" href="#/3d/${esc(modelEntry.id)}" data-model="${esc(modelEntry.id)}">
+          <img src="${esc(modelThumbUrl(modelEntry.id))}" alt="" width="360" height="360" loading="lazy" decoding="async">
+          <strong>${esc(modelName(modelEntry))}</strong><small>${esc(otherModelName(modelEntry))}</small>
+        </a>`).join("")}</div>`;
+  }
+  function inkBox(canvas) {
+    const context = canvas.getContext("2d");
+    const { width, height } = canvas;
+    if (!context || !width || !height) return [0, 0, 800, 800];
+    const { data } = context.getImageData(0, 0, width, height);
+    let minX = width;
+    let minY = height;
+    let maxX = -1;
+    let maxY = -1;
+    for (let y = 0; y < height; y++) {
+      for (let x = 0; x < width; x++) {
+        const i = (y * width + x) * 4;
+        if ((data[i] ?? 255) < 245 || (data[i + 1] ?? 255) < 245 || (data[i + 2] ?? 255) < 245) {
+          if (x < minX) minX = x;
+          if (x > maxX) maxX = x;
+          if (y < minY) minY = y;
+          if (y > maxY) maxY = y;
+        }
+      }
+    }
+    if (maxX < 0) return [0, 0, 800, 800];
+    const units = (pixels) => Math.round(pixels * 8e3 / width) / 10;
+    return [units(minX), units(minY), units(maxX - minX + 1), units(maxY - minY + 1)];
+  }
+  var canvasToPng = (canvas) => new Promise((resolve, reject) => canvas.toBlob((blob) => blob ? resolve(blob) : reject(new Error("PNG export failed")), "image/png"));
+  async function renderEditor(modelEntry) {
+    const id = modelEntry.id;
+    const hash = `#/3d/${id}`;
+    const page = modelPage(modelEntry);
+    const index = modelEntries.indexOf(modelEntry);
+    const prev = modelEntries[(index - 1 + modelEntries.length) % modelEntries.length] ?? modelEntry;
+    const next = modelEntries[(index + 1) % modelEntries.length] ?? modelEntry;
+    document.title = `${modelName(modelEntry)} - ${t("threeD")} - ${t("brand")}`;
+    app.innerHTML = `
+      <div class="editor-head">
+        <a class="btn btn-ghost back" href="#/3d">${ICONS.left}${esc(t("threeD"))}</a>
+        <h1>${esc(modelName(modelEntry))}<small>${esc(otherModelName(modelEntry))} - ${esc(t("modelOf", { i: index + 1, n: modelEntries.length }))}</small></h1>
+        ${speechSupported ? `<button type="button" class="btn btn-ghost" data-action="speak" title="${esc(t("speak"))}" aria-label="${esc(t("speak"))}">${ICONS.speaker}</button>` : ""}
+        <a class="btn btn-ghost" href="#/3d/${esc(prev.id)}" title="${esc(t("prevModel"))}" aria-label="${esc(t("prevModel"))}">${ICONS.left}</a>
+        <a class="btn btn-ghost" href="#/3d/${esc(next.id)}" title="${esc(t("nextModel"))}" aria-label="${esc(t("nextModel"))}">${ICONS.right}</a>
+      </div>
+      <div class="editor three-d-editor">
+        <div class="stage-col">
+          <div class="stage-space">
+            <div class="stage-home">
+              <div class="stage3d" id="stage3d">
+                <canvas id="view3d" tabindex="0" role="img" aria-label="${esc(t("threeDView"))}"></canvas>
+                <p class="stage-message" id="stage-message">${esc(t("loading"))}</p>
+              </div>
+              <div class="stage-tools">
+                ${STAGE_TOOLS.map(([name, icon, label]) => `<button type="button" data-turn="${name}" title="${esc(t(label))}" aria-label="${esc(t(label))}">${icon}</button>`).join("")}
+              </div>
+            </div>
+          </div>
+          <div class="quick-name box" id="quick-name"></div>
+        </div>
+        ${panelMarkup({
+      actionBar: `<button type="button" class="btn btn-big" data-action="print">${ICONS.print}${esc(t("print3d"))}</button>`,
+      print: formatLinksMarkup(`<button type="button" class="btn btn-link" data-action="png">${ICONS.download}${esc(t("savePage3d"))}</button>
+                <button type="button" class="btn btn-link" data-action="colored">${ICONS.image}${esc(t("saveColored3d"))}</button>`),
+      color: `${colorToolsMarkup(t("threeDHint"))}
+              <div class="opt view-options">
+                ${switchMarkup('data-view-option="shading"', t("shading"), shading === "cel")}
+                ${switchMarkup(`data-view-option="auto-turn"${reducedMotion() ? " disabled" : ""}`, t("autoTurn"), autoTurn && !reducedMotion())}
+              </div>
+              <details class="part-list"><summary>${esc(t("partList"))}</summary><div class="part-buttons" id="part-buttons"></div></details>`,
+      custom: sheetOptionsMarkup(page)
+    })}
+      </div>`;
+    const stageElement = byId("stage3d", HTMLElement);
+    const canvas = byId("view3d", HTMLCanvasElement);
+    const messageElement = byId("stage-message", HTMLElement);
+    const controls = queryAll(app, ".three-d-editor button, .three-d-editor input", HTMLElement);
+    const setControlsEnabled = (on) => controls.forEach((control) => {
+      if (control instanceof HTMLButtonElement || control instanceof HTMLInputElement) control.disabled = !on || control.dataset.viewOption === "auto-turn" && reducedMotion();
+    });
+    setControlsEnabled(false);
+    placeEditorParts();
+    fitEditorToScreen();
+    const selectTab = bindPanelTabs(app, "panelTab3d", () => {
+    });
+    selectTab(storedPanelTab("panelTab3d") ?? "color");
+    bindOptions(query(app, ".three-d-editor", HTMLElement), () => {
+    });
+    app.querySelector('[data-action="speak"]')?.addEventListener("click", () => speakName(page));
+    try {
+      await loadScript("assets/three-d.js");
+    } catch {
+      if (location.hash !== hash) return;
+      messageElement.innerHTML = `<span role="alert">${esc(t("loadError"))}</span> <button type="button" class="btn" data-action="retry">${esc(t("retry"))}</button>`;
+      query(messageElement, '[data-action="retry"]', HTMLElement).addEventListener("click", () => renderEditor(modelEntry));
+      return;
+    }
+    if (location.hash !== hash || !canvas.isConnected) return;
+    let partInfos = [];
+    let partColors = {};
+    const stepHistory = createStepHistory();
+    const library = window.BCB_3D;
+    let stage;
+    try {
+      if (!library) throw new Error("three-d.js is not loaded");
+      stage = library.createStage(canvas, { onTap: (key) => {
+        if (key) fillPart(key);
+      } });
+    } catch {
+      messageElement.innerHTML = `<span role="alert">${esc(t("webglError"))}</span>`;
+      return;
+    }
+    openStage = stage;
+    messageElement.hidden = true;
+    setControlsEnabled(true);
+    const applyColors = (nextColors, animateKey) => {
+      for (const partInfo of partInfos) stage.setColor(partInfo.key, nextColors[partInfo.key] ?? partInfo.base, partInfo.key === animateKey);
+      partColors = nextColors;
+      writeFills3d(id, partColors);
+      renderPartButtons();
+    };
+    const change = (nextColors, animateKey) => {
+      const before = partColors;
+      recordStep(stepHistory, { undo: () => applyColors(before, null), redo: () => applyColors(nextColors, null) });
+      applyColors(nextColors, animateKey);
+    };
+    function fillPart(key) {
+      const partInfo = partInfos.find((partInfo2) => partInfo2.key === key);
+      if (!partInfo) return;
+      const nextColors = { ...partColors };
+      if (activeColor === ERASER) delete nextColors[key];
+      else nextColors[key] = activeColor;
+      if ((nextColors[key] ?? "") === (partColors[key] ?? "")) return;
+      change(nextColors, reducedMotion() ? null : key);
+      if (query(app, "#tab-color", HTMLElement).getAttribute("aria-selected") !== "true") selectTab("color");
+      announce(activeColor === ERASER ? t("partErased", { part: partName(partInfo) }) : t("partColored", { part: partName(partInfo), color: colorName(activeColor) }));
+    }
+    const partListElement = byId("part-buttons", HTMLElement);
+    function renderPartButtons() {
+      partListElement.innerHTML = partInfos.map((partInfo) => `<button type="button" class="part-button" data-part="${esc(partInfo.key)}"><span class="dot" style="background:${esc(partColors[partInfo.key] ?? partInfo.base)}"></span>${esc(partName(partInfo))}</button>`).join("");
+    }
+    partListElement.addEventListener("click", (event) => {
+      const button = event.target instanceof Element ? event.target.closest("[data-part]") : null;
+      if (button instanceof HTMLElement && button.dataset.part) fillPart(button.dataset.part);
+    });
+    partInfos = stage.show(id);
+    const knownKeys = new Set(partInfos.map((partInfo) => partInfo.key));
+    partColors = Object.fromEntries(Object.entries(readFills3d(id)).filter(([key]) => knownKeys.has(key)));
+    for (const partInfo of partInfos) stage.setColor(partInfo.key, partColors[partInfo.key] ?? partInfo.base, false);
+    stage.setShading(shading);
+    stage.setAutoTurn(autoTurn);
+    renderPartButtons();
+    new ResizeObserver(() => stage.resize()).observe(stageElement);
+    window.BCB_3D_TEST = { partPoint: (key) => stage.partPoint(key), orbit: () => stage.orbit(), parts: () => partInfos };
+    const bindEditorPalette = () => {
+      const palette = query(app, ".three-d-editor .palette", HTMLElement);
+      palette.innerHTML = paletteMarkup(PALETTE);
+      bindPalette(palette);
+      queryAll(palette, "[data-color]", HTMLElement).forEach((button) => button.addEventListener("click", () => stage.poke()));
+    };
+    bindEditorPalette();
+    const turns = {
+      left: () => stage.rotateBy(-Math.PI / 6, 0),
+      right: () => stage.rotateBy(Math.PI / 6, 0),
+      out: () => stage.zoomBy(1 / 1.2),
+      in: () => stage.zoomBy(1.2)
+    };
+    const turn = (name) => {
+      stage.poke();
+      turns[name]?.();
+    };
+    queryAll(app, ".stage-tools [data-turn]", HTMLElement).forEach((button) => button.addEventListener("click", () => turn(button.dataset.turn ?? "")));
+    queryAll(app, "[data-view-option]", HTMLInputElement).forEach((input) => input.addEventListener("change", () => {
+      if (input.dataset.viewOption === "shading") {
+        shading = input.checked ? "cel" : "flat";
+        stage.setShading(shading);
+      } else {
+        autoTurn = input.checked;
+        stage.setAutoTurn(autoTurn);
+      }
+    }));
+    const sheetSvg = async () => {
+      const font = await loadLettering();
+      const lineArt = stage.snapshot(SHEET_DRAWING_SIZE, true);
+      return buildSheet(font, { ...page, b: inkBox(lineArt) }, `<image href="${lineArt.toDataURL("image/png")}" x="0" y="0" width="800" height="800"/>`);
+    };
+    const openKid = () => {
+      const home = query(app, ".stage-home", HTMLElement);
+      openKidShell({
+        content: stageElement,
+        undo: () => undoStep(stepHistory),
+        redo: () => redoStep(stepHistory),
+        speak: speechSupported ? () => speakName(page) : null,
+        tools: STAGE_TOOLS.map(([name, icon, label]) => ({ name, icon, label: t(label), run: () => turn(name) })),
+        onLeave: () => {
+          stageElement.style.width = "";
+          stageElement.style.height = "";
+          home.prepend(stageElement);
+        },
+        onClosed: () => {
+          stage.resize();
+          bindEditorPalette();
+          stageElement.scrollIntoView({ block: "nearest" });
+        }
+      });
+      stage.poke();
+    };
+    const actions = {
+      undo: () => undoStep(stepHistory),
+      redo: () => redoStep(stepHistory),
+      clear: () => {
+        if (!Object.keys(partColors).length) return;
+        change({}, null);
+        toast(t("cleared"));
+      },
+      "kid-mode": openKid,
+      print: async () => printSheets([await sheetSvg()]),
+      png: async () => download(await svgToPng(await sheetSvg(), 300), `${id}-3d.png`),
+      colored: async () => download(await canvasToPng(stage.snapshot(COLORED_SIZE, false)), `${id}-3d-colored.png`),
+      reset: () => {
+        resetSettings();
+        saveSettings();
+        renderThreeD(id);
+      }
+    };
+    queryAll(app, ".panel [data-action]", HTMLElement).forEach((button) => button.addEventListener("click", () => actions[button.dataset.action ?? ""]?.()));
+  }
+
   // src/app/router.ts
   var lastRoute = "";
   function route() {
@@ -3484,9 +3997,11 @@
     if (!(sameGallery && (view === "c" || !view))) galleryState.limit = PAGE_SIZE;
     const sameView = lastRoute === hash;
     lastRoute = hash;
-    document.body.classList.toggle("editor-open", view === "p");
+    document.body.classList.toggle("editor-open", view === "p" || view === "3d" && Boolean(rest[0]));
     if (view !== "p") document.title = `${t("brand")} - ${t("tagline")}`;
+    if (view !== "3d") closeThreeD();
     if (view === "p") renderPage(rest.join("/"));
+    else if (view === "3d") renderThreeD(rest[0]);
     else if (view === "c") renderHome(rest[0]);
     else if (view === "b") renderBooklet(rest[0]);
     else if (view === "print") renderPrintList();

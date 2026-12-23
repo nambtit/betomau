@@ -5,7 +5,12 @@
     "lib": ["ES2022", "DOM", "DOM.Iterable"],
     "module": "ESNext",
     "moduleResolution": "Bundler",
-    "types": []
+    "types": [],
+    // three.js and its types are installed with the tools; the 3D modules import them from there.
+    "paths": {
+      "three": ["../tools/node_modules/@types/three/index.d.ts"],
+      "three/examples/jsm/*": ["../tools/node_modules/@types/three/examples/jsm/*"]
+    }
   },
   "include": ["**/*.ts"]
 }

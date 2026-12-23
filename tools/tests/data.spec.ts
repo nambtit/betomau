@@ -6,6 +6,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { dirname, resolve, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
+import { modelEntries, modelThumbUrl } from '../../src/three-d/catalog.ts';
 
 /** The globals the site's data scripts define on `window`. */
 type ScriptWindow = Partial<Pick<Window, 'CATALOG' | 'BCB_DRAWINGS' | 'BCB_VERSION'>>;
@@ -61,6 +62,7 @@ test('the offline cache lists every file the site needs', () => {
   const required = [
     'index.html', 'catalog.js', 'manifest.webmanifest', 'assets/app.js', 'assets/styles.css',
     'assets/font-data.js', 'assets/vendor/opentype.min.js', 'assets/pdf-vector.js', 'assets/regions.js',
+    'assets/three-d.js', ...modelEntries.map(modelEntry => modelThumbUrl(modelEntry.id)),
     ...CATALOG.categories.map(c => `data/${c.id}.js`),
     ...CATALOG.pages.map(p => `pages/${p.c}/${p.s}.svg`),
   ];

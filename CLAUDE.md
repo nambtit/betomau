@@ -27,14 +27,16 @@ holds the drawing rules.
 
 | Path | What it is |
 |------|------------|
-| `src/app/`, `index.html`, `assets/styles.css` | The single-page app, one module per concern (hash routes `#/`, `#/c/<topic>`, `#/p/<topic>/<slug>`, `#/b/<booklet>`, `#/print`, `#/photo`, `#/about`, `#/settings`; `router.ts` dispatches) |
+| `src/app/`, `index.html`, `assets/styles.css` | The single-page app, one module per concern (hash routes `#/`, `#/c/<topic>`, `#/p/<topic>/<slug>`, `#/b/<booklet>`, `#/print`, `#/photo`, `#/3d`, `#/3d/<model>`, `#/about`, `#/settings`; `router.ts` dispatches) |
 | `src/regions.ts` | Area detection for tap-to-color (see "Coloring rules") |
 | `src/pdf-vector.ts` | Vector PDF writer (sheets to exact A4/Letter pages) |
 | `src/stroke-font.ts` | Single-stroke (centerline) font for tracing text, with all Vietnamese tone marks |
 | `src/photo.ts`, `assets/photo-wasm.js` | Photo to coloring page engine (WebAssembly, built from `tools/photo/`) |
+| `src/three-d/` | 3D coloring library (see "3D coloring"): `api.ts` (types of `window.BCB_3D`), `catalog.ts` (model ids and names, no three.js), `kit.ts` (model kit), `models/<id>.ts` (one file per model), `renderer.ts`, `controls.ts`, `stage.ts` |
+| `assets/three-d.js`, `assets/three-d/<id>.png` | The 3D library with three.js bundled (minified), and the model thumbnails made by `tools/render-3d-thumbs.ts` |
 | `src/entries/` | One entry per script: sets the script's `window.BCB_*` global (the app entry starts the app) |
 | `src/types/` | `globals.d.ts` (every `window` global the scripts share), `catalog.ts` (shape of `catalog.js`) |
-| `assets/app.js`, `regions.js`, `pdf-vector.js`, `stroke-font.js`, `photo.js` | Compiled from `src/entries/` by `tools/build-assets.ts`; never edit by hand |
+| `assets/app.js`, `regions.js`, `pdf-vector.js`, `stroke-font.js`, `photo.js`, `three-d.js` | Compiled from `src/entries/` by `tools/build-assets.ts`; never edit by hand |
 | `assets/version.js` | Site version (`yyyymmddHHMM`, publish time) shown in the footer; written by `tools/stamp-version.ts` during publish |
 | `assets/font-data.js`, `assets/fonts/` | Baloo 2 ExtraBold (OFL) used to draw all sheet text as vector paths |
 | `pages/<topic>/<slug>.svg` | One coloring page per file, the source of truth for drawings |
@@ -55,15 +57,16 @@ holds the drawing rules.
 ```sh
 nvm use                                 # Node 26 (.nvmrc); runs the .ts tools directly, no tsx
 npm --prefix tools install && npm --prefix tools run test:install   # once per machine
-npm --prefix tools run serve            # http://localhost:4173
+npm --prefix tools run serve            # http://localhost:4173 (node tools/serve.ts <port> for another port)
 npm --prefix tools run typecheck        # tsc strict over src/ and tools/ (tests included)
 npm --prefix tools run build            # compile src/ to assets/*.js, regenerate learning/tracing pages, catalog.js, data/, sw.js
 npm --prefix tools run build:assets     # only compile src/ to assets/*.js
 node tools/validate.ts                  # drawing rules, all pages
 node tools/areas.ts pages/<topic>       # area budget per page
 node tools/sheet.ts pages/<topic> /tmp/review --per=40 --cols=8 --size=220   # contact sheets
-npm --prefix tools test                 # full browser test suite
+npm --prefix tools test                 # full browser test suite (PORT=4183 npm --prefix tools test uses another port)
 npm --prefix tools run build:photo      # rebuild the photo WebAssembly after editing tools/photo/
+npm --prefix tools run build:3d-thumbs  # re-render assets/three-d/<id>.png after changing a 3D model (after build:assets)
 ./publish.sh                            # publish (runs everything above first, stamps the version)
 ```
 
@@ -80,8 +83,12 @@ publish when a rebuild changes any committed file.
 - The browser gets classic scripts, not modules: esbuild bundles each `src/entries/<name>.ts` into an
   IIFE `assets/<name>.js` (ES2020, unminified, deterministic). Libraries load lazily with `loadScript` and
   are reached through their `window.BCB_*` global; the app imports only their types (`import type`).
-- Library modules (`src/regions.ts`, `stroke-font.ts`, `pdf-vector.ts`, `photo.ts`) have no side effects at
-  import, so Node can import them too (`stroke-font.ts` touches no DOM).
+- Library modules (`src/regions.ts`, `stroke-font.ts`, `pdf-vector.ts`, `photo.ts`, `src/three-d/`) have no
+  side effects at import, so Node can import them too (`stroke-font.ts` and `three-d/catalog.ts` touch no DOM).
+- three.js is the one npm library bundled into a script: it is installed with the tools (`tools/package.json`,
+  exact version), `src/tsconfig.json` maps `three` to its types there, and `build-assets.ts` bundles it into
+  `assets/three-d.js` only. The app reaches it through `window.BCB_3D` and imports only `src/three-d/api.ts`
+  types and the dependency-free `src/three-d/catalog.ts`, so `assets/app.js` never contains three.js.
 - Tools run with plain `node file.ts` (type stripping): erasable syntax only (no enums, namespaces or
   parameter properties) and explicit `.ts` extensions in relative imports.
 - No `any`, no `@ts-ignore`/`@ts-expect-error`. Narrow with guards (`src/app/guards.ts`) and the checked DOM
@@ -142,12 +149,20 @@ Every change to pages must pass, in this order:
      After an intended change, look at the new images, then approve them with
      `npx --prefix tools playwright test visual --update-snapshots` and commit the updated references;
    - `data.spec.ts`: catalog, bundles, booklets and the offline cache list agree with `pages/`;
+   - `tap-truth.spec.ts`: the pixel under the finger turns the chosen color, in the 2D editor (first page
+     of every topic), 2D kid mode (fitted and zoomed in) and on every 3D model (editor and kid mode);
    - app behaviour in all browsers (gallery, editor, coloring, kid mode, printing, PDF, photo, offline,
      settings).
 
 Code changes must keep the full suite green in all five projects (chrome, firefox, safari,
 mobile-chrome, mobile-safari). Add tests for new behaviour; test rules on all pages rather than one
 fixed picture where possible.
+
+Tests aim interactions from layout boxes, never from the app's own coordinate math: a test that maps a
+point with the same browser API as the app (such as `getScreenCTM`) cancels the app's error out and
+passes while the app is broken. `helpers.ts` `drawingPoint` / `areaTarget` compute screen points from CSS
+boxes and svg attributes and check that box against a probe painted on screen. A fill is verified by the
+pixel on screen at the tapped point (`pixelAt`), not only by the app's fill layer or saved data.
 
 ## Coloring rules (tap to fill)
 
@@ -162,8 +177,72 @@ object owns each pixel). The rules:
    There are no exceptions or hints: joining pieces "because they belong to one object" was tried twice
    and surprised the owner both times (lamp diamonds filling together, pickets filling as one board).
 
+Taps map to drawing points with `clientToUser` (`src/app/svg-geometry.ts`), never with a nested
+`<svg>`'s own `getScreenCTM()`, which Firefox returns without the nested svg's x, y and viewBox.
 Fills are saved as tap points per drawing and recomputed on load. When a drawing should behave
 differently, change the drawing (close or open a line) rather than special-casing code.
+
+## 3D coloring
+
+`#/3d` lists the 3D models (static thumbnails, no 3D script); `#/3d/<model>` loads `assets/three-d.js`
+with `loadScript` and colors the model on a WebGL 2 stage (`src/app/three-d-page.ts`). The owner's
+decisions, which the tests guard:
+
+- **One level.** Every model uses its detailed parts; there is no level choice. A model has at most 35
+  areas (the age-4 budget) and at least 20, so none is much simpler than the others. Detail parts (eye
+  shines) are colorable but not counted, like areas under 200 square units on the 2D pages.
+- **Parts are what fills.** Outlines are drawn from the part-ID buffer, so every outlined area is one part
+  and a tap fills exactly the part under it (with a small ring of tolerance around thin parts). Do not
+  put two visually separate pieces in one part (a window cross splitting one pane, petals of one mesh);
+  give each its own part or change the shape. Ink meshes (nostrils, whiskers) are never colored, draw
+  no line and let taps through.
+- **Eyes** come from `ModelBuilder.eye()`: a white eyeball, a dark pupil (base color `#222222`; the eraser
+  returns a part to its base color) and a white shine detail drawn without an outline.
+- **Gestures:** a tap that hardly moved fills; a drag turns, a pinch or the wheel zooms, and neither ever
+  fills; a tap that stops a spinning model does not fill. Arrow keys and `+`/`-` turn and zoom the
+  focused canvas, round buttons do the same, and the part list fills by name (keyboard and screen
+  readers). After 5 idle seconds the model turns slowly by itself (switchable), never with reduced
+  motion. The resolution drops while the model moves on slow devices.
+- **Look:** cel shading in three soft bands (a "Shading" switch gives flat colors), lines about 1.1% of
+  the stage, 3-8 CSS pixels.
+- **Print:** the line drawing of the current view (parts in their base colors) goes into a normal sheet
+  (`buildSheet`) with the paper size and page options of the settings, printed through the print frame
+  or saved as a 300 dpi PNG. There is no 3D PDF: `pdf-vector.ts` does not draw images.
+- **Panel:** the same panel as the 2D editor, built by the same code (`src/app/editor-panel.ts`): tabs
+  print / color / customize; print holds the print bar (fixed to the bottom on phones) and the PNG links,
+  color holds the kid mode button, palette and undo / redo / clear, then the view switches and the part
+  list; customize holds the sheet options. It opens on the color tab unless another tab was open in a 3D
+  editor during the visit (session key `panelTab3d`).
+- **Fits the screen:** before any scrolling, the panel box of both editors ends above the bottom of the
+  screen and its open tab scrolls inside it under the tabs (`fitEditorToScreen` in `editor-panel.ts`
+  gives the stylesheet the editor's top as `--editor-top`). The 3D stage fills the space below that top:
+  as wide as its column, square when the width limits it, up to 4/3 as wide as tall otherwise.
+- **Turn and zoom buttons never cover the model** (the model zooms inside the canvas): in a column at the
+  stage's right, vertically centered, when the space is at least as wide as tall in the two-column
+  layout; otherwise in a row under the stage (phones: above the fixed print bar). Order: rotate left,
+  rotate right, a small gap, zoom out, zoom in.
+- **Kid mode** shares the shell of the 2D kid mode (`openKidShell` in `kid-mode.ts`): the stage moves
+  into it, the turn and zoom buttons move into the bar with undo and redo, and leaving takes the same
+  hold and grown-up check. 2D kid mode has zoom out and zoom in buttons there too: the drawing zooms from
+  the size that fits up to 3 times inside its frame, which then scrolls.
+
+Model kit (`src/three-d/kit.ts`), in the spirit of `tools/kits/people/`: `ModelBuilder.add(geometry, part,
+options)` places a mesh in a part (or `null` for ink), `eye()` adds the eye, `patch()` lays a spot or stripe
+on an ellipsoid; shapes are `ellipsoid`, `roundCylinder`, `roundCone`, `pot`, `tube`, `roundBox`,
+`extrude`, `frame` (a window frame) and `merge`.
+
+To add a model:
+
+1. Add `{ id, vi, en }` to `modelEntries` in `src/three-d/catalog.ts` (gallery order).
+2. Write `src/three-d/models/<id>.ts` exporting a `ModelDef` (Vietnamese and English name for every part,
+   `startYaw`, `build()`), original and authored in code, and add it to `src/three-d/models.ts`.
+3. `npm --prefix tools run build:assets && npm --prefix tools run build:3d-thumbs`, look at the thumbnail
+   and at the model in the app from all sides, then `npm --prefix tools run build`.
+4. `tools/tests/three-d.spec.ts` checks the budget, part names and eyes of every model on its own.
+
+Tests reach the stage through `window.BCB_3D_TEST` (`partPoint(key)`, `orbit()`, `parts()`), set while a 3D
+editor is open; they run with reduced motion except the idle-turn test. Headless Chromium draws WebGL on
+the CPU (SwiftShader), so 3D tests are slower there.
 
 ## Reported issues and the tests that guard them
 
@@ -185,7 +264,10 @@ asked for; when the owner corrects an expectation, change the test first. Keep t
 | Kid mode: easy accidental exit, palette off screen on phones | Hold plus grown-up check; all colors visible | `features.spec.ts` kid mode tests |
 | Editor panel: arrow keys in the tabs jumped to another picture | Arrow keys only move between tabs | `editor.spec.ts`: "arrow keys move between tabs" |
 | Tapping one letter of the bubble title colored the whole title | Each letter body and accent is its own piece | `editor.spec.ts`: "tapping one letter of the bubble title colors only that letter" |
+| 3D editor: "the side bar needs to be consistent with 2D" (own stacked boxes, palette cut off on phones) | The 3D panel is the 2D panel: same tabs, components, width, position and phone print bar; the whole palette on screen | `three-d.spec.ts`: "3D editor panel, the same as the 2D editor panel", "3D editor panel on phones" |
+| 3D editor: "the panel is longer than the view", turn and zoom buttons over the drawing | Panel box within the screen, scrolling inside; stage sized to the screen; buttons beside or under the stage and in the kid bar, also when zoomed in | `three-d.spec.ts`: "3D editor on the screen", `editor.spec.ts`: "editor panel on the screen", `features.spec.ts`: "kid mode zooms the drawing..." |
 | Brand line "Bé Tô Màu" at the bottom of sheets was not wanted | No brand line on any sheet | `editor.spec.ts`: "sheets carry no brand line", A5 and cover tests in `print.spec.ts` |
+| Firefox: tapping the drawing in the editor filled nothing (the nested drawing svg's `getScreenCTM()` is wrong there; the old tests aimed with the same call, so the error cancelled out) | The pixel under the finger turns the chosen color in every browser; the open background stays white | `tap-truth.spec.ts`: every test, in all five projects |
 
 ## Printing and export
 
@@ -200,8 +282,9 @@ asked for; when the owner corrects an expectation, change the test first. Keep t
 
 Keys use the `bcb:` prefix. The policy (details in README "Data stored in the browser"):
 preferences persist; personal data (child's name, custom texts, print list, my pictures, colors per
-drawing) persists until cleared and is listed on the Settings & data page; search, filters, active color
-and zoom are per session only; colors are kept for a capped number of recently colored drawings. Never
+drawing and per 3D model) persists until cleared and is listed on the Settings & data page; search,
+filters, active color and zoom are per session only; colors are kept for a capped number of recently
+colored drawings (`bcb:fills:<topic>/<slug>`) and 3D models (`bcb:fills3d:<model>`). Never
 store anything outside the browser. New stored data must be added to the policy, the Settings & data page
 and its tests.
 
@@ -214,6 +297,8 @@ and its tests.
   comes from.
 - Name variables after their type (`printList`, `fillsByPage`), plural for collections.
 - Keep helpers private; only the documented `window.BCB_*` globals are shared between scripts.
+- Playwright serves the site on `PORT` (default 4173); set another port when a second checkout runs its
+  suite at the same time.
 - Every UI string exists in both `vi` and `en` with natural Vietnamese (full diacritics).
 - Accessibility: contrast >= 4.5:1 for text, visible focus, labels on inputs, touch targets >= 44 px,
   respect reduced motion.

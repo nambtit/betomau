@@ -1,9 +1,10 @@
 // End-to-end tests of the website in the engines behind the popular browsers: Chromium (Chrome, Edge),
 // Firefox and WebKit (Safari), on desktop and on phone-sized screens. The "data" project checks the
-// generated files once, without a browser.
+// generated files once, without a browser. The local server listens on PORT from the environment
+// (default 4173), so two checkouts can run their suites at the same time on different ports.
 import { defineConfig, devices } from '@playwright/test';
 
-const PORT = 4173;
+const PORT = Number(process.env.PORT) || 4173;
 
 export default defineConfig({
   testDir: './tests',

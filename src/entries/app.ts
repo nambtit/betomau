@@ -1,7 +1,7 @@
 // The single-page app (assets/app.js): loads what is stored, wires the page-wide controls and shows the
 // view of the location hash.
 import { app, find, narrowQuery, queryAll } from '../app/dom.ts';
-import { placeEditorParts } from '../app/editor.ts';
+import { placeEditorParts } from '../app/editor-panel.ts';
 import { loadFont } from '../app/fonts.ts';
 import { applyLanguage, isLang, lang, setLang } from '../app/i18n.ts';
 import { setViewHandler } from '../app/nav.ts';
